@@ -24,7 +24,7 @@ export const SpecularFoilCard: React.FC<SpecularFoilCardProps> = ({
     const xPct = Math.max(0, Math.min(100, ((e.clientX - rect.left) / rect.width) * 100));
     const yPct = Math.max(0, Math.min(100, ((e.clientY - rect.top) / rect.height) * 100));
     sheenRef.current.style.opacity = '1';
-    sheenRef.current.style.background = `radial-gradient(circle 240px at ${xPct}% ${yPct}%, rgba(255, 232, 165, 0.22), rgba(197, 160, 90, 0.08) 45%, transparent 72%)`;
+    sheenRef.current.style.background = `radial-gradient(circle 240px at ${xPct}% ${yPct}%, rgba(245, 217, 139, 0.22), rgba(212, 175, 55, 0.08) 45%, transparent 72%)`;
   };
 
   const handlePointerLeave = () => {

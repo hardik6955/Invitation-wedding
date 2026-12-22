@@ -13,7 +13,7 @@ const OrnateGoldCorner: React.FC<{ pos: 'tl' | 'tr' | 'bl' | 'br'; gradId: strin
     <path
       d="M8 8 C22 8, 30 14, 34 22 C26 20, 20 14, 16 16 C14 20, 20 26, 22 34 C14 30, 8 22, 8 8 Z"
       fill={`url(#${gradId})`}
-      stroke="#7E5B24"
+      stroke="#B8860B"
       strokeWidth="0.9"
     />
     <path
@@ -24,17 +24,17 @@ const OrnateGoldCorner: React.FC<{ pos: 'tl' | 'tr' | 'bl' | 'br'; gradId: strin
     />
     <path
       d="M34 10 C38 6, 44 8, 43 13 C42 17, 36 16, 35 12 M10 34 C6 38, 8 44, 13 43 C17 42, 16 36, 12 35"
-      stroke="#8B101A"
+      stroke="#064E3B"
       strokeOpacity="0.6"
       strokeWidth="1.4"
       strokeLinecap="round"
     />
-    <circle cx="15" cy="15" r="3" fill="#E8CE96" stroke="#8B101A" strokeWidth="0.85" />
+    <circle cx="15" cy="15" r="3" fill="#F5D98B" stroke="#064E3B" strokeWidth="0.85" />
     <defs>
       <linearGradient id={gradId} x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
-        <stop offset="0%" stopColor="#F0D89C" />
-        <stop offset="48%" stopColor="#BA9249" />
-        <stop offset="100%" stopColor="#7C5921" />
+        <stop offset="0%" stopColor="#F5D98B" />
+        <stop offset="48%" stopColor="#D4AF37" />
+        <stop offset="100%" stopColor="#B8860B" />
       </linearGradient>
     </defs>
   </svg>

@@ -39,22 +39,22 @@ export const HeritageArchFrame: React.FC<HeritageArchFrameProps> = ({
       >
         <defs>
           <linearGradient id={`arch-gold-${uid}`} x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#9E7636" />
-            <stop offset="35%" stopColor="#E5C578" />
-            <stop offset="50%" stopColor="#FFF1C6" />
-            <stop offset="68%" stopColor="#D4AF67" />
-            <stop offset="100%" stopColor="#8F672A" />
+            <stop offset="0%" stopColor="#B8860B" />
+            <stop offset="35%" stopColor="#F5D98B" />
+            <stop offset="50%" stopColor="#FAF0C8" />
+            <stop offset="68%" stopColor="#D4AF37" />
+            <stop offset="100%" stopColor="#B8860B" />
           </linearGradient>
           <linearGradient id={`arch-glint-${uid}`} x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#FFF1C6" stopOpacity="0" />
-            <stop offset="45%" stopColor="#FFF7DC" stopOpacity="0.88" />
-            <stop offset="55%" stopColor="#FFE8A3" stopOpacity="0.82" />
-            <stop offset="100%" stopColor="#FFF1C6" stopOpacity="0" />
+            <stop offset="0%" stopColor="#F5D98B" stopOpacity="0" />
+            <stop offset="45%" stopColor="#FAF0C8" stopOpacity="0.88" />
+            <stop offset="55%" stopColor="#F5D98B" stopOpacity="0.82" />
+            <stop offset="100%" stopColor="#F5D98B" stopOpacity="0" />
           </linearGradient>
         </defs>
 
         {/* Subtle Dark Architectural Depth Backing Under Top Scallop */}
-        <path d={outerPathDesktop} stroke="#2C0408" strokeOpacity="0.45" strokeWidth="6" />
+        <path d={outerPathDesktop} stroke="#022C22" strokeOpacity="0.45" strokeWidth="6" />
 
         {/* Outer & Inner Antique Gold Double Hairlines */}
         <path
@@ -101,9 +101,9 @@ export const HeritageArchFrame: React.FC<HeritageArchFrameProps> = ({
       >
         <defs>
           <linearGradient id={`arch-gold-mob-${uid}`} x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#A98240" />
-            <stop offset="50%" stopColor="#F1D58E" />
-            <stop offset="100%" stopColor="#9A7231" />
+            <stop offset="0%" stopColor="#B8860B" />
+            <stop offset="50%" stopColor="#F5D98B" />
+            <stop offset="100%" stopColor="#B8860B" />
           </linearGradient>
         </defs>
         <path

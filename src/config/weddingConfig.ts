@@ -46,31 +46,31 @@ export const weddingConfig = {
   seo: {
     allowIndexing: false,
     title: {
-      gu: 'શુભ વિવાહ — ચિ. આકાશ અને ચિ. પલક | કંકોત્રી',
-      en: 'Shubh Vivah — Akash & Palak | Wedding Invitation',
+      gu: 'શુભ વિવાહ — ચિ. હાર્દિક અને ચિ. વંદના | કંકોત્રી',
+      en: 'Shubh Vivah — Hardik & Vandana | Wedding Invitation',
     },
     description: {
-      gu: 'ચિ. આકાશ અને ચિ. પલકના શુભ વિવાહ પ્રસંગે પધારવા સ્નેહભર્યું આમંત્રણ — ૨૮–૨૯ જાન્યુઆરી, ૨૦૨૭ | રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ',
-      en: 'Cordial invitation to the auspicious wedding of Akash & Palak — 28–29 January 2027 at Rangoli Farm, Kathwada, Ahmedabad.',
+      gu: 'ચિ. હાર્દિક અને ચિ. વંદનાના શુભ વિવાહ પ્રસંગે પધારવા સ્નેહભર્યું આમંત્રણ — ૨૮–૨૯ જાન્યુઆરી, ૨૦૨૭ | રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ',
+      en: 'Cordial invitation to the auspicious wedding of Hardik & Vandana — 28–29 January 2027 at Rangoli Farm, Kathwada, Ahmedabad.',
     },
   },
   timeZone: 'Asia/Kolkata',
   // Main Shubh Vivah / Hasta Melap target from the confirmed Kankotri PDF (29 Jan 2027, 6:30 PM IST)
   // Note: Festivities begin 28 Jan 2027 (Mandap Muhurat 12:00 PM, Haldi-Pithi 3:00 PM, Raas-Garba 9:00 PM)
-  weddingStartDateIso: '2027-01-28T12:00:00+05:30',
-  mainCeremonyTargetIso: '2027-01-29T18:30:00+05:30',
+  weddingStartDateIso: '2027-01-27T12:00:00+05:30',
+  mainCeremonyTargetIso: '2027-01-28T18:30:00+05:30',
   vikramSamvat: {
     gu: 'સવંત ૨૦૮૩ · પોષ વદ ૮',
     en: 'Vikram Samvat 2083 · Posh Vad 8',
   },
   dateRangeDisplay: {
-    gu: '૨૮–૨૯ જાન્યુઆરી, ૨૦૨૭',
-    en: '28–29 January 2027',
+    gu: '૨૭–૨૮ જાન્યુઆરી, ૨૦૨૭',
+    en: '27–28 January 2027',
   },
   mainDayCard: {
     monthEn: 'JANUARY 2027',
-    dayNumeralGu: '૨૯',
-    dayNumeralEn: '29',
+    dayNumeralGu: '૨૮',
+    dayNumeralEn: '28',
     festivitiesNote: {
       gu: 'મંગલ પ્રારંભ: ૨૮ જાન્યુઆરી (ગુરુવાર)',
       en: 'Celebrations begin: 28 January (Thursday)',
@@ -99,12 +99,12 @@ export const weddingConfig = {
     },
   },
   couple: {
-    groomShort: { gu: 'આકાશ', en: 'Akash' },
-    brideShort: { gu: 'પલક', en: 'Palak' },
-    groomHonorific: { gu: 'ચિ. આકાશ', en: 'Chi. Akash' },
-    brideHonorific: { gu: 'ચિ. પલક', en: 'Chi. Palak' },
-    groomFull: { gu: 'ચિ. આકાશ આંકોલિયા', en: 'Akash Ankolia' },
-    brideFull: { gu: 'ચિ. પલક રામાણી', en: 'Palak Ramani' },
+    groomShort: { gu: 'હાર્દિક', en: 'Hardik' },
+    brideShort: { gu: 'વંદના', en: 'Vandana' },
+    groomHonorific: { gu: 'ચિ. હાર્દિક', en: 'Chi. Hardik' },
+    brideHonorific: { gu: 'ચિ. વંદના', en: 'Chi. Vandana' },
+    groomFull: { gu: 'ચિ. હાર્દિક આંકોલિયા', en: 'Hardik Rathod' },
+    brideFull: { gu: 'ચિ. વંદના રામાણી', en: 'Vandana Parmar' },
     // Genuine couple portrait cropped from supplied photograph; solo sections use matching Kankotri miniature art
     usingPlaceholderPortraits: true,
     couplePhoto: {
@@ -112,8 +112,8 @@ export const weddingConfig = {
       webpSmall: '/assets/portraits/couple-akash-palak-480.webp',
       fallback: '/assets/portraits/couple-akash-palak.jpg',
       alt: {
-        gu: 'ચિ. આકાશ અને ચિ. પલકની અસલી તસવીર',
-        en: 'Genuine photograph of Akash and Palak together',
+        gu: 'ચિ. હાર્દિક અને ચિ. વંદનાની અસલી તસવીર',
+        en: 'Genuine photograph of Hardik and Vandana together',
       },
     },
     bride: {
@@ -124,7 +124,7 @@ export const weddingConfig = {
         en: 'Beloved daughter of Smt. Rashmikaben & Late Shri Vinubhai Jerambhai Ramani',
       },
       bio: {
-        gu: 'શ્રી ગણેશજીની કૃપા, રામાણી પરિવારના ઉમદા સંસ્કાર તથા વડીલોના આશીર્વાદ સાથે નવજીવનના પાવન પંથે શુભ પ્રયાણ કરવા સજ્જ ચિ. પલક.',
+        gu: 'શ્રી ગણેશજીની કૃપા, રામાણી પરિવારના ઉમદા સંસ્કાર તથા વડીલોના આશીર્વાદ સાથે નવજીવનના પાવન પંથે શુભ પ્રયાણ કરવા સજ્જ ચિ. વંદના.',
         en: 'Poised to embark on the sacred path of a new life with the grace of Lord Ganesha, the noble values of the Ramani family, and the blessings of elders.',
       },
       portrait: {
@@ -132,8 +132,8 @@ export const weddingConfig = {
         webpSmall: '/assets/portraits/bride-illustration-480.webp',
         fallback: '/assets/portraits/bride-illustration.jpg',
         alt: {
-          gu: 'ચિ. પલક રામાણી — પરંપરાગત ગુજરાતી કન્યા ચિત્ર',
-          en: 'Palak Ramani — Traditional Gujarati bridal illustration',
+          gu: 'ચિ. વંદના રામાણી — પરંપરાગત ગુજરાતી કન્યા ચિત્ર',
+          en: 'Vandana Parmar — Traditional Gujarati bridal illustration',
         },
       },
     },
@@ -145,7 +145,7 @@ export const weddingConfig = {
         en: 'Beloved son of Smt. Kundanben & Shri Navnitbhai Gordhanbhai Ankolia',
       },
       bio: {
-        gu: 'શ્રી સ્વામિનારાયણ ભગવાન અને કુળદેવી શ્રી બુટભવાની માતાજીની કૃપા તથા વડીલોના આશીર્વાદ સાથે નવા જીવનની શુભ શરૂઆત કરવા સજ્જ ચિ. આકાશ.',
+        gu: 'શ્રી સ્વામિનારાયણ ભગવાન અને કુળદેવી શ્રી બુટભવાની માતાજીની કૃપા તથા વડીલોના આશીર્વાદ સાથે નવા જીવનની શુભ શરૂઆત કરવા સજ્જ ચિ. હાર્દિક.',
         en: 'Beginning a lifelong journey of companionship, devotion, and shared joy with the grace of elders and family.',
       },
       portrait: {
@@ -153,8 +153,8 @@ export const weddingConfig = {
         webpSmall: '/assets/portraits/groom-illustration-480.webp',
         fallback: '/assets/portraits/groom-illustration.jpg',
         alt: {
-          gu: 'ચિ. આકાશ આંકોલિયા — પરંપરાગત ગુજરાતી વર ચિત્ર',
-          en: 'Akash Ankolia — Traditional Gujarati groom illustration',
+          gu: 'ચિ. હાર્દિક  — પરંપરાગત ગુજરાતી વર ચિત્ર',
+          en: 'Hardik Rathod — Traditional Gujarati groom illustration',
         },
       },
     },
@@ -167,7 +167,7 @@ export const weddingConfig = {
       en: 'Eagerly awaiting your gracious presence — Jai Swaminarayan from Gordhandada & Bhanuba',
     },
     brideSide: {
-      heading: { gu: 'રામાણી પરિવાર', en: 'Ramani Family' },
+      heading: { gu: 'રામાણી પરિવાર', en: 'Parmar Family' },
       badge: { gu: 'કન્યા પક્ષ', en: "Bride's Family" },
       village: { gu: 'ગામ વાઘણીયા-નવા (હાલ અમદાવાદ)', en: 'Vaghaniya-Nava (Ahmedabad)' },
       members: [
@@ -182,7 +182,7 @@ export const weddingConfig = {
       ] as FamilyMemberLine[],
     },
     groomSide: {
-      heading: { gu: 'આંકોલિયા પરિવાર', en: 'Ankolia Family' },
+      heading: { gu: 'આંકોલિયા પરિવાર', en: 'Rathod Family' },
       badge: { gu: 'વર પક્ષ', en: "Groom's Family" },
       village: { gu: 'ગામ અમરાપુર-ધાનાણી (હાલ અમદાવાદ)', en: 'Amrapur-Dhanani (Presently Ahmedabad)' },
       members: [
@@ -229,7 +229,7 @@ export const weddingConfig = {
       heading: { gu: '॥ ટહુકો ॥', en: 'Little Ones’ Invitation' },
       verse: {
         gu: 'કાકા કહેતા લગ્નની ક્યા ઉતાવળ ભાઈ, હવે ઘોડે ચડવાનો આવ્યો સમય ભાઈ,\nકુંવારાપણને કહેવું પડશે અલવિદા, કાકીના હુકુમમાં કહેવું પડશે હા ભાઈ હા,\nમારા તાતાના લદનમાં જલુલ ને જલુલ આવજો...',
-        en: 'With playful joy and innocent smiles, the little ones invite you to join the wedding celebrations of Akash Kaka!',
+        en: 'With playful joy and innocent smiles, the little ones invite you to join the wedding celebrations of Hardik Kaka!',
       },
       children: {
         gu: 'ધનુષ · રીદીત · દ્વિજા · માલવ · ખુશી',
@@ -237,8 +237,8 @@ export const weddingConfig = {
       },
     },
     lineageRoot: {
-      gu: 'વંશાવળી (આંકોલિયા પરિવાર): અ.નિ. ખોડાબાપા → અ.નિ. અરજણબાપા → ગોરધનભાઈ → નવનીતભાઈ → આકાશ અને તૃપેશ',
-      en: 'Ankolia Lineage: Late Khodabapa → Late Arjanbapa → Gordhanbhai → Navnitbhai → Akash & Trupesh',
+      gu: 'વંશાવળી (આંકોલિયા પરિવાર): અ.નિ. ખોડાબાપા → અ.નિ. અરજણબાપા → ગોરધનભાઈ → નવનીતભાઈ → હાર્દિક અને તૃપેશ',
+      en: 'Ankolia Lineage: Late Khodabapa → Late Arjanbapa → Gordhanbhai → Navnitbhai → Hardik & Trupesh',
     },
   },
   kankotriLetter: {
@@ -250,12 +250,12 @@ export const weddingConfig = {
     bodyParagraphs: {
       gu: [
         'આંકોલિયા પરિવારના ઉપવનમાં શ્રી સ્વામિનારાયણ ભગવાન તથા શ્રી બુટભવાની માતાજીની અસીમ કૃપાથી,',
-        'ગામ અમરાપુર-ધાનાણી નિવાસી અ.સૌ. કુંદનબેન તથા નવનીતભાઈ ગોરધનભાઈ આંકોલિયાના સુપુત્ર ચિ. આકાશ ના શુભ લગ્ન ગામ વાઘણીયા-નવા (હાલ અમદાવાદ) નિવાસી ગં.સ્વ. રશ્મિકાબેન તથા ગૌ.વા. વિનુભાઈ જેરામભાઈ રામાણીની સુપુત્રી ચિ. પલક સાથે સવંત ૨૦૮૩ ના પોષ વદ ૮ ને શુક્રવાર તા. ૨૯-૦૧-૨૦૨૭ ના શુભ દિને નિરધારેલ છે.',
+        'ગામ અમરાપુર-ધાનાણી નિવાસી અ.સૌ. કુંદનબેન તથા નવનીતભાઈ ગોરધનભાઈ આંકોલિયાના સુપુત્ર ચિ. હાર્દિક ના શુભ લગ્ન ગામ વાઘણીયા-નવા (હાલ અમદાવાદ) નિવાસી ગં.સ્વ. રશ્મિકાબેન તથા ગૌ.વા. વિનુભાઈ જેરામભાઈ રામાણીની સુપુત્રી ચિ. વંદના સાથે સવંત ૨૦૮૩ ના પોષ વદ ૮ ને શુક્રવાર તા. ૨૯-૦૧-૨૦૨૭ ના શુભ દિને નિરધારેલ છે.',
         'તા. ૨૮-૦૧-૨૦૨૭ (ગુરુવાર) ના રોજ મંડપ મુહૂર્ત, હલ્દી-પીઠી અને રાસ-ગરબા તથા તા. ૨૯-૦૧-૨૦૨૭ (શુક્રવાર) ના રોજ જાન પ્રસ્થાન અને હસ્ત મેળાપના આ શુભ પ્રસંગે આપની સ્નેહભરી ઉપસ્થિતિથી શોભામાં અભિવૃદ્ધિ કરશોજી.',
       ],
       en: [
         'With the boundless grace of Bhagwan Swaminarayan and Maa Shri Butbhavani in the garden of the Ankolia family,',
-        'The auspicious wedding of Chi. Akash (son of Smt. Kundanben & Shri Navnitbhai Gordhanbhai Ankolia of Amrapur-Dhanani) with Chi. Palak (daughter of Smt. Rashmikaben & Late Shri Vinubhai Jerambhai Ramani of Vaghaniya-Nava, presently Ahmedabad) is fixed on Friday, 29 January 2027 (Vikram Samvat 2083, Posh Vad 8).',
+        'The auspicious wedding of Chi. Hardik (son of Smt. Kundanben & Shri Navnitbhai Gordhanbhai Ankolia of Amrapur-Dhanani) with Chi. Vandana (daughter of Smt. Rashmikaben & Late Shri Vinubhai Jerambhai Ramani of Vaghaniya-Nava, presently Ahmedabad) is fixed on Friday, 29 January 2027 (Vikram Samvat 2083, Posh Vad 8).',
         'Pre-wedding festivities begin Thursday, 28 January 2027 with Mandap Muhurat, Haldi-Pithi, Dinner, and Raas-Garba, followed by Jaan Prasthan and Hasta Melap on Friday, 29 January 2027. Your gracious presence and blessings will make this celebration complete.',
       ],
     },
@@ -393,7 +393,7 @@ export const weddingConfig = {
       },
       description: {
         gu: 'મંગળફેરા, સપ્તપદી અને પવિત્ર ગઠબંધન દ્વારા બે આત્માઓના શાશ્વત મિલનની પાવન ઘડી.',
-        en: 'The sacred union of Akash and Palak through Hasta Melap, Mangal Phera, and lifelong vows.',
+        en: 'The sacred union of Hardik and Vandana through Hasta Melap, Mangal Phera, and lifelong vows.',
       },
       iconKey: 'hastamelap',
       stillSrc: '/assets/wedding/rasam-hastamelap-720.webp',
@@ -405,7 +405,7 @@ export const weddingConfig = {
   memories: [
     {
       id: 'akash-palak-couple',
-      title: { gu: 'આકાશ & પલક', en: 'Akash & Palak' },
+      title: { gu: 'હાર્દિક & વંદના', en: 'Hardik & Vandana' },
       subtitle: { gu: 'અસલી સ્નેહ તસવીર', en: 'Our Cherished Portrait' },
       caption: {
         gu: 'સ્મિત, વિશ્વાસ અને પરિવારના અનંત આશીર્વાદ સાથે જીવનના નવા પ્રવાસની સુંદર શરૂઆત.',
@@ -497,10 +497,10 @@ export const weddingConfig = {
       gu: 'આ અમારા જીવનના મંગલ પ્રસંગે આપની સ્નેહભરી ઉપસ્થિતિ અને આશીર્વાદની આતુરતાથી રાહ જોઈ રહ્યા છીએ.',
       en: 'We eagerly await your loving presence and heartfelt blessings on this auspicious celebration of our union.',
     },
-    coupleLine: { gu: 'આકાશ & પલક', en: 'Akash & Palak' },
+    coupleLine: { gu: 'હાર્દિક & વંદના', en: 'Hardik & Vandana' },
     shareText: {
-      gu: '॥ શુભ વિવાહ ॥ ચિ. આકાશ અને ચિ. પલકના શુભ લગ્ન પ્રસંગે પધારવા સ્નેહભર્યું આમંત્રણ — ૨૮–૨૯ જાન્યુઆરી, ૨૦૨૭ | રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ.',
-      en: 'You are cordially invited to the wedding of Akash & Palak on 28–29 January 2027 at Rangoli Farm, Kathwada, Ahmedabad.',
+      gu: '॥ શુભ વિવાહ ॥ ચિ. હાર્દિક અને ચિ. વંદનાના શુભ લગ્ન પ્રસંગે પધારવા સ્નેહભર્યું આમંત્રણ — ૨૮–૨૯ જાન્યુઆરી, ૨૦૨૭ | રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ.',
+      en: 'You are cordially invited to the wedding of Hardik & Vandana on 28–29 January 2027 at Rangoli Farm, Kathwada, Ahmedabad.',
     },
   },
 };

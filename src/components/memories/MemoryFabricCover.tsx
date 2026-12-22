@@ -23,8 +23,8 @@ export const MemoryFabricCover: React.FC<MemoryFabricCoverProps> = ({
       className="pointer-events-none absolute inset-0 z-10 origin-top overflow-hidden will-change-transform"
       style={{
         background:
-          'linear-gradient(180deg, rgba(251,246,235,0.92) 0%, rgba(244,234,219,0.84) 78%, rgba(230,206,162,0.9) 100%)',
-        boxShadow: 'inset 0 -6px 14px rgba(120, 30, 37, 0.16)',
+          'linear-gradient(180deg, rgba(255,251,240,0.92) 0%, rgba(247,241,223,0.84) 78%, rgba(239,230,204,0.9) 100%)',
+        boxShadow: 'inset 0 -6px 14px rgba(6, 78, 59, 0.16)',
       }}
       aria-hidden="true"
     >

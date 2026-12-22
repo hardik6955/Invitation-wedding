@@ -186,7 +186,7 @@ export const Section01OpeningEnvelope: React.FC<Section01OpeningEnvelopeProps> =
         const pulse = Math.sin((p / 0.22) * Math.PI);
         sheenRef.current.style.opacity = (pulse * 0.75).toFixed(3);
         sheenRef.current.style.background =
-          'linear-gradient(120deg, transparent 22%, rgba(255, 246, 206, 0.42) 50%, transparent 78%)';
+        'linear-gradient(120deg, transparent 22%, rgba(245, 217, 139, 0.42) 50%, transparent 78%)';
       } else if (sheenRef.current && p === 0) {
         sheenRef.current.style.opacity = '0';
       }
@@ -286,10 +286,10 @@ export const Section01OpeningEnvelope: React.FC<Section01OpeningEnvelopeProps> =
         skipBtnRef.current.style.opacity = (1 - stageFT).toFixed(3);
       }
 
-      // Smoothly make outer dark maroon backdrop transparent during Stage F curtain lift so Hero video shines cleanly underneath
+      // Smoothly make outer dark emerald backdrop transparent during Stage F curtain lift so Hero video shines cleanly underneath
       if (curtainRef.current) {
         const bgAlpha = 1 - curtainLiftT * 0.96;
-        curtainRef.current.style.backgroundColor = `rgba(54, 5, 10, ${bgAlpha.toFixed(3)})`;
+        curtainRef.current.style.backgroundColor = `rgba(2, 44, 34, ${bgAlpha.toFixed(3)})`;
         curtainRef.current.style.opacity = (1 - exitFadeT).toFixed(3);
       }
     },
@@ -500,7 +500,7 @@ export const Section01OpeningEnvelope: React.FC<Section01OpeningEnvelopeProps> =
     hoverTiltRef.current.style.transform = `perspective(1200px) rotateY(${(nx * 7).toFixed(2)}deg) rotateX(${(-ny * 5).toFixed(2)}deg) translateY(-4px)`;
     if (sheenRef.current) {
       sheenRef.current.style.opacity = '1';
-      sheenRef.current.style.background = `radial-gradient(circle 220px at ${((nx + 0.5) * 100).toFixed(1)}% ${((ny + 0.5) * 100).toFixed(1)}%, rgba(255, 246, 206, 0.34), transparent 72%)`;
+      sheenRef.current.style.background = `radial-gradient(circle 220px at ${((nx + 0.5) * 100).toFixed(1)}% ${((ny + 0.5) * 100).toFixed(1)}%, rgba(245, 217, 139, 0.34), transparent 72%)`;
     }
   };
 
@@ -522,7 +522,7 @@ export const Section01OpeningEnvelope: React.FC<Section01OpeningEnvelopeProps> =
       aria-modal="true"
       data-opening-stage={openingStage}
       aria-label={lang === 'gu' ? 'કંકોત્રી પ્રવેશ દ્વાર' : 'Wedding Invitation Envelope'}
-      className="fixed inset-0 z-[60] bg-[#36050A] flex flex-col items-center justify-between px-4 py-5 sm:py-8 overflow-hidden select-none"
+      className="fixed inset-0 z-[60] bg-[#022C22] flex flex-col items-center justify-between px-4 py-5 sm:py-8 overflow-hidden select-none"
       style={{
         minHeight: '100dvh',
         paddingTop: 'max(1.2rem, env(safe-area-inset-top))',
@@ -558,23 +558,23 @@ export const Section01OpeningEnvelope: React.FC<Section01OpeningEnvelopeProps> =
         ref={skipBtnRef}
         type="button"
         onClick={handleSkipIntro}
-        className="cursor-pointer absolute top-4 right-4 z-[55] inline-flex items-center gap-1.5 min-h-[44px] px-4 py-2 rounded-full bg-[#2E0408]/82 text-[#FAF5E8]/95 border border-[#C5A05A]/65 text-xs sm:text-sm font-gu-sans transition-colors duration-200 hover:bg-[#5E0A12] hover:border-[#DCC18A]"
+        className="cursor-pointer absolute top-4 right-4 z-[55] inline-flex items-center gap-1.5 min-h-[44px] px-4 py-2 rounded-full bg-[#022C22]/82 text-[#F8F6EF]/95 border border-[#D4AF37]/65 text-xs sm:text-sm font-gu-sans transition-colors duration-200 hover:bg-[#064E3B] hover:border-[#F5D98B]"
       >
         <span>{lang === 'gu' ? 'આગળ વધો →' : 'Skip Intro →'}</span>
       </button>
 
       {/* Top Ceremonial Heading (`✦ સ્નેહભર્યું આમંત્રણ ✦`) */}
       <div ref={eyebrowRef} className="relative z-10 text-center pt-10 sm:pt-3">
-        <p className="font-gu-sans text-sm sm:text-base text-[#F3DF9E] tracking-wide drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]">
-          <span className="mx-2 text-[#E5A93B]" aria-hidden="true">✦</span>
-          {lang === 'gu' ? 'સ્નેહભર્યું આમંત્રણ' : 'Cordial Wedding Invitation'}
-          <span className="mx-2 text-[#E5A93B]" aria-hidden="true">✦</span>
-        </p>
-        <div className="mt-1.5 flex items-center justify-center gap-2 opacity-80" aria-hidden="true">
-          <span className="h-[1px] w-12 bg-gradient-to-r from-transparent to-[#DCC18A]" />
-          <span className="w-1.5 h-1.5 rotate-45 bg-[#E5A93B]" />
-          <span className="h-[1px] w-12 bg-gradient-to-l from-transparent to-[#DCC18A]" />
-        </div>
+          <p className="font-gu-sans text-sm sm:text-base text-[#F5D98B] tracking-wide drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]">
+            <span className="mx-2 text-[#D4AF37]" aria-hidden="true">✦</span>
+            {lang === 'gu' ? 'સ્નેહભર્યું આમંત્રણ' : 'Cordial Wedding Invitation'}
+            <span className="mx-2 text-[#D4AF37]" aria-hidden="true">✦</span>
+          </p>
+          <div className="mt-1.5 flex items-center justify-center gap-2 opacity-80" aria-hidden="true">
+            <span className="h-[1px] w-12 bg-gradient-to-r from-transparent to-[#F5D98B]" />
+            <span className="w-1.5 h-1.5 rotate-45 bg-[#D4AF37]" />
+            <span className="h-[1px] w-12 bg-gradient-to-l from-transparent to-[#F5D98B]" />
+          </div>
       </div>
 
       {/* CENTERPIECE: Physical Ivory Envelope + Strictly Occluded Emerging Kankotri */}
@@ -605,68 +605,68 @@ export const Section01OpeningEnvelope: React.FC<Section01OpeningEnvelopeProps> =
       {/* Bottom Couple Names + Flourishes + English Subtitle + Context-Aware Instruction Pill */}
       <div ref={footerTextRef} className="relative z-20 pb-14 sm:pb-2 text-center flex flex-col items-center">
         <div className="flex items-center justify-center gap-3">
-          <svg viewBox="0 0 38 16" className="hidden sm:block w-8 h-3.5 text-[#E5A93B]/80" fill="none" aria-hidden="true">
-            <path d="M36 8 C26 8, 22 2, 13 4 C7 5.5, 4 12, 10 13 C14 13.5, 16 10, 13 8" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
-          </svg>
-          <h1
-            className="font-gu-display font-bold text-[#FAF5E8] drop-shadow-[0_4px_16px_rgba(0,0,0,0.55)]"
-            style={{ fontSize: 'clamp(1.85rem, 4.2vw, 3.05rem)' }}
-          >
-            <CoupleNameLockup
-              groom={weddingConfig.couple.groomShort[lang]}
-              bride={weddingConfig.couple.brideShort[lang]}
-              tone="on-dark"
-            />
-          </h1>
-          <svg viewBox="0 0 38 16" className="hidden sm:block w-8 h-3.5 text-[#E5A93B]/80 -scale-x-100" fill="none" aria-hidden="true">
-            <path d="M36 8 C26 8, 22 2, 13 4 C7 5.5, 4 12, 10 13 C14 13.5, 16 10, 13 8" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
-          </svg>
-        </div>
+            <svg viewBox="0 0 38 16" className="hidden sm:block w-8 h-3.5 text-[#D4AF37]/80" fill="none" aria-hidden="true">
+              <path d="M36 8 C26 8, 22 2, 13 4 C7 5.5, 4 12, 10 13 C14 13.5, 16 10, 13 8" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
+            </svg>
+            <h1
+              className="font-gu-display font-bold text-[#F8F6EF] drop-shadow-[0_4px_16px_rgba(0,0,0,0.55)]"
+              style={{ fontSize: 'clamp(1.85rem, 4.2vw, 3.05rem)' }}
+            >
+              <CoupleNameLockup
+                groom={weddingConfig.couple.groomShort[lang]}
+                bride={weddingConfig.couple.brideShort[lang]}
+                tone="on-dark"
+              />
+            </h1>
+              <svg viewBox="0 0 38 16" className="hidden sm:block w-8 h-3.5 text-[#D4AF37]/80 -scale-x-100" fill="none" aria-hidden="true">
+                <path d="M36 8 C26 8, 22 2, 13 4 C7 5.5, 4 12, 10 13 C14 13.5, 16 10, 13 8" stroke="currentColor" strokeWidth="1.2" strokeLinecap="round" />
+              </svg>
+            </div>
 
-        <div className="mt-1 flex items-center justify-center gap-3">
-          <span className="h-[1px] w-8 sm:w-14 bg-gradient-to-r from-transparent to-[#C5A05A]/80" aria-hidden="true" />
-          <p className="font-en-serif italic text-sm sm:text-lg text-[#F3DF9E]/95 tracking-wide">
-            Akash<WeddingAmpersand tone="on-dark" size="inline" />Palak Wedding Invitation
-          </p>
-          <span className="h-[1px] w-8 sm:w-14 bg-gradient-to-l from-transparent to-[#C5A05A]/80" aria-hidden="true" />
-        </div>
+            <div className="mt-1 flex items-center justify-center gap-3">
+                <span className="h-[1px] w-8 sm:w-14 bg-gradient-to-r from-transparent to-[#D4AF37]/80" aria-hidden="true" />
+                <p className="font-en-serif italic text-sm sm:text-lg text-[#F5D98B]/95 tracking-wide">
+                  Hardik<WeddingAmpersand tone="on-dark" size="inline" />Vandana Wedding Invitation
+                </p>
+                <span className="h-[1px] w-8 sm:w-14 bg-gradient-to-l from-transparent to-[#D4AF37]/80" aria-hidden="true" />
+            </div>
 
-        <button
-          type="button"
-          onClick={handleEnvelopeActivate}
-          className="cursor-pointer mt-3 max-w-[92vw] min-h-[44px] inline-flex items-center justify-center gap-2 rounded-full bg-[#2E0408]/88 border border-[#C5A05A]/65 px-4 sm:px-5 py-2 text-[11px] sm:text-xs font-gu-sans text-[#FAF5E8]/92 shadow-[0_6px_18px_rgba(0,0,0,0.45)] text-center leading-snug transition-colors hover:bg-[#490C14]"
-        >
-          {isStageDOpened ? (
-            <>
-              <ChevronsDown className="w-4 h-4 text-[#F3DF9E] shrink-0" aria-hidden="true" />
-              <span>
-                {lang === 'gu'
-                  ? 'લગ્નનું આમંત્રણ જોવા માટે નીચે સ્ક્રોલ કરો અથવા આગળ વધો'
-                  : 'Scroll down or tap to view the full invitation'}
-              </span>
-            </>
-          ) : (
-            <>
-              <Mouse className="w-3.5 h-3.5 text-[#F3DF9E] shrink-0 hidden sm:inline-block" aria-hidden="true" />
-              <span className="text-[#C5A05A] hidden sm:inline-block" aria-hidden="true">|</span>
-              <span>
-                {lang === 'gu'
-                  ? 'નિમંત્રણ જોવા માટે પરબીડિયા પર ક્લિક કરો અથવા નીચે સ્ક્રોલ કરો.'
-                  : 'Click the envelope or scroll down to view invitation.'}
-              </span>
-            </>
-          )}
-        </button>
+            <button
+              type="button"
+              onClick={handleEnvelopeActivate}
+              className="cursor-pointer mt-3 max-w-[92vw] min-h-[44px] inline-flex items-center justify-center gap-2 rounded-full bg-[#022C22]/88 border border-[#D4AF37]/65 px-4 sm:px-5 py-2 text-[11px] sm:text-xs font-gu-sans text-[#F8F6EF]/92 shadow-[0_6px_18px_rgba(0,0,0,0.45)] text-center leading-snug transition-colors hover:bg-[#064E3B]"
+            >
+              {isStageDOpened ? (
+                <>
+                  <ChevronsDown className="w-4 h-4 text-[#F5D98B] shrink-0" aria-hidden="true" />
+                  <span>
+                    {lang === 'gu'
+                      ? 'લગ્નનું આમંત્રણ જોવા માટે નીચે સ્ક્રોલ કરો અથવા આગળ વધો'
+                      : 'Scroll down or tap to view the full invitation'}
+                  </span>
+                </>
+              ) : (
+                <>
+                  <Mouse className="w-3.5 h-3.5 text-[#F5D98B] shrink-0 hidden sm:inline-block" aria-hidden="true" />
+                  <span className="text-[#D4AF37] hidden sm:inline-block" aria-hidden="true">|</span>
+                  <span>
+                    {lang === 'gu'
+                      ? 'નિમંત્રણ જોવા માટે પરબીડિયા પર ક્લિક કરો અથવા નીચે સ્ક્રોલ કરો.'
+                      : 'Click the envelope or scroll down to view invitation.'}
+                  </span>
+                </>
+              )}
+            </button>
 
-        {/* Bottom Subtle Lotus Ornament */}
-        <div className="mt-2.5 flex items-center justify-center gap-2 opacity-70" aria-hidden="true">
-          <span className="h-[1px] w-10 bg-gradient-to-r from-transparent to-[#C5A05A]" />
-          <svg viewBox="0 0 28 18" className="w-5 h-3.5 text-[#E5A93B]" fill="none">
-            <path d="M14 2 C16 6, 16 10, 14 14 C12 10, 12 6, 14 2 Z M11 13 C7 11, 5 7, 6 4 C9 6, 11 9, 12 13 Z M17 13 C21 11, 23 7, 22 4 C19 6, 17 9, 16 13 Z" stroke="currentColor" strokeWidth="1.1" />
-          </svg>
-          <span className="h-[1px] w-10 bg-gradient-to-l from-transparent to-[#C5A05A]" />
+            {/* Bottom Subtle Lotus Ornament */}
+            <div className="mt-2.5 flex items-center justify-center gap-2 opacity-70" aria-hidden="true">
+                <span className="h-[1px] w-10 bg-gradient-to-r from-transparent to-[#D4AF37]" />
+                <svg viewBox="0 0 28 18" className="w-5 h-3.5 text-[#D4AF37]" fill="none">
+                  <path d="M14 2 C16 6, 16 10, 14 14 C12 10, 12 6, 14 2 Z M11 13 C7 11, 5 7, 6 4 C9 6, 11 9, 12 13 Z M17 13 C21 11, 23 7, 22 4 C19 6, 17 9, 16 13 Z" stroke="currentColor" strokeWidth="1.1" />
+                </svg>
+                <span className="h-[1px] w-10 bg-gradient-to-l from-transparent to-[#D4AF37]" />
+            </div>
         </div>
       </div>
-    </div>
-  );
+      );
 };

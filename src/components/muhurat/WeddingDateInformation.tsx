@@ -24,9 +24,9 @@ export const WeddingDateInformation: React.FC<WeddingDateInformationProps> = ({ 
   return (
     <div className="muhurat-fade-item w-full mt-6 sm:mt-7 flex flex-col items-center text-center">
       {/* Structured Info Row with Icons & Thin Vertical Gold Dividers */}
-      <div className="flex flex-wrap items-center justify-center gap-x-3.5 gap-y-2 sm:gap-x-4 text-[#FFF4DE]/95 font-gu-sans text-xs sm:text-[13.5px] leading-relaxed max-w-[650px]">
+      <div className="flex flex-wrap items-center justify-center gap-x-3.5 gap-y-2 sm:gap-x-4 text-[#F8F6EF]/95 font-gu-sans text-xs sm:text-[13.5px] leading-relaxed max-w-[650px]">
         <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
-          <CalendarDays className="w-3.5 h-3.5 text-[#E5BD65] shrink-0" aria-hidden="true" />
+          <CalendarDays className="w-3.5 h-3.5 text-[#F5D98B] shrink-0" aria-hidden="true" />
           <span>
             {lang === 'gu'
               ? 'તા. ૨૯-૦૧-૨૦૨૭, પોષ વદ ૮ (શુક્રવાર)'
@@ -35,22 +35,22 @@ export const WeddingDateInformation: React.FC<WeddingDateInformationProps> = ({ 
         </span>
 
         <span
-          className="hidden sm:inline-block h-3.5 w-[1px] bg-[#E5BD65]/40"
+          className="hidden sm:inline-block h-3.5 w-[1px] bg-[#F5D98B]/40"
           aria-hidden="true"
         />
 
         <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
-          <Clock className="w-3.5 h-3.5 text-[#E5BD65] shrink-0" aria-hidden="true" />
+          <Clock className="w-3.5 h-3.5 text-[#F5D98B] shrink-0" aria-hidden="true" />
           <span>{lang === 'gu' ? 'સાંજે ૬:૩૦ (IST)' : '6:30 PM (IST)'}</span>
         </span>
 
         <span
-          className="hidden sm:inline-block h-3.5 w-[1px] bg-[#E5BD65]/40"
+          className="hidden sm:inline-block h-3.5 w-[1px] bg-[#F5D98B]/40"
           aria-hidden="true"
         />
 
         <span className="inline-flex items-center gap-1.5">
-          <MapPin className="w-3.5 h-3.5 text-[#E5BD65] shrink-0" aria-hidden="true" />
+          <MapPin className="w-3.5 h-3.5 text-[#F5D98B] shrink-0" aria-hidden="true" />
           <span>{lang === 'gu' ? 'રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ' : 'Rangoli Farm, Kathwada, Ahmedabad'}</span>
         </span>
       </div>
@@ -60,13 +60,13 @@ export const WeddingDateInformation: React.FC<WeddingDateInformationProps> = ({ 
         className="my-4 sm:my-5 flex items-center justify-center gap-3 w-full max-w-[520px]"
         aria-hidden="true"
       >
-        <span className="h-[1px] flex-1 bg-gradient-to-r from-transparent via-[#B88939]/65 to-[#E5BD65]/80" />
-        <svg viewBox="0 0 32 20" className="w-6 h-3.5 text-[#E5BD65] shrink-0" fill="currentColor">
+        <span className="h-[1px] flex-1 bg-gradient-to-r from-transparent via-[#B8860B]/65 to-[#F5D98B]/80" />
+        <svg viewBox="0 0 32 20" className="w-6 h-3.5 text-[#F5D98B] shrink-0" fill="currentColor">
           <path d="M16 2 C18 6, 18 10, 16 14 C14 10, 14 6, 16 2 Z" />
           <path d="M14.5 14 C10 12, 8 8, 9 4.5 C12 6.5, 14 9.5, 14.5 14 Z" fillOpacity="0.72" />
           <path d="M17.5 14 C22 12, 24 8, 23 4.5 C20 6.5, 18 9.5, 17.5 14 Z" fillOpacity="0.72" />
         </svg>
-        <span className="h-[1px] flex-1 bg-gradient-to-l from-transparent via-[#B88939]/65 to-[#E5BD65]/80" />
+        <span className="h-[1px] flex-1 bg-gradient-to-l from-transparent via-[#B8860B]/65 to-[#F5D98B]/80" />
       </div>
 
       {/* Dual Royal Action Buttons */}
@@ -76,38 +76,38 @@ export const WeddingDateInformation: React.FC<WeddingDateInformationProps> = ({ 
           href={venue.googleMapsDirectionsUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="group relative overflow-hidden cursor-pointer inline-flex items-center justify-center gap-2.5 min-h-[46px] w-full sm:w-auto px-6 py-2.5 rounded-full bg-gradient-to-b from-[#FFF7E2] via-[#F9E8BF] to-[#EAC97E] text-[#78101C] border border-[#FFF0BD] font-gu-sans text-[13.5px] sm:text-sm font-bold shadow-[0_8px_22px_rgba(18,2,4,0.45),inset_0_0_0_2px_rgba(184,137,57,0.38)] transition-[transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_26px_rgba(18,2,4,0.52)] focus-visible:outline-2 focus-visible:outline-[#FFF0BD]"
+          className="group relative overflow-hidden cursor-pointer inline-flex items-center justify-center gap-2.5 min-h-[46px] w-full sm:w-auto px-6 py-2.5 rounded-full bg-gradient-to-b from-[#FFFBF0] via-[#F5D98B] to-[#D4AF37] text-[#064E3B] border border-[#F5D98B] font-gu-sans text-[13.5px] sm:text-sm font-bold shadow-[0_8px_22px_rgba(2,44,34,0.45),inset_0_0_0_2px_rgba(184,134,11,0.38)] transition-[transform,box-shadow] duration-200 hover:-translate-y-0.5 hover:shadow-[0_12px_26px_rgba(2,44,34,0.52)] focus-visible:outline-2 focus-visible:outline-[#F5D98B]"
         >
           <span
             className="pointer-events-none absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-700 bg-gradient-to-r from-transparent via-white/55 to-transparent"
             aria-hidden="true"
           />
-          <MapPin className="relative z-10 w-4 h-4 text-[#78101C] shrink-0" aria-hidden="true" />
+          <MapPin className="relative z-10 w-4 h-4 text-[#064E3B] shrink-0" aria-hidden="true" />
           <span className="relative z-10 whitespace-nowrap">
             {lang === 'gu' ? 'લગ્ન સ્થળ — દિશા નિર્દેશ' : 'Wedding Venue — Directions'}
           </span>
           <ArrowRight
-            className="relative z-10 w-4 h-4 text-[#78101C] transition-transform duration-200 group-hover:translate-x-0.5 shrink-0"
+            className="relative z-10 w-4 h-4 text-[#064E3B] transition-transform duration-200 group-hover:translate-x-0.5 shrink-0"
             aria-hidden="true"
           />
         </a>
 
-        {/* Secondary Transparent Maroon-Gold Event Schedule Pill */}
+        {/* Secondary Transparent Emerald-Gold Event Schedule Pill */}
         <button
           type="button"
           onClick={handleOpenCeremonies}
-          className="group relative overflow-hidden cursor-pointer inline-flex items-center justify-center gap-2.5 min-h-[46px] w-full sm:w-auto px-6 py-2.5 rounded-full bg-[#48070E]/65 text-[#FFF4DE] border border-[#E5BD65]/80 font-gu-sans text-[13.5px] sm:text-sm font-medium shadow-[0_6px_18px_rgba(18,2,4,0.32)] transition-[transform,background-color,border-color] duration-200 hover:-translate-y-0.5 hover:bg-[#650810] hover:border-[#FFF0BD] focus-visible:outline-2 focus-visible:outline-[#FFF0BD]"
+          className="group relative overflow-hidden cursor-pointer inline-flex items-center justify-center gap-2.5 min-h-[46px] w-full sm:w-auto px-6 py-2.5 rounded-full bg-[#022C22]/65 text-[#F8F6EF] border border-[#F5D98B]/80 font-gu-sans text-[13.5px] sm:text-sm font-medium shadow-[0_6px_18px_rgba(2,44,34,0.32)] transition-[transform,background-color,border-color] duration-200 hover:-translate-y-0.5 hover:bg-[#064E3B] hover:border-[#F5D98B] focus-visible:outline-2 focus-visible:outline-[#F5D98B]"
         >
           <span
-            className="pointer-events-none absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-700 bg-gradient-to-r from-transparent via-[#FFF0BD]/20 to-transparent"
+            className="pointer-events-none absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-700 bg-gradient-to-r from-transparent via-[#F5D98B]/20 to-transparent"
             aria-hidden="true"
           />
-          <CalendarDays className="relative z-10 w-4 h-4 text-[#E5BD65] shrink-0" aria-hidden="true" />
+          <CalendarDays className="relative z-10 w-4 h-4 text-[#F5D98B] shrink-0" aria-hidden="true" />
           <span className="relative z-10 whitespace-nowrap">
             {lang === 'gu' ? 'કાર્યક્રમની વિગત' : 'Event Schedule'}
           </span>
           <ArrowRight
-            className="relative z-10 w-4 h-4 text-[#E5BD65] transition-transform duration-200 group-hover:translate-x-0.5 shrink-0"
+            className="relative z-10 w-4 h-4 text-[#F5D98B] transition-transform duration-200 group-hover:translate-x-0.5 shrink-0"
             aria-hidden="true"
           />
         </button>

@@ -2,29 +2,29 @@
   color-scheme: only light;
   forced-color-adjust: none;
   /* Unified Royal Gujarati Heritage Palette */
-  --color-royal-ivory: #FBF6EB;
-  --color-warm-cream: #F4EADB;
-  --color-soft-parchment: #FFF9EF;
-  --color-royal-maroon: #781E25;
-  --color-deep-burgundy: #48070E;
-  --color-antique-gold: #B89452;
-  --color-champagne-gold: #E5C578;
-  --color-metallic-highlight: #FFF1C6;
-  --color-botanical-green: #687A4C;
-  --color-primary-text: #38271F;
-  --color-muted-text: #756456;
+  --color-royal-ivory: #FFFBF0;
+  --color-warm-cream: #F7F1DF;
+  --color-soft-parchment: #FFFDF6;
+  --color-royal-maroon: #064E3B;
+  --color-deep-burgundy: #022C22;
+  --color-antique-gold: #B8860B;
+  --color-champagne-gold: #F5D98B;
+  --color-metallic-highlight: #FAF0C8;
+  --color-botanical-green: #0B6B50;
+  --color-primary-text: #163B30;
+  --color-muted-text: #345B4E;
 
   /* Backward-compatible semantic aliases */
-  --color-royal-red: #8B101A;
-  --color-deep-maroon: #650C15;
-  --color-rich-burgundy: #490C14;
-  --color-warm-ivory: #FBF6EB;
-  --color-cream-paper: #F4EADB;
-  --color-sandstone-beige: #E8D9B9;
-  --color-dark-brown: #38271F;
-  --color-ink-soft: #756456;
-  --color-marigold: #D98218;
-  --color-haldi: #E5A93B;
+  --color-royal-red: #064E3B;
+  --color-deep-maroon: #022C22;
+  --color-rich-burgundy: #022C22;
+  --color-warm-ivory: #FFFBF0;
+  --color-cream-paper: #F7F1DF;
+  --color-sandstone-beige: #EFE6CC;
+  --color-dark-brown: #163B30;
+  --color-ink-soft: #345B4E;
+  --color-marigold: #D4AF37;
+  --color-haldi: #F5D98B;
 
   /* Typography */
   --font-gu-serif: 'Noto Serif Gujarati', 'Rasa', Georgia, serif;
@@ -35,7 +35,7 @@
   --font-en-script: 'Great Vibes', 'Cormorant Garamond', cursive;
 
   /* Elevation & Motion */
-  --shadow-heritage-card: 0 22px 54px rgba(56, 39, 31, 0.12);
+  --shadow-heritage-card: 0 22px 54px rgba(22, 59, 48, 0.12);
   --ease-royal: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-soft: cubic-bezier(0.25, 0.46, 0.45, 0.94);
 

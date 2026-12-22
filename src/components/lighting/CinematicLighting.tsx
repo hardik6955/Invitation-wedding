@@ -27,7 +27,7 @@ export const CinematicLighting: React.FC<CinematicLightingProps> = ({
           className="absolute -top-1/4 -left-1/4 w-[140%] h-[140%] opacity-25"
           style={{
             background:
-              'conic-gradient(from 122deg at 18% 12%, transparent 0deg, rgba(255, 224, 150, 0.28) 14deg, transparent 30deg, rgba(220, 193, 138, 0.16) 44deg, transparent 62deg)',
+              'conic-gradient(from 122deg at 18% 12%, transparent 0deg, rgba(245, 217, 139, 0.28) 14deg, transparent 30deg, rgba(212, 175, 55, 0.16) 44deg, transparent 62deg)',
           }}
         />
       </div>
@@ -44,7 +44,7 @@ export const CinematicLighting: React.FC<CinematicLightingProps> = ({
           className="absolute inset-0 opacity-65"
           style={{
             background:
-              'radial-gradient(ellipse 65% 45% at 50% 44%, rgba(229, 169, 59, 0.14) 0%, rgba(197, 160, 90, 0.05) 45%, transparent 78%)',
+              'radial-gradient(ellipse 65% 45% at 50% 44%, rgba(212, 175, 55, 0.14) 0%, rgba(184, 134, 11, 0.05) 45%, transparent 78%)',
           }}
         />
       </div>
@@ -61,7 +61,7 @@ export const CinematicLighting: React.FC<CinematicLightingProps> = ({
           className="absolute inset-0"
           style={{
             background:
-              'radial-gradient(circle at 50% 38%, rgba(255, 248, 228, 0.72) 0%, rgba(244, 234, 212, 0.25) 55%, rgba(210, 186, 145, 0.18) 100%)',
+              'radial-gradient(circle at 50% 38%, rgba(255, 251, 240, 0.72) 0%, rgba(247, 241, 223, 0.25) 55%, rgba(239, 230, 204, 0.18) 100%)',
           }}
         />
       </div>
@@ -78,7 +78,7 @@ export const CinematicLighting: React.FC<CinematicLightingProps> = ({
           className="absolute inset-0"
           style={{
             background:
-              'radial-gradient(circle at 18% 20%, rgba(229, 169, 59, 0.16) 0%, transparent 45%), radial-gradient(circle at 82% 24%, rgba(229, 169, 59, 0.14) 0%, transparent 42%), radial-gradient(ellipse at 50% 85%, rgba(36, 6, 9, 0.45) 0%, transparent 68%)',
+              'radial-gradient(circle at 18% 20%, rgba(212, 175, 55, 0.16) 0%, transparent 45%), radial-gradient(circle at 82% 24%, rgba(212, 175, 55, 0.14) 0%, transparent 42%), radial-gradient(ellipse at 50% 85%, rgba(2, 44, 34, 0.45) 0%, transparent 68%)',
           }}
         />
       </div>
@@ -94,7 +94,7 @@ export const CinematicLighting: React.FC<CinematicLightingProps> = ({
         className="absolute inset-0"
         style={{
           background:
-            'radial-gradient(circle at 50% 52%, rgba(220, 193, 138, 0.14) 0%, transparent 56%), radial-gradient(circle at 15% 15%, rgba(245, 166, 35, 0.15) 0%, transparent 34%), radial-gradient(circle at 85% 15%, rgba(245, 166, 35, 0.15) 0%, transparent 34%)',
+            'radial-gradient(circle at 50% 52%, rgba(245, 217, 139, 0.14) 0%, transparent 56%), radial-gradient(circle at 15% 15%, rgba(212, 175, 55, 0.15) 0%, transparent 34%), radial-gradient(circle at 85% 15%, rgba(212, 175, 55, 0.15) 0%, transparent 34%)',
         }}
       />
     </div>

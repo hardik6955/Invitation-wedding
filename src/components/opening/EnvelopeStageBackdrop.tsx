@@ -43,7 +43,7 @@ export const EnvelopeStageBackdrop: React.FC<EnvelopeStageBackdropProps> = ({
         className="absolute inset-0"
         style={{
           background:
-            'radial-gradient(ellipse 70% 60% at 50% 45%, #8B101A 0%, #5B0A12 52%, #290307 100%)',
+            'radial-gradient(ellipse 70% 60% at 50% 45%, #0B6B50 0%, #064E3B 52%, #022C22 100%)',
         }}
       />
 
@@ -74,7 +74,7 @@ export const EnvelopeStageBackdrop: React.FC<EnvelopeStageBackdropProps> = ({
         className="absolute inset-x-0 bottom-0 h-28 sm:h-36"
         style={{
           background:
-            'linear-gradient(180deg, transparent 0%, rgba(22, 2, 5, 0.72) 65%, rgba(16, 1, 4, 0.94) 100%)',
+            'linear-gradient(180deg, transparent 0%, rgba(2, 44, 34, 0.72) 65%, rgba(2, 44, 34, 0.94) 100%)',
         }}
       />
 
@@ -87,11 +87,11 @@ export const EnvelopeStageBackdrop: React.FC<EnvelopeStageBackdropProps> = ({
         <svg viewBox="0 0 1440 420" className="w-full h-full" preserveAspectRatio="none" fill="none">
           <defs>
             <linearGradient id="phase2ArchGold" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stopColor="#9E7429" />
-              <stop offset="25%" stopColor="#E9CC84" />
-              <stop offset="50%" stopColor="#FFF0BD" />
-              <stop offset="75%" stopColor="#E9CC84" />
-              <stop offset="100%" stopColor="#9E7429" />
+              <stop offset="0%" stopColor="#B8860B" />
+              <stop offset="25%" stopColor="#D4AF37" />
+              <stop offset="50%" stopColor="#F5D98B" />
+              <stop offset="75%" stopColor="#D4AF37" />
+              <stop offset="100%" stopColor="#B8860B" />
             </linearGradient>
           </defs>
           <path
@@ -102,7 +102,7 @@ export const EnvelopeStageBackdrop: React.FC<EnvelopeStageBackdropProps> = ({
           />
           <path
             d="M0 338 C52 304, 62 256, 46 226 C94 206, 120 168, 116 134 C166 120, 206 88, 218 52 C278 54, 336 30, 396 12 L1044 12 C1104 30, 1162 54, 1222 52 C1234 88, 1274 120, 1324 134 C1320 168, 1346 206, 1394 226 C1378 256, 1388 304, 1440 338"
-            stroke="#C5A05A"
+            stroke="#D4AF37"
             strokeWidth="1.05"
             opacity="0.48"
           />
@@ -119,7 +119,7 @@ export const EnvelopeStageBackdrop: React.FC<EnvelopeStageBackdropProps> = ({
           <img
             src="/assets/ornaments/arch-jasmine-corner.webp"
             alt=""
-            className="w-full h-auto drop-shadow-[0_12px_22px_rgba(18,2,4,0.48)]"
+            className="w-full h-auto drop-shadow-[0_12px_22px_rgba(2,44,34,0.48)]"
           />
         </picture>
       </div>
@@ -133,7 +133,7 @@ export const EnvelopeStageBackdrop: React.FC<EnvelopeStageBackdropProps> = ({
           <img
             src="/assets/ornaments/arch-jasmine-corner.webp"
             alt=""
-            className="w-full h-auto drop-shadow-[0_12px_22px_rgba(18,2,4,0.48)]"
+            className="w-full h-auto drop-shadow-[0_12px_22px_rgba(2,44,34,0.48)]"
           />
         </picture>
       </div>
@@ -152,7 +152,7 @@ export const EnvelopeStageBackdrop: React.FC<EnvelopeStageBackdropProps> = ({
             <img
               src="/assets/ornaments/hanging-jasmine-bell.webp"
               alt=""
-              className="w-full h-auto drop-shadow-[0_14px_20px_rgba(15,2,4,0.52)]"
+              className="w-full h-auto drop-shadow-[0_14px_20px_rgba(2,44,34,0.52)]"
             />
           </picture>
         </div>
@@ -171,7 +171,7 @@ export const EnvelopeStageBackdrop: React.FC<EnvelopeStageBackdropProps> = ({
             <img
               src="/assets/ornaments/hanging-jasmine-bell.webp"
               alt=""
-              className="w-full h-auto drop-shadow-[0_14px_20px_rgba(15,2,4,0.52)]"
+              className="w-full h-auto drop-shadow-[0_14px_20px_rgba(2,44,34,0.52)]"
             />
           </picture>
         </div>
@@ -208,7 +208,7 @@ export const EnvelopeStageBackdrop: React.FC<EnvelopeStageBackdropProps> = ({
           <img
             src="/assets/ornaments/pedestal-diya-left.webp"
             alt=""
-            className="w-full h-auto drop-shadow-[0_18px_28px_rgba(10,1,3,0.68)]"
+            className="w-full h-auto drop-shadow-[0_18px_28px_rgba(2,44,34,0.68)]"
           />
         </picture>
       </div>
@@ -232,7 +232,7 @@ export const EnvelopeStageBackdrop: React.FC<EnvelopeStageBackdropProps> = ({
           <img
             src="/assets/ornaments/pedestal-diya-right.webp"
             alt=""
-            className="w-full h-auto drop-shadow-[0_18px_28px_rgba(10,1,3,0.68)]"
+            className="w-full h-auto drop-shadow-[0_18px_28px_rgba(2,44,34,0.68)]"
           />
         </picture>
       </div>

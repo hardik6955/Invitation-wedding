@@ -65,26 +65,26 @@ export const ExpandedMapDialog: React.FC<ExpandedMapDialogProps> = ({
       aria-modal="true"
       aria-labelledby={headingId}
       onClick={onClose}
-      className="fixed inset-0 z-[85] bg-[#240609]/85 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6"
+      className="fixed inset-0 z-[85] bg-[#022C22]/85 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6"
     >
       <div
         onClick={(e) => e.stopPropagation()}
-        className="w-full max-w-4xl rounded-2xl border border-[#B89452] bg-[#FBF6EB] shadow-[0_32px_80px_rgba(12,2,4,0.65)] overflow-hidden"
+        className="w-full max-w-4xl rounded-2xl border border-[#B8860B] bg-[#FFFBF0] shadow-[0_32px_80px_rgba(2,44,34,0.65)] overflow-hidden"
       >
         {/* Header Bar */}
-        <div className="flex items-center justify-between gap-3 px-4 py-3.5 sm:px-6 border-b border-[#B89452]/40 bg-[#FFF9EF]">
+        <div className="flex items-center justify-between gap-3 px-4 py-3.5 sm:px-6 border-b border-[#B8860B]/40 bg-[#FFFBF0]">
           <div className="flex items-center gap-3 min-w-0">
-            <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#F4EADB] border border-[#B89452]/75 shrink-0">
-              <MapPin className="w-4 h-4 text-[#781E25]" aria-hidden="true" />
+            <span className="inline-flex items-center justify-center w-9 h-9 rounded-full bg-[#F7F1DF] border border-[#B8860B]/75 shrink-0">
+              <MapPin className="w-4 h-4 text-[#064E3B]" aria-hidden="true" />
             </span>
             <div className="min-w-0">
               <h3
                 id={headingId}
-                className="font-gu-display text-lg sm:text-xl font-bold text-[#38271F] truncate"
+                className="font-gu-display text-lg sm:text-xl font-bold text-[#163B30] truncate"
               >
                 {venue.name[lang]}
               </h3>
-              <p className="font-gu-sans text-xs text-[#756456] truncate">
+              <p className="font-gu-sans text-xs text-[#345B4E] truncate">
                 {venue.address[lang]}
               </p>
             </div>
@@ -95,14 +95,14 @@ export const ExpandedMapDialog: React.FC<ExpandedMapDialogProps> = ({
             type="button"
             onClick={onClose}
             aria-label={lang === 'gu' ? 'નકશો બંધ કરો' : 'Close expanded map'}
-            className="cursor-pointer inline-flex items-center justify-center w-11 h-11 rounded-full bg-[#F4EADB] text-[#781E25] border border-[#B89452]/65 hover:bg-[#781E25] hover:text-[#FBF6EB] transition-colors shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#781E25]"
+            className="cursor-pointer inline-flex items-center justify-center w-11 h-11 rounded-full bg-[#F7F1DF] text-[#064E3B] border border-[#B8860B]/65 hover:bg-[#064E3B] hover:text-[#F8F6EF] transition-colors shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#064E3B]"
           >
             <X className="w-5 h-5" aria-hidden="true" />
           </button>
         </div>
 
         {/* Enlarged Interactive Map Container */}
-        <div className="relative h-[58vh] min-h-[320px] max-h-[580px] w-full bg-[#F4EADB]">
+        <div className="relative h-[58vh] min-h-[320px] max-h-[580px] w-full bg-[#F7F1DF]">
           <VenueMapFallbackBackdrop lang={lang} />
           <iframe
             title={
@@ -118,17 +118,17 @@ export const ExpandedMapDialog: React.FC<ExpandedMapDialogProps> = ({
         </div>
 
         {/* Modal Footer */}
-        <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6 border-t border-[#B89452]/35 bg-[#FFF9EF]">
-          <p className="font-gu-sans text-xs text-[#756456]">
+        <div className="flex flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6 border-t border-[#B8860B]/35 bg-[#FFFBF0]">
+          <p className="font-gu-sans text-xs text-[#345B4E]">
             {venue.directionsNote[lang]}
           </p>
           <a
             href={venue.googleMapsDirectionsUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="cursor-pointer inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2 rounded-full bg-[#781E25] text-[#FBF6EB] font-gu-sans text-xs sm:text-sm font-semibold hover:bg-[#48070E] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#781E25]"
+            className="cursor-pointer inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2 rounded-full bg-[#064E3B] text-[#F8F6EF] font-gu-sans text-xs sm:text-sm font-semibold hover:bg-[#022C22] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#064E3B]"
           >
-            <Navigation className="w-4 h-4 text-[#E5C578]" aria-hidden="true" />
+            <Navigation className="w-4 h-4 text-[#F5D98B]" aria-hidden="true" />
             <span>{lang === 'gu' ? 'દિશા નિર્દેશ મેળવો' : 'Get Directions'}</span>
           </a>
         </div>

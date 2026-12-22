@@ -16,8 +16,8 @@ export const SectionHeader: React.FC<SectionHeaderProps> = ({
   dividerTone = tone === 'on-maroon' ? 'ivory' : 'gold',
   align = 'center',
 }) => {
-  const eyebrowColor = tone === 'on-maroon' ? 'text-[#DCC18A]' : 'text-[#8B101A]';
-  const headingColor = tone === 'on-maroon' ? 'text-[#FAF5E8]' : 'text-[#35231C]';
+  const eyebrowColor = tone === 'on-maroon' ? 'text-[#F5D98B]' : 'text-[#064E3B]';
+  const headingColor = tone === 'on-maroon' ? 'text-[#F8F6EF]' : 'text-[#163B30]';
   const alignment = align === 'center' ? 'text-center items-center' : 'text-left items-start';
 
   return (

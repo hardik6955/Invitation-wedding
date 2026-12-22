@@ -45,10 +45,10 @@ export const FloatingParticles: React.FC<FloatingParticlesProps> = ({
               height: `${p.size * 1.35}px`,
               background:
                 idx % 3 === 0
-                  ? 'linear-gradient(135deg, #F5A623, #D96614)'
+                  ? 'linear-gradient(135deg, #F5D98B, #B8860B)'
                   : idx % 3 === 1
-                    ? 'linear-gradient(135deg, #F2C96B, #E68A1E)'
-                    : 'linear-gradient(135deg, #C73E49, #8B101A)',
+                    ? 'linear-gradient(135deg, #D4AF37, #B8860B)'
+                    : 'linear-gradient(135deg, #0B6B50, #064E3B)',
               opacity: 0.7,
               animation: `petal-drift ${p.duration}s linear ${p.delay}s infinite`,
             }}
@@ -56,14 +56,14 @@ export const FloatingParticles: React.FC<FloatingParticlesProps> = ({
         ) : (
           <span
             key={idx}
-            className="absolute rounded-full bg-[#DCC18A]"
+            className="absolute rounded-full bg-[#F5D98B]"
             style={{
               left: `${p.left}%`,
               top: `${p.topOffset}%`,
               width: `${p.size}px`,
               height: `${p.size}px`,
               opacity: 0.42,
-              boxShadow: '0 0 8px rgba(220, 193, 138, 0.55)',
+              boxShadow: '0 0 8px rgba(245, 217, 139, 0.55)',
               animation: `float-gentle ${4 + (idx % 4)}s ease-in-out ${p.delay}s infinite`,
             }}
           />

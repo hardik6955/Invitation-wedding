@@ -107,7 +107,7 @@ export const Section10Memories: React.FC<Section10MemoriesProps> = ({ lang }) =>
     <section
       id="memories"
       ref={sectionRef}
-      className="relative bg-[#F4EADB] paper-grain py-14 sm:py-20 px-3.5 sm:px-8 overflow-x-clip border-t border-[#B89452]/25"
+      className="relative bg-[#F7F1DF] paper-grain py-14 sm:py-20 px-3.5 sm:px-8 overflow-x-clip border-t border-[#B8860B]/25"
     >
       <div className="relative z-10 max-w-5xl mx-auto">
         <SectionHeader
@@ -118,17 +118,17 @@ export const Section10Memories: React.FC<Section10MemoriesProps> = ({ lang }) =>
 
         <p
           data-reveal
-          className="mt-1 mb-8 text-center text-xs sm:text-sm font-gu-sans text-[#756456] max-w-xl mx-auto"
+          className="mt-1 mb-8 text-center text-xs sm:text-sm font-gu-sans text-[#345B4E] max-w-xl mx-auto"
         >
           {lang === 'gu'
-            ? 'ચિ. આકાશ અને ચિ. પલકની સ્નેહભરી તસવીર તથા શુભ પ્રસંગોની ઝલક — પૂર્ણ ચિત્ર જોવા ક્લિક કરો.'
-            : 'Genuine portrait of Akash & Palak alongside sacred celebration keepsakes — tap any frame to inspect.'}
+            ? 'ચિ. હાર્દિક અને ચિ. વંદનાની સ્નેહભરી તસવીર તથા શુભ પ્રસંગોની ઝલક — પૂર્ણ ચિત્ર જોવા ક્લિક કરો.'
+            : 'Genuine portrait of Hardik & Vandana alongside sacred celebration keepsakes — tap any frame to inspect.'}
         </p>
 
         {/* Hanging String Line (Desktop/Tablet) */}
         <div className="relative pt-4" data-reveal>
           <div
-            className="hidden lg:block absolute top-4 left-4 right-4 h-[2px] bg-gradient-to-r from-transparent via-[#B89452] to-transparent"
+            className="hidden lg:block absolute top-4 left-4 right-4 h-[2px] bg-gradient-to-r from-transparent via-[#B8860B] to-transparent"
             aria-hidden="true"
           />
 
@@ -137,10 +137,10 @@ export const Section10Memories: React.FC<Section10MemoriesProps> = ({ lang }) =>
               <div key={item.id} className="relative flex flex-col items-center">
                 {/* Brass Hanging Clip */}
                 <div
-                  className="relative z-20 -mb-2 w-4 sm:w-5 h-6 sm:h-7 rounded-sm bg-gradient-to-b from-[#EDD39B] to-[#A67D32] border border-[#48070E]/30 shadow-sm flex items-center justify-center"
+                  className="relative z-20 -mb-2 w-4 sm:w-5 h-6 sm:h-7 rounded-sm bg-gradient-to-b from-[#F5D98B] to-[#B8860B] border border-[#022C22]/30 shadow-sm flex items-center justify-center"
                   aria-hidden="true"
                 >
-                  <span className="w-1 sm:w-1.5 h-3 sm:h-3.5 rounded-full bg-[#48070E]/35" />
+                  <span className="w-1 sm:w-1.5 h-3 sm:h-3.5 rounded-full bg-[#022C22]/35" />
                 </div>
 
                 {/* Polaroid Card Button (compact 2x2 grid on mobile, gentle tilt & swing on sm+) */}
@@ -149,9 +149,9 @@ export const Section10Memories: React.FC<Section10MemoriesProps> = ({ lang }) =>
                   onClick={() => setActiveIndex(idx)}
                   aria-label={`${item.title[lang]} — ${lang === 'gu' ? 'મોટું ચિત્ર જુઓ' : 'View larger'}`}
                   style={{ ['--tilt' as string]: `${item.tiltDeg}deg` }}
-                  className="group cursor-pointer w-full max-w-[260px] rounded-md bg-[#FFFDF8] p-2 sm:p-3 pb-3.5 sm:pb-5 border border-[#B89452]/45 shadow-[0_14px_30px_rgba(56,39,31,0.14)] text-center transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] sm:[transform:rotate(var(--tilt))] hover:rotate-0 hover:-translate-y-1.5 hover:shadow-[0_20px_40px_rgba(72,7,14,0.22)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#781E25]"
+                  className="group cursor-pointer w-full max-w-[260px] rounded-md bg-[#FFFBF0] p-2 sm:p-3 pb-3.5 sm:pb-5 border border-[#B8860B]/45 shadow-[0_14px_30px_rgba(22,59,48,0.14)] text-center transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] sm:[transform:rotate(var(--tilt))] hover:rotate-0 hover:-translate-y-1.5 hover:shadow-[0_20px_40px_rgba(2,44,34,0.22)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#064E3B]"
                 >
-                  <div className="relative aspect-square w-full overflow-hidden bg-[#FBF6EB] border border-[#B89452]/25">
+                  <div className="relative aspect-square w-full overflow-hidden bg-[#FFFBF0] border border-[#B8860B]/25">
                     <picture>
                       {item.imageSrcSet && (
                         <source
@@ -175,10 +175,10 @@ export const Section10Memories: React.FC<Section10MemoriesProps> = ({ lang }) =>
                     <MemoryFabricCover index={idx} reducedMotion={perf.reducedMotion} />
                   </div>
 
-                  <h3 className="mt-2.5 sm:mt-3.5 font-gu-display text-[15px] sm:text-lg font-semibold text-[#38271F] leading-snug">
+                  <h3 className="mt-2.5 sm:mt-3.5 font-gu-display text-[15px] sm:text-lg font-semibold text-[#163B30] leading-snug">
                     {renderMemoryTitle(item)}
                   </h3>
-                  <p className="mt-0.5 text-[11px] sm:text-xs font-gu-sans text-[#781E25]/88 leading-tight">
+                  <p className="mt-0.5 text-[11px] sm:text-xs font-gu-sans text-[#064E3B]/88 leading-tight">
                     {item.subtitle[lang]}
                   </p>
                 </button>
@@ -207,7 +207,7 @@ export const Section10Memories: React.FC<Section10MemoriesProps> = ({ lang }) =>
               else showNext();
             }
           }}
-          className="fixed inset-0 z-[80] bg-[#240609]/92 backdrop-blur-sm flex items-center justify-center p-4 sm:p-8"
+          className="fixed inset-0 z-[80] bg-[#022C22]/92 backdrop-blur-sm flex items-center justify-center p-4 sm:p-8"
         >
           {/* Close Button */}
           <button
@@ -215,7 +215,7 @@ export const Section10Memories: React.FC<Section10MemoriesProps> = ({ lang }) =>
             type="button"
             onClick={closeModal}
             aria-label={lang === 'gu' ? 'ચિત્ર બંધ કરો' : 'Close gallery view'}
-            className="cursor-pointer absolute top-4 right-4 z-20 inline-flex items-center justify-center w-11 h-11 rounded-full bg-[#490C14] text-[#FAF5E8] border border-[#C5A05A]/60 hover:bg-[#8B101A] transition-colors"
+            className="cursor-pointer absolute top-4 right-4 z-20 inline-flex items-center justify-center w-11 h-11 rounded-full bg-[#022C22] text-[#F8F6EF] border border-[#D4AF37]/60 hover:bg-[#064E3B] transition-colors"
           >
             <X className="w-5 h-5" aria-hidden="true" />
           </button>
@@ -228,7 +228,7 @@ export const Section10Memories: React.FC<Section10MemoriesProps> = ({ lang }) =>
               showPrev();
             }}
             aria-label={lang === 'gu' ? 'અગાઉનું ચિત્ર' : 'Previous memory'}
-            className="cursor-pointer hidden sm:inline-flex items-center justify-center w-12 h-12 rounded-full bg-[#490C14]/85 text-[#FAF5E8] border border-[#C5A05A]/60 hover:bg-[#8B101A] transition-colors mr-3 shrink-0"
+            className="cursor-pointer hidden sm:inline-flex items-center justify-center w-12 h-12 rounded-full bg-[#022C22]/85 text-[#F8F6EF] border border-[#D4AF37]/60 hover:bg-[#064E3B] transition-colors mr-3 shrink-0"
           >
             <ChevronLeft className="w-6 h-6" aria-hidden="true" />
           </button>
@@ -236,9 +236,9 @@ export const Section10Memories: React.FC<Section10MemoriesProps> = ({ lang }) =>
           {/* Polaroid Lightbox Frame */}
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-md rounded-xl bg-[#FFFDF8] p-4 sm:p-6 shadow-[0_28px_72px_rgba(0,0,0,0.55)] border border-[#C5A05A]/65 text-center"
+            className="relative w-full max-w-md rounded-xl bg-[#FFFBF0] p-4 sm:p-6 shadow-[0_28px_72px_rgba(0,0,0,0.55)] border border-[#D4AF37]/65 text-center"
           >
-            <div className="aspect-square w-full overflow-hidden rounded-md bg-[#FAF5E8] border border-[#C5A05A]/30">
+            <div className="aspect-square w-full overflow-hidden rounded-md bg-[#FFFBF0] border border-[#D4AF37]/30">
               <picture>
                 <source type="image/webp" srcSet={activeItem.imageSrcSet || activeItem.imageSrc} />
                 <img
@@ -249,13 +249,13 @@ export const Section10Memories: React.FC<Section10MemoriesProps> = ({ lang }) =>
               </picture>
             </div>
 
-            <p className="mt-4 text-xs font-gu-sans font-semibold text-[#8B101A]">
+            <p className="mt-4 text-xs font-gu-sans font-semibold text-[#064E3B]">
               {activeItem.subtitle[lang]}
             </p>
-            <h3 className="mt-1 font-gu-display text-2xl font-bold text-[#35231C]">
+            <h3 className="mt-1 font-gu-display text-2xl font-bold text-[#163B30]">
               {renderMemoryTitle(activeItem)}
             </h3>
-            <p className="mt-2 font-gu-serif text-sm sm:text-base text-[#5C3F38] leading-relaxed">
+            <p className="mt-2 font-gu-serif text-sm sm:text-base text-[#345B4E] leading-relaxed">
               {activeItem.caption[lang]}
             </p>
 
@@ -264,18 +264,18 @@ export const Section10Memories: React.FC<Section10MemoriesProps> = ({ lang }) =>
               <button
                 type="button"
                 onClick={showPrev}
-                className="cursor-pointer inline-flex items-center justify-center gap-1 min-h-[44px] px-4 rounded-full bg-[#F4EAD4] text-[#490C14] border border-[#C5A05A] text-xs font-gu-sans font-medium"
+                className="cursor-pointer inline-flex items-center justify-center gap-1 min-h-[44px] px-4 rounded-full bg-[#F7F1DF] text-[#064E3B] border border-[#D4AF37] text-xs font-gu-sans font-medium"
               >
                 <ChevronLeft className="w-4 h-4" aria-hidden="true" />
                 <span>{lang === 'gu' ? 'અગાઉ' : 'Prev'}</span>
               </button>
-              <span className="text-xs font-gu-sans text-[#5C3F38]">
+              <span className="text-xs font-gu-sans text-[#345B4E]">
                 {(activeIndex ?? 0) + 1} / {memories.length}
               </span>
               <button
                 type="button"
                 onClick={showNext}
-                className="cursor-pointer inline-flex items-center justify-center gap-1 min-h-[44px] px-4 rounded-full bg-[#F4EAD4] text-[#490C14] border border-[#C5A05A] text-xs font-gu-sans font-medium"
+                className="cursor-pointer inline-flex items-center justify-center gap-1 min-h-[44px] px-4 rounded-full bg-[#F7F1DF] text-[#064E3B] border border-[#D4AF37] text-xs font-gu-sans font-medium"
               >
                 <span>{lang === 'gu' ? 'આગળ' : 'Next'}</span>
                 <ChevronRight className="w-4 h-4" aria-hidden="true" />
@@ -291,7 +291,7 @@ export const Section10Memories: React.FC<Section10MemoriesProps> = ({ lang }) =>
               showNext();
             }}
             aria-label={lang === 'gu' ? 'આગળનું ચિત્ર' : 'Next memory'}
-            className="cursor-pointer hidden sm:inline-flex items-center justify-center w-12 h-12 rounded-full bg-[#490C14]/85 text-[#FAF5E8] border border-[#C5A05A]/60 hover:bg-[#8B101A] transition-colors ml-3 shrink-0"
+            className="cursor-pointer hidden sm:inline-flex items-center justify-center w-12 h-12 rounded-full bg-[#022C22]/85 text-[#F8F6EF] border border-[#D4AF37]/60 hover:bg-[#064E3B] transition-colors ml-3 shrink-0"
           >
             <ChevronRight className="w-6 h-6" aria-hidden="true" />
           </button>

@@ -16,12 +16,12 @@ export const RoyalClosingBackground: React.FC<RoyalClosingBackgroundProps> = ({
       className={`pointer-events-none absolute inset-0 overflow-hidden ${className}`}
       aria-hidden="true"
     >
-      {/* Base Royal Burgundy -> Crimson Ambient Hearth Gradient */}
+      {/* Base Deep Emerald Ambient Hearth Gradient */}
       <div
         className="absolute inset-0"
         style={{
           background:
-            'radial-gradient(ellipse 68% 64% at 50% 44%, rgba(148, 28, 40, 0.94) 0%, rgba(120, 13, 24, 0.98) 44%, rgba(72, 7, 14, 1) 100%)',
+            'radial-gradient(ellipse 68% 64% at 50% 44%, rgba(11, 107, 80, 0.94) 0%, rgba(6, 78, 59, 0.98) 44%, rgba(2, 44, 34, 1) 100%)',
         }}
       />
 
@@ -30,8 +30,8 @@ export const RoyalClosingBackground: React.FC<RoyalClosingBackgroundProps> = ({
         className="absolute inset-0 opacity-[0.065]"
         style={{
           backgroundImage: `
-            radial-gradient(circle at 24px 24px, rgba(229, 197, 120, 0.45) 1px, transparent 1.2px),
-            radial-gradient(circle at 0px 0px, rgba(255, 241, 198, 0.35) 0.8px, transparent 1px)
+            radial-gradient(circle at 24px 24px, rgba(245, 217, 139, 0.45) 1px, transparent 1.2px),
+            radial-gradient(circle at 0px 0px, rgba(248, 246, 239, 0.35) 0.8px, transparent 1px)
           `,
           backgroundSize: '48px 48px',
         }}
@@ -44,7 +44,7 @@ export const RoyalClosingBackground: React.FC<RoyalClosingBackgroundProps> = ({
         className="hidden sm:block absolute inset-0 w-full h-full opacity-[0.055]"
         fill="none"
       >
-        <g stroke="#E5C578" strokeWidth="1.2">
+        <g stroke="#F5D98B" strokeWidth="1.2">
           <circle cx="58" cy="310" r="110" strokeDasharray="4 6" />
           <circle cx="58" cy="310" r="76" />
           <path d="M58 190 Q96 250 58 310 Q20 250 58 190 Z" />
@@ -61,14 +61,14 @@ export const RoyalClosingBackground: React.FC<RoyalClosingBackgroundProps> = ({
         className="absolute inset-x-0 top-0 h-8"
         style={{
           background:
-            'linear-gradient(180deg, rgba(251, 246, 235, 0.14) 0%, rgba(184, 148, 82, 0.10) 24%, rgba(72, 7, 14, 0) 100%)',
+            'linear-gradient(180deg, rgba(255, 251, 240, 0.14) 0%, rgba(184, 134, 11, 0.10) 24%, rgba(2, 44, 34, 0) 100%)',
         }}
       />
       <div
         className="absolute inset-x-0 top-0 h-px opacity-55"
         style={{
           background:
-            'linear-gradient(90deg, transparent 4%, #B89452 28%, #E5C578 50%, #B89452 72%, transparent 96%)',
+            'linear-gradient(90deg, transparent 4%, #B8860B 28%, #F5D98B 50%, #B8860B 72%, transparent 96%)',
         }}
       />
 
@@ -77,7 +77,7 @@ export const RoyalClosingBackground: React.FC<RoyalClosingBackgroundProps> = ({
         className="absolute inset-x-0 top-[10%] bottom-[16%] mx-auto max-w-3xl blur-3xl opacity-30"
         style={{
           background:
-            'radial-gradient(ellipse at 50% 42%, rgba(229, 197, 120, 0.28) 0%, rgba(148, 28, 40, 0.12) 48%, transparent 74%)',
+            'radial-gradient(ellipse at 50% 42%, rgba(245, 217, 139, 0.28) 0%, rgba(11, 107, 80, 0.12) 48%, transparent 74%)',
         }}
       />
     </div>

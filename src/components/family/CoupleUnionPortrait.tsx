@@ -26,7 +26,7 @@ export const CoupleUnionPortrait: React.FC<CoupleUnionPortraitProps> = ({
             }`}
             style={{
               background:
-                'radial-gradient(circle, rgba(229, 197, 120, 0.36) 0%, rgba(184, 148, 82, 0.14) 56%, rgba(251, 246, 235, 0) 76%)',
+                'radial-gradient(circle, rgba(245, 217, 139, 0.36) 0%, rgba(184, 134, 11, 0.14) 56%, rgba(255, 251, 240, 0) 76%)',
             }}
             aria-hidden="true"
           />
@@ -41,9 +41,9 @@ export const CoupleUnionPortrait: React.FC<CoupleUnionPortraitProps> = ({
           >
             <defs>
               <linearGradient id="coupleAuraGold" x1="24" y1="24" x2="336" y2="336" gradientUnits="userSpaceOnUse">
-                <stop offset="0%" stopColor="#FFF1C6" />
-                <stop offset="45%" stopColor="#D6B067" />
-                <stop offset="100%" stopColor="#94713C" />
+                <stop offset="0%" stopColor="#F5D98B" />
+                <stop offset="45%" stopColor="#D4AF37" />
+                <stop offset="100%" stopColor="#B8860B" />
               </linearGradient>
             </defs>
 
@@ -62,7 +62,7 @@ export const CoupleUnionPortrait: React.FC<CoupleUnionPortraitProps> = ({
                 cx="180"
                 cy="180"
                 r="161"
-                stroke="#B89452"
+                stroke="#B8860B"
                 strokeWidth="0.9"
                 strokeDasharray="16 8"
                 strokeOpacity="0.45"
@@ -78,7 +78,7 @@ export const CoupleUnionPortrait: React.FC<CoupleUnionPortraitProps> = ({
                     cx={x.toFixed(1)}
                     cy={y.toFixed(1)}
                     r="2.4"
-                    fill="#C99B48"
+                    fill="#D4AF37"
                     fillOpacity="0.82"
                   />
                 );
@@ -106,7 +106,7 @@ export const CoupleUnionPortrait: React.FC<CoupleUnionPortraitProps> = ({
                     cx={x.toFixed(1)}
                     cy={y.toFixed(1)}
                     r="1.9"
-                    fill="#781E25"
+                    fill="#064E3B"
                     fillOpacity="0.65"
                   />
                 );
@@ -116,9 +116,9 @@ export const CoupleUnionPortrait: React.FC<CoupleUnionPortraitProps> = ({
 
           {/* Layer 2: Genuine Couple Portrait Centered Cleanly Inside Cutout Opening */}
           <div
-            className="family-portrait-mask absolute left-1/2 top-[50.1%] -translate-x-1/2 -translate-y-1/2 w-[55.5%] h-[55.5%] rounded-full overflow-hidden bg-[#F4EADB] z-[5]"
+            className="family-portrait-mask absolute left-1/2 top-[50.1%] -translate-x-1/2 -translate-y-1/2 w-[55.5%] h-[55.5%] rounded-full overflow-hidden bg-[#F7F1DF] z-[5]"
             style={{
-              boxShadow: 'inset 0 0 18px rgba(56, 39, 31, 0.22)',
+              boxShadow: 'inset 0 0 18px rgba(22, 59, 48, 0.22)',
             }}
           >
             <picture>
@@ -141,7 +141,7 @@ export const CoupleUnionPortrait: React.FC<CoupleUnionPortraitProps> = ({
             <div
               className="pointer-events-none absolute inset-0 rounded-full"
               style={{
-                boxShadow: 'inset 0 0 18px rgba(56, 39, 31, 0.22)',
+                boxShadow: 'inset 0 0 18px rgba(22, 59, 48, 0.22)',
               }}
             />
           </div>
@@ -162,7 +162,7 @@ export const CoupleUnionPortrait: React.FC<CoupleUnionPortraitProps> = ({
                 loading="lazy"
                 decoding="async"
                 aria-hidden="true"
-                className="w-full h-full object-contain drop-shadow-[0_12px_24px_rgba(56,39,31,0.18)]"
+                className="w-full h-full object-contain drop-shadow-[0_12px_24px_rgba(22,59,48,0.18)]"
               />
             </picture>
           </div>
@@ -171,19 +171,19 @@ export const CoupleUnionPortrait: React.FC<CoupleUnionPortraitProps> = ({
 
       {/* Couple Names flanked by antique gold hairlines */}
       <div className="family-couple-copy mt-1 sm:mt-1.5 flex items-center justify-center gap-3 sm:gap-5 w-full max-w-md px-4">
-        <span className="h-[1px] flex-1 max-w-[68px] sm:max-w-[92px] bg-gradient-to-r from-transparent to-[#B89452]" />
-        <h3 className="font-gu-display text-[clamp(1.38rem,2.3vw,1.9rem)] font-bold text-[#781E25] tracking-normal whitespace-nowrap">
+        <span className="h-[1px] flex-1 max-w-[68px] sm:max-w-[92px] bg-gradient-to-r from-transparent to-[#B8860B]" />
+        <h3 className="font-gu-display text-[clamp(1.38rem,2.3vw,1.9rem)] font-bold text-[#064E3B] tracking-normal whitespace-nowrap">
           <CoupleNameLockup
             groom={couple.groomShort[lang]}
             bride={couple.brideShort[lang]}
             tone="on-ivory"
           />
         </h3>
-        <span className="h-[1px] flex-1 max-w-[68px] sm:max-w-[92px] bg-gradient-to-l from-transparent to-[#B89452]" />
+        <span className="h-[1px] flex-1 max-w-[68px] sm:max-w-[92px] bg-gradient-to-l from-transparent to-[#B8860B]" />
       </div>
 
       {/* Elders welcome blessing */}
-      <p className="family-couple-copy mt-1 sm:mt-1.5 max-w-2xl px-2 font-gu-serif text-[clamp(0.95rem,1.35vw,1.12rem)] text-[#38271F] leading-[1.55]">
+      <p className="family-couple-copy mt-1 sm:mt-1.5 max-w-2xl px-2 font-gu-serif text-[clamp(0.95rem,1.35vw,1.12rem)] text-[#163B30] leading-[1.55]">
         {families.eldersWelcome[lang]}
       </p>
 

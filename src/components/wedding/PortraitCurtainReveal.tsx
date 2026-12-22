@@ -20,9 +20,9 @@ export const PortraitCurtainReveal: React.FC<PortraitCurtainRevealProps> = ({
       className="pointer-events-none absolute inset-x-[24%] top-[26%] bottom-[11%] z-[12] origin-top overflow-hidden will-change-transform"
       style={{
         background: isIvory
-          ? 'linear-gradient(180deg, rgba(251,246,235,0.88) 0%, rgba(244,234,219,0.74) 85%, rgba(232,212,175,0.86) 100%)'
-          : 'linear-gradient(180deg, rgba(251,246,235,0.92) 0%, rgba(242,226,196,0.82) 85%, rgba(224,196,142,0.9) 100%)',
-        boxShadow: 'inset 0 -8px 18px rgba(148, 113, 60, 0.25)',
+          ? 'linear-gradient(180deg, rgba(255,251,240,0.88) 0%, rgba(247,241,223,0.74) 85%, rgba(239,230,204,0.86) 100%)'
+          : 'linear-gradient(180deg, rgba(255,251,240,0.92) 0%, rgba(247,241,223,0.82) 85%, rgba(245,217,139,0.9) 100%)',
+        boxShadow: 'inset 0 -8px 18px rgba(184, 134, 11, 0.25)',
       }}
       aria-hidden="true"
     >

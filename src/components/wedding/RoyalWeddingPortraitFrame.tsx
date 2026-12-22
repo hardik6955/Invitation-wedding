@@ -85,8 +85,8 @@ export const RoyalWeddingPortraitFrame: React.FC<RoyalWeddingPortraitFrameProps>
         className="pointer-events-none absolute -inset-3 rounded-full blur-2xl"
         style={{
           background: isIvory
-            ? 'radial-gradient(ellipse 68% 72% at 50% 48%, rgba(212, 165, 86, 0.16) 0%, transparent 72%)'
-            : 'radial-gradient(ellipse 72% 76% at 50% 48%, rgba(243, 214, 138, 0.22) 0%, transparent 70%)',
+            ? 'radial-gradient(ellipse 68% 72% at 50% 48%, rgba(212, 175, 55, 0.16) 0%, transparent 72%)'
+            : 'radial-gradient(ellipse 72% 76% at 50% 48%, rgba(245, 217, 139, 0.22) 0%, transparent 70%)',
         }}
         aria-hidden="true"
       />
@@ -94,8 +94,8 @@ export const RoyalWeddingPortraitFrame: React.FC<RoyalWeddingPortraitFrameProps>
         className="pointer-events-none absolute bottom-[3.2%] inset-x-[6%] h-[4.5%] rounded-full blur-md z-[1]"
         style={{
           background: isIvory
-            ? 'radial-gradient(ellipse at center, rgba(53, 35, 28, 0.26) 0%, rgba(53, 35, 28, 0.08) 56%, transparent 76%)'
-            : 'radial-gradient(ellipse at center, rgba(12, 2, 4, 0.68) 0%, rgba(12, 2, 4, 0.28) 54%, transparent 76%)',
+            ? 'radial-gradient(ellipse at center, rgba(22, 59, 48, 0.26) 0%, rgba(22, 59, 48, 0.08) 56%, transparent 76%)'
+            : 'radial-gradient(ellipse at center, rgba(2, 44, 34, 0.68) 0%, rgba(2, 44, 34, 0.28) 54%, transparent 76%)',
         }}
         aria-hidden="true"
       />
@@ -113,8 +113,8 @@ export const RoyalWeddingPortraitFrame: React.FC<RoyalWeddingPortraitFrameProps>
           className="absolute inset-0"
           style={{
             background: isIvory
-              ? 'radial-gradient(ellipse 92% 76% at 50% 54%, #FAF4E8 0%, #EFE5D3 72%, #E2D3BC 100%)'
-              : 'radial-gradient(ellipse 92% 76% at 50% 54%, #F7EFE0 0%, #ECE0CC 70%, #D9C6AB 100%)',
+              ? 'radial-gradient(ellipse 92% 76% at 50% 54%, #FFFBF0 0%, #F7F1DF 72%, #EFE6CC 100%)'
+              : 'radial-gradient(ellipse 92% 76% at 50% 54%, #FFFBF0 0%, #F7F1DF 70%, #EFE6CC 100%)',
           }}
           aria-hidden="true"
         />
@@ -157,8 +157,8 @@ export const RoyalWeddingPortraitFrame: React.FC<RoyalWeddingPortraitFrameProps>
           className="pointer-events-none absolute inset-0"
           style={{
             background: isIvory
-              ? 'linear-gradient(180deg, rgba(56, 39, 31, 0.24) 26%, rgba(56, 39, 31, 0.06) 39%, transparent 54%, rgba(56, 39, 31, 0.08) 88%), linear-gradient(90deg, rgba(56, 39, 31, 0.14) 25%, transparent 33%, transparent 67%, rgba(56, 39, 31, 0.14) 75%)'
-              : 'linear-gradient(180deg, rgba(46, 28, 22, 0.30) 26%, rgba(46, 28, 22, 0.08) 39%, transparent 54%, rgba(46, 28, 22, 0.14) 88%), linear-gradient(90deg, rgba(46, 28, 22, 0.18) 25%, transparent 33%, transparent 67%, rgba(46, 28, 22, 0.18) 75%)',
+              ? 'linear-gradient(180deg, rgba(22, 59, 48, 0.24) 26%, rgba(22, 59, 48, 0.06) 39%, transparent 54%, rgba(22, 59, 48, 0.08) 88%), linear-gradient(90deg, rgba(22, 59, 48, 0.14) 25%, transparent 33%, transparent 67%, rgba(22, 59, 48, 0.14) 75%)'
+              : 'linear-gradient(180deg, rgba(22, 59, 48, 0.30) 26%, rgba(22, 59, 48, 0.08) 39%, transparent 54%, rgba(22, 59, 48, 0.14) 88%), linear-gradient(90deg, rgba(22, 59, 48, 0.18) 25%, transparent 33%, transparent 67%, rgba(22, 59, 48, 0.18) 75%)',
           }}
           aria-hidden="true"
         />
@@ -194,8 +194,8 @@ export const RoyalWeddingPortraitFrame: React.FC<RoyalWeddingPortraitFrameProps>
             decoding="async"
             className={`w-full h-full object-contain ${
               isIvory
-                ? 'drop-shadow-[2px_8px_10px_rgba(53,35,28,0.18)]'
-                : 'drop-shadow-[2px_10px_14px_rgba(14,2,4,0.44)]'
+                ? 'drop-shadow-[2px_8px_10px_rgba(22,59,48,0.18)]'
+                : 'drop-shadow-[2px_10px_14px_rgba(2,44,34,0.44)]'
             }`}
           />
         </picture>
@@ -215,8 +215,8 @@ export const RoyalWeddingPortraitFrame: React.FC<RoyalWeddingPortraitFrameProps>
             decoding="async"
             className={`w-full h-full object-contain ${
               isIvory
-                ? 'drop-shadow-[-2px_8px_10px_rgba(53,35,28,0.18)]'
-                : 'drop-shadow-[-2px_10px_14px_rgba(14,2,4,0.44)]'
+                ? 'drop-shadow-[-2px_8px_10px_rgba(22,59,48,0.18)]'
+                : 'drop-shadow-[-2px_10px_14px_rgba(2,44,34,0.44)]'
             }`}
           />
         </picture>
@@ -235,8 +235,8 @@ export const RoyalWeddingPortraitFrame: React.FC<RoyalWeddingPortraitFrameProps>
           decoding="async"
           className={`w-full h-full object-contain ${
             isIvory
-              ? 'drop-shadow-[0_16px_26px_rgba(53,35,28,0.22)]'
-              : 'drop-shadow-[0_22px_36px_rgba(12,2,4,0.58)]'
+              ? 'drop-shadow-[0_16px_26px_rgba(22,59,48,0.22)]'
+              : 'drop-shadow-[0_22px_36px_rgba(2,44,34,0.58)]'
           }`}
         />
       </picture>
@@ -255,7 +255,7 @@ export const RoyalWeddingPortraitFrame: React.FC<RoyalWeddingPortraitFrameProps>
             top: '90.6%',
             width: '18.2%',
             height: '2.0%',
-            background: 'radial-gradient(ellipse at center, rgba(46, 28, 18, 0.44) 0%, transparent 75%)',
+            background: 'radial-gradient(ellipse at center, rgba(22, 59, 48, 0.44) 0%, transparent 75%)',
           }}
         />
         <picture
@@ -270,7 +270,7 @@ export const RoyalWeddingPortraitFrame: React.FC<RoyalWeddingPortraitFrameProps>
             height={214}
             loading={priority ? 'eager' : 'lazy'}
             decoding="async"
-            className="w-full h-full object-contain drop-shadow-[0_6px_10px_rgba(44,26,18,0.28)]"
+            className="w-full h-full object-contain drop-shadow-[0_6px_10px_rgba(22,59,48,0.28)]"
           />
         </picture>
 
@@ -282,7 +282,7 @@ export const RoyalWeddingPortraitFrame: React.FC<RoyalWeddingPortraitFrameProps>
             top: '90.8%',
             width: '17.6%',
             height: '1.9%',
-            background: 'radial-gradient(ellipse at center, rgba(46, 28, 18, 0.46) 0%, transparent 75%)',
+            background: 'radial-gradient(ellipse at center, rgba(22, 59, 48, 0.46) 0%, transparent 75%)',
           }}
         />
         <picture
@@ -297,7 +297,7 @@ export const RoyalWeddingPortraitFrame: React.FC<RoyalWeddingPortraitFrameProps>
             height={125}
             loading={priority ? 'eager' : 'lazy'}
             decoding="async"
-            className="w-full h-full object-contain drop-shadow-[0_6px_10px_rgba(44,26,18,0.30)]"
+            className="w-full h-full object-contain drop-shadow-[0_6px_10px_rgba(22,59,48,0.30)]"
           />
         </picture>
       </div>

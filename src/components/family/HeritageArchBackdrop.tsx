@@ -29,7 +29,7 @@ export const HeritageArchBackdrop: React.FC<HeritageArchBackdropProps> = ({
         className="absolute inset-0"
         style={{
           background:
-            'radial-gradient(ellipse 80% 60% at 50% 34%, rgba(255,253,248,0.88) 0%, rgba(251,246,235,0.35) 56%, rgba(235,219,189,0.52) 100%)',
+            'radial-gradient(ellipse 80% 60% at 50% 34%, rgba(255,251,240,0.88) 0%, rgba(255,251,240,0.35) 56%, rgba(247,241,223,0.52) 100%)',
         }}
       />
 
@@ -38,7 +38,7 @@ export const HeritageArchBackdrop: React.FC<HeritageArchBackdropProps> = ({
         className="absolute inset-x-0 top-0 h-32 opacity-20"
         style={{
           background:
-            'linear-gradient(180deg, rgba(184,148,82,0.16) 0%, rgba(184,148,82,0.03) 65%, transparent 100%)',
+            'linear-gradient(180deg, rgba(184,134,11,0.16) 0%, rgba(184,134,11,0.03) 65%, transparent 100%)',
         }}
       />
 
@@ -71,11 +71,11 @@ export const HeritageArchBackdrop: React.FC<HeritageArchBackdropProps> = ({
       >
         <defs>
           <linearGradient id="familyTopArchGold" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#B89452" stopOpacity="0.18" />
-            <stop offset="20%" stopColor="#B89452" stopOpacity="0.65" />
-            <stop offset="50%" stopColor="#D9BF8A" stopOpacity="0.95" />
-            <stop offset="80%" stopColor="#B89452" stopOpacity="0.65" />
-            <stop offset="100%" stopColor="#B89452" stopOpacity="0.18" />
+            <stop offset="0%" stopColor="#B8860B" stopOpacity="0.18" />
+            <stop offset="20%" stopColor="#B8860B" stopOpacity="0.65" />
+            <stop offset="50%" stopColor="#F5D98B" stopOpacity="0.95" />
+            <stop offset="80%" stopColor="#B8860B" stopOpacity="0.65" />
+            <stop offset="100%" stopColor="#B8860B" stopOpacity="0.18" />
           </linearGradient>
         </defs>
         {/* Outer subtle heritage cusped arch */}
@@ -105,7 +105,7 @@ export const HeritageArchBackdrop: React.FC<HeritageArchBackdropProps> = ({
       >
         <path
           d="M 0 104 C 48 104 72 86 104 64 C 134 44 166 48 190 28 C 204 17 210 12 215 6 C 220 12 226 17 240 28 C 264 48 296 44 326 64 C 358 86 382 104 430 104"
-          stroke="#B89452"
+          stroke="#B8860B"
           strokeWidth="1.25"
           strokeOpacity="0.68"
           className="family-arch-stroke"
@@ -127,7 +127,7 @@ export const HeritageArchBackdrop: React.FC<HeritageArchBackdropProps> = ({
             height={773}
             loading="lazy"
             decoding="async"
-            className="w-full h-auto drop-shadow-[0_10px_18px_rgba(56,39,31,0.14)]"
+            className="w-full h-auto drop-shadow-[0_10px_18px_rgba(22,59,48,0.14)]"
           />
         </picture>
       </div>
@@ -137,7 +137,7 @@ export const HeritageArchBackdrop: React.FC<HeritageArchBackdropProps> = ({
         className="absolute inset-x-0 bottom-0 h-24 sm:h-32 opacity-35"
         style={{
           background:
-            'radial-gradient(ellipse 65% 100% at 15% 100%, rgba(217,191,138,0.45), transparent 70%), radial-gradient(ellipse 65% 100% at 85% 100%, rgba(217,191,138,0.45), transparent 70%)',
+            'radial-gradient(ellipse 65% 100% at 15% 100%, rgba(245,217,139,0.45), transparent 70%), radial-gradient(ellipse 65% 100% at 85% 100%, rgba(245,217,139,0.45), transparent 70%)',
         }}
       />
 
@@ -152,7 +152,7 @@ export const HeritageArchBackdrop: React.FC<HeritageArchBackdropProps> = ({
             alt=""
             loading="lazy"
             decoding="async"
-            className="w-full h-auto drop-shadow-[0_6px_14px_rgba(56,39,31,0.16)]"
+            className="w-full h-auto drop-shadow-[0_6px_14px_rgba(22,59,48,0.16)]"
           />
         </picture>
       </div>
@@ -168,7 +168,7 @@ export const HeritageArchBackdrop: React.FC<HeritageArchBackdropProps> = ({
             alt=""
             loading="lazy"
             decoding="async"
-            className="w-full h-auto drop-shadow-[0_6px_14px_rgba(56,39,31,0.16)]"
+            className="w-full h-auto drop-shadow-[0_6px_14px_rgba(22,59,48,0.16)]"
           />
         </picture>
       </div>
@@ -178,14 +178,14 @@ export const HeritageArchBackdrop: React.FC<HeritageArchBackdropProps> = ({
         className="absolute inset-x-0 top-0 h-8"
         style={{
           background:
-            'linear-gradient(180deg, rgba(73,12,20,0.08) 0%, rgba(251,246,235,0) 100%)',
+            'linear-gradient(180deg, rgba(6,78,59,0.08) 0%, rgba(255,251,240,0) 100%)',
         }}
       />
       <div
         className="absolute inset-x-0 bottom-0 h-8"
         style={{
           background:
-            'linear-gradient(0deg, rgba(120,30,37,0.08) 0%, rgba(251,246,235,0) 100%)',
+            'linear-gradient(0deg, rgba(6,78,59,0.08) 0%, rgba(255,251,240,0) 100%)',
         }}
       />
 

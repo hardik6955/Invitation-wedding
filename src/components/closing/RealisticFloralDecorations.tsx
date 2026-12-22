@@ -35,7 +35,7 @@ export const RealisticFloralDecorations: React.FC<RealisticFloralDecorationsProp
             width={885}
             height={913}
             decoding="async"
-            className="w-full h-auto drop-shadow-[0_10px_18px_rgba(14,2,4,0.48)]"
+            className="w-full h-auto drop-shadow-[0_10px_18px_rgba(2,44,34,0.48)]"
           />
         </picture>
       </div>
@@ -57,7 +57,7 @@ export const RealisticFloralDecorations: React.FC<RealisticFloralDecorationsProp
             width={885}
             height={913}
             decoding="async"
-            className="w-full h-auto drop-shadow-[0_10px_18px_rgba(14,2,4,0.48)]"
+            className="w-full h-auto drop-shadow-[0_10px_18px_rgba(2,44,34,0.48)]"
           />
         </picture>
       </div>
@@ -76,7 +76,7 @@ export const RealisticFloralDecorations: React.FC<RealisticFloralDecorationsProp
             width={927}
             height={553}
             decoding="async"
-            className="w-full h-auto drop-shadow-[0_8px_16px_rgba(14,2,4,0.55)]"
+            className="w-full h-auto drop-shadow-[0_8px_16px_rgba(2,44,34,0.55)]"
           />
         </picture>
         <AnimatedDiya
@@ -109,7 +109,7 @@ export const RealisticFloralDecorations: React.FC<RealisticFloralDecorationsProp
             width={927}
             height={553}
             decoding="async"
-            className="w-full h-auto drop-shadow-[0_8px_16px_rgba(14,2,4,0.55)]"
+            className="w-full h-auto drop-shadow-[0_8px_16px_rgba(2,44,34,0.55)]"
           />
         </picture>
       </div>

@@ -57,7 +57,7 @@ export const WeddingClosingSection: React.FC<WeddingClosingSectionProps> = ({ la
       id="closing"
       ref={sectionRef}
       aria-label={closing.heading[lang]}
-      className="relative overflow-hidden bg-[#48070E] text-[#FFF4DE]"
+      className="relative overflow-hidden bg-[#022C22] text-[#F8F6EF]"
     >
       {/* Layer 0: Deep Royal Burgundy & Crimson Silk Damask Backdrop */}
       <RoyalClosingBackground />

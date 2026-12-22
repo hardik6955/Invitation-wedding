@@ -117,7 +117,7 @@ export const HeritageVenueFrame: React.FC<HeritageVenueFrameProps> = ({
       {/* Background Paper Fill SVG following exact stepped cusped silhouette */}
       <svg
         viewBox={`0 0 ${geometry.w} ${geometry.h}`}
-        className="pointer-events-none absolute inset-0 z-0 h-full w-full drop-shadow-[0_14px_34px_rgba(56,39,31,0.09)]"
+        className="pointer-events-none absolute inset-0 z-0 h-full w-full drop-shadow-[0_14px_34px_rgba(22,59,48,0.09)]"
         fill="none"
         aria-hidden="true"
       >
@@ -131,9 +131,9 @@ export const HeritageVenueFrame: React.FC<HeritageVenueFrameProps> = ({
           </clipPath>
 
           <linearGradient id={fillGradId} x1="0" y1="0" x2={geometry.w} y2={geometry.h} gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#FFFDF8" />
-            <stop offset="55%" stopColor="#FFF9EF" />
-            <stop offset="100%" stopColor="#F4EADB" />
+            <stop offset="0%" stopColor="#FFFDF6" />
+            <stop offset="55%" stopColor="#FFFBF0" />
+            <stop offset="100%" stopColor="#F7F1DF" />
           </linearGradient>
         </defs>
 
@@ -170,22 +170,22 @@ export const HeritageVenueFrame: React.FC<HeritageVenueFrameProps> = ({
       >
         <defs>
           <linearGradient id={borderGradId} x1="0" y1="0" x2={geometry.w} y2={geometry.h} gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#B89452" />
-            <stop offset="35%" stopColor="#E5C578" />
-            <stop offset="68%" stopColor="#B89452" />
-            <stop offset="100%" stopColor="#94713C" />
+            <stop offset="0%" stopColor="#B8860B" />
+            <stop offset="35%" stopColor="#F5D98B" />
+            <stop offset="68%" stopColor="#D4AF37" />
+            <stop offset="100%" stopColor="#B8860B" />
           </linearGradient>
 
           <linearGradient id={orbitGradId} x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stopColor="#E5C578" stopOpacity="0" />
-            <stop offset="48%" stopColor="#FFF1C6" stopOpacity="0.96" />
-            <stop offset="100%" stopColor="#E5C578" stopOpacity="0" />
+            <stop offset="0%" stopColor="#F5D98B" stopOpacity="0" />
+            <stop offset="48%" stopColor="#FAF0C8" stopOpacity="0.96" />
+            <stop offset="100%" stopColor="#F5D98B" stopOpacity="0" />
           </linearGradient>
 
           <linearGradient id={glowGradId} x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stopColor="#E5C578" stopOpacity="0" />
-            <stop offset="50%" stopColor="#E5C578" stopOpacity="0.82" />
-            <stop offset="100%" stopColor="#E5C578" stopOpacity="0" />
+            <stop offset="0%" stopColor="#F5D98B" stopOpacity="0" />
+            <stop offset="50%" stopColor="#F5D98B" stopOpacity="0.82" />
+            <stop offset="100%" stopColor="#F5D98B" stopOpacity="0" />
           </linearGradient>
         </defs>
         <path
@@ -197,7 +197,7 @@ export const HeritageVenueFrame: React.FC<HeritageVenueFrameProps> = ({
 
         <path
           d={geometry.innerD}
-          stroke="#B89452"
+          stroke="#B8860B"
           strokeOpacity="0.65"
           strokeWidth="0.9"
         />

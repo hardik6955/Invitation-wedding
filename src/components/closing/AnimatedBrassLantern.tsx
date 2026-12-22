@@ -51,7 +51,7 @@ export const AnimatedBrassLantern: React.FC<AnimatedBrassLanternProps> = ({
             width={270}
             height={864}
             decoding="async"
-            className="w-full h-full object-contain drop-shadow-[0_12px_22px_rgba(18,2,4,0.55)]"
+            className="w-full h-full object-contain drop-shadow-[0_12px_22px_rgba(2,44,34,0.55)]"
           />
         </picture>
 

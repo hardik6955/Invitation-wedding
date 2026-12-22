@@ -118,8 +118,8 @@ const CornerGoldSprig: React.FC<{
   return (
     <g
       transform={`translate(${x.toFixed(1)}, ${y.toFixed(1)}) scale(${sx}, ${sy})`}
-      stroke="#B89452"
-      fill="#E5C578"
+      stroke="#B8860B"
+      fill="#F5D98B"
       fillOpacity="0.32"
       strokeWidth="0.95"
       strokeLinecap="round"
@@ -246,8 +246,8 @@ export const HeritagePlaqueFrame: React.FC<HeritagePlaqueFrameProps> = ({
         className="w-full h-full overflow-visible transition-[filter] duration-300"
         style={{
           filter: isHovered
-            ? 'drop-shadow(0 16px 30px rgba(56, 39, 31, 0.14)) drop-shadow(0 2px 8px rgba(184, 148, 82, 0.18))'
-            : 'drop-shadow(0 11px 22px rgba(56, 39, 31, 0.10))',
+            ? 'drop-shadow(0 16px 30px rgba(22, 59, 48, 0.14)) drop-shadow(0 2px 8px rgba(184, 134, 11, 0.18))'
+            : 'drop-shadow(0 11px 22px rgba(22, 59, 48, 0.10))',
         }}
         fill="none"
       >
@@ -257,29 +257,29 @@ export const HeritagePlaqueFrame: React.FC<HeritagePlaqueFrameProps> = ({
           </clipPath>
 
           <linearGradient id={fillGradId} x1="0" y1="0" x2="0" y2={h} gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#FFFDF8" stopOpacity="0.94" />
-            <stop offset="52%" stopColor="#FBF6EB" stopOpacity="0.91" />
-            <stop offset="100%" stopColor="#F4EADB" stopOpacity="0.94" />
+            <stop offset="0%" stopColor="#FFFDF6" stopOpacity="0.94" />
+            <stop offset="52%" stopColor="#FFFBF0" stopOpacity="0.91" />
+            <stop offset="100%" stopColor="#F7F1DF" stopOpacity="0.94" />
           </linearGradient>
 
           <radialGradient id={innerGlowId} cx="50%" cy="44%" r="60%">
             <stop offset="0%" stopColor="#FFFFFF" stopOpacity="0.4" />
-            <stop offset="72%" stopColor="#FBF6EB" stopOpacity="0.06" />
-            <stop offset="100%" stopColor="#B89452" stopOpacity="0.08" />
+            <stop offset="72%" stopColor="#FFFBF0" stopOpacity="0.06" />
+            <stop offset="100%" stopColor="#B8860B" stopOpacity="0.08" />
           </radialGradient>
 
           <linearGradient id={foilGradId} x1="0" y1="0" x2={w} y2={h} gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#B89452" />
-            <stop offset="28%" stopColor="#E5C578" />
-            <stop offset="50%" stopColor="#FFF1C6" />
-            <stop offset="76%" stopColor="#94713C" />
-            <stop offset="100%" stopColor="#C9A258" />
+            <stop offset="0%" stopColor="#B8860B" />
+            <stop offset="28%" stopColor="#F5D98B" />
+            <stop offset="50%" stopColor="#FAF0C8" />
+            <stop offset="76%" stopColor="#B8860B" />
+            <stop offset="100%" stopColor="#D4AF37" />
           </linearGradient>
 
           <linearGradient id={glintGradId} x1="0" y1="0" x2={w} y2="0" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#E5C578" />
-            <stop offset="50%" stopColor="#FFF1C6" />
-            <stop offset="100%" stopColor="#E5C578" />
+            <stop offset="0%" stopColor="#F5D98B" />
+            <stop offset="50%" stopColor="#FAF0C8" />
+            <stop offset="100%" stopColor="#F5D98B" />
           </linearGradient>
         </defs>
 
@@ -308,7 +308,7 @@ export const HeritagePlaqueFrame: React.FC<HeritagePlaqueFrameProps> = ({
         />
         <path
           d={innerPath}
-          stroke="#B89452"
+          stroke="#B8860B"
           strokeOpacity={isHovered ? 0.72 : 0.56}
           strokeWidth={0.85}
           className="family-card-stroke transition-[stroke-opacity] duration-300"
@@ -325,7 +325,7 @@ export const HeritagePlaqueFrame: React.FC<HeritagePlaqueFrameProps> = ({
           >
             <path
               d={outerPath}
-              stroke="#E5C578"
+              stroke="#F5D98B"
               strokeWidth={5}
               strokeOpacity={isHovered ? 0.25 : 0.16}
               strokeLinecap="round"
@@ -351,7 +351,7 @@ export const HeritagePlaqueFrame: React.FC<HeritagePlaqueFrameProps> = ({
             />
             <path
               d={outerPath}
-              stroke="#FFF1C6"
+              stroke="#FAF0C8"
               strokeWidth={1.3}
               strokeOpacity={isHovered ? 0.94 : 0.78}
               strokeLinecap="round"

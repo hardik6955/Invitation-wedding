@@ -69,15 +69,15 @@ export const Section11GardenInterlude: React.FC<Section11GardenInterludeProps> =
       id="garden"
       ref={sectionRef}
       aria-label={lang === 'gu' ? 'મંગલ સાનિધ્ય' : 'Sacred Union Interlude'}
-      className="relative overflow-hidden bg-[#48070E] maroon-velvet text-[#FFF3D9] py-12 sm:py-16 lg:py-18 px-5 sm:px-8 border-y border-[#C99B48]/35"
+      className="relative overflow-hidden bg-[#022C22] maroon-velvet text-[#F8F6EF] py-12 sm:py-16 lg:py-18 px-5 sm:px-8 border-y border-[#D4AF37]/35"
     >
       {/* Subtle Top & Bottom Interior Antique Gold Hairlines */}
       <div
-        className="pointer-events-none absolute inset-x-0 top-1.5 h-[1px] bg-gradient-to-r from-transparent via-[#E5C578]/45 to-transparent"
+        className="pointer-events-none absolute inset-x-0 top-1.5 h-[1px] bg-gradient-to-r from-transparent via-[#F5D98B]/45 to-transparent"
         aria-hidden="true"
       />
       <div
-        className="pointer-events-none absolute inset-x-0 bottom-1.5 h-[1px] bg-gradient-to-r from-transparent via-[#E5C578]/45 to-transparent"
+        className="pointer-events-none absolute inset-x-0 bottom-1.5 h-[1px] bg-gradient-to-r from-transparent via-[#F5D98B]/45 to-transparent"
         aria-hidden="true"
       />
 
@@ -86,7 +86,7 @@ export const Section11GardenInterlude: React.FC<Section11GardenInterludeProps> =
         className="pointer-events-none absolute inset-0"
         style={{
           background:
-            'radial-gradient(ellipse 64% 68% at 50% 50%, rgba(168, 28, 38, 0.34) 0%, rgba(72, 7, 14, 0) 74%)',
+            'radial-gradient(ellipse 64% 68% at 50% 50%, rgba(11, 107, 80, 0.34) 0%, rgba(2, 44, 34, 0) 74%)',
         }}
         aria-hidden="true"
       />
@@ -140,7 +140,7 @@ export const Section11GardenInterlude: React.FC<Section11GardenInterludeProps> =
           {FLOATING_SPARKS.map((spark, idx) => (
             <span
               key={idx}
-              className="absolute rounded-full bg-[#FFF1C6]/75 shadow-[0_0_8px_rgba(229,197,120,0.7)]"
+              className="absolute rounded-full bg-[#F5D98B]/75 shadow-[0_0_8px_rgba(245,217,139,0.7)]"
               style={{
                 left: spark.left,
                 top: spark.top,
@@ -157,14 +157,14 @@ export const Section11GardenInterlude: React.FC<Section11GardenInterludeProps> =
       <div className="relative z-10 max-w-2xl mx-auto text-center px-2 sm:px-4">
         <p
           data-garden-reveal
-          className="font-gu-sans text-xs sm:text-sm font-semibold text-[#E5C578]"
+          className="font-gu-sans text-xs sm:text-sm font-semibold text-[#F5D98B]"
         >
           {lang === 'gu' ? '॥ મંગલ સાનિધ્ય ॥' : 'SACRED BLESSINGS'}
         </p>
 
         <h2
           data-garden-reveal
-          className="mt-2 font-gu-display font-bold text-[#FFF4DE] leading-[1.25]"
+          className="mt-2 font-gu-display font-bold text-[#F8F6EF] leading-[1.25]"
           style={{ fontSize: 'clamp(1.55rem, 3.2vw, 2.4rem)' }}
         >
           {lang === 'gu'
@@ -178,7 +178,7 @@ export const Section11GardenInterlude: React.FC<Section11GardenInterludeProps> =
 
         <p
           data-garden-reveal
-          className="font-gu-serif text-sm sm:text-lg text-[#FBF6EB]/95 leading-[1.75] max-w-xl mx-auto"
+          className="font-gu-serif text-sm sm:text-lg text-[#F8F6EF]/95 leading-[1.75] max-w-xl mx-auto"
         >
           {lang === 'gu' ? (
             <>
@@ -188,12 +188,12 @@ export const Section11GardenInterlude: React.FC<Section11GardenInterludeProps> =
                 bride={couple.brideShort.gu}
                 tone="on-dark"
                 size="compact"
-                className="mx-0.5 font-semibold text-[#FFF4DE]"
+                className="mx-0.5 font-semibold text-[#F8F6EF]"
               />{' '}
               સાત જન્મના પવિત્ર બંધનમાં જોડાશે.
             </>
           ) : (
-            'Where floral garlands, sacred chants, and ancestral blessings unite Akash & Palak in lifelong harmony.'
+            'Where floral garlands, sacred chants, and ancestral blessings unite Hardik & Vandana in lifelong harmony.'
           )}
         </p>
       </div>

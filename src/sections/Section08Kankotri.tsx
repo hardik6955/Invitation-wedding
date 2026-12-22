@@ -282,7 +282,7 @@ export const Section08Kankotri: React.FC<Section08KankotriProps> = ({ lang }) =>
     <section
       id="kankotri"
       ref={sectionRef}
-      className="relative bg-[#FBF6EB] paper-grain py-12 sm:py-20 px-2.5 sm:px-6 md:px-8 overflow-x-clip"
+      className="relative bg-[#FFFBF0] paper-grain py-12 sm:py-20 px-2.5 sm:px-6 md:px-8 overflow-x-clip"
     >
       <CinematicLighting variant="paper-lamp" />
 
@@ -309,10 +309,10 @@ export const Section08Kankotri: React.FC<Section08KankotriProps> = ({ lang }) =>
                 type="button"
                 onClick={() => animateToTarget(1)}
                 aria-label={kankotriLetter.tapPrompt[lang]}
-                className="group envelope-stage cursor-pointer focus-visible:outline-2 focus-visible:outline-[#8B101A] rounded-2xl block"
+                className="group envelope-stage cursor-pointer focus-visible:outline-2 focus-visible:outline-[#064E3B] rounded-2xl block"
               >
-                <div className="relative w-[min(90vw,460px)] aspect-[4/2.65] rounded-2xl shadow-[0_26px_58px_rgba(73,12,20,0.34)] transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:-translate-y-1.5">
-                  <div className="absolute inset-0 rounded-2xl maroon-velvet border border-[#C5A05A]/65" />
+                <div className="relative w-[min(90vw,460px)] aspect-[4/2.65] rounded-2xl shadow-[0_26px_58px_rgba(2,44,34,0.34)] transition-transform duration-300 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:-translate-y-1.5">
+                  <div className="absolute inset-0 rounded-2xl maroon-velvet border border-[#D4AF37]/65" />
 
                   {/* Peeking Walnut Spindle Scroll Crown */}
                   <div
@@ -338,32 +338,32 @@ export const Section08Kankotri: React.FC<Section08KankotriProps> = ({ lang }) =>
                   >
                     <defs>
                       <linearGradient id="maroonFoldSide" x1="0" y1="0" x2="1" y2="1">
-                        <stop offset="0%" stopColor="#7A0E17" />
-                        <stop offset="100%" stopColor="#4F0911" />
+                        <stop offset="0%" stopColor="#064E3B" />
+                        <stop offset="100%" stopColor="#022C22" />
                       </linearGradient>
                       <linearGradient id="maroonFoldBottom" x1="0" y1="0" x2="0" y2="1">
-                        <stop offset="0%" stopColor="#8B101A" />
-                        <stop offset="100%" stopColor="#580B13" />
+                        <stop offset="0%" stopColor="#0B6B50" />
+                        <stop offset="100%" stopColor="#064E3B" />
                       </linearGradient>
                     </defs>
                     <polygon
                       points="0,0 232,162 0,305"
                       fill="url(#maroonFoldSide)"
-                      stroke="#C5A05A"
+                      stroke="#D4AF37"
                       strokeOpacity="0.45"
                       strokeWidth="1"
                     />
                     <polygon
                       points="460,0 228,162 460,305"
                       fill="url(#maroonFoldSide)"
-                      stroke="#C5A05A"
+                      stroke="#D4AF37"
                       strokeOpacity="0.45"
                       strokeWidth="1"
                     />
                     <polygon
                       points="0,305 230,142 460,305"
                       fill="url(#maroonFoldBottom)"
-                      stroke="#C5A05A"
+                      stroke="#D4AF37"
                       strokeOpacity="0.6"
                       strokeWidth="1.2"
                     />
@@ -374,14 +374,14 @@ export const Section08Kankotri: React.FC<Section08KankotriProps> = ({ lang }) =>
                       height="281"
                       rx="10"
                       fill="none"
-                      stroke="#DCC18A"
+                      stroke="#F5D98B"
                       strokeOpacity="0.45"
                       strokeWidth="1"
                       strokeDasharray="5 4"
                     />
                   </svg>
 
-                  {/* Hinged 3D Maroon Upper Flap */}
+                  {/* Hinged 3D Emerald Upper Flap */}
                   <div
                     ref={flapRef}
                     className="envelope-flap pointer-events-none absolute inset-x-0 top-0 h-[58%] will-change-transform"
@@ -395,21 +395,21 @@ export const Section08Kankotri: React.FC<Section08KankotriProps> = ({ lang }) =>
                     >
                       <defs>
                         <linearGradient id="maroonTopFlap" x1="0" y1="0" x2="0" y2="1">
-                          <stop offset="0%" stopColor="#9A1320" />
-                          <stop offset="100%" stopColor="#650C15" />
+                          <stop offset="0%" stopColor="#0B6B50" />
+                          <stop offset="100%" stopColor="#064E3B" />
                         </linearGradient>
                       </defs>
                       <path
                         d="M2,0 L458,0 L240,170 Q230,177 220,170 Z"
                         fill="url(#maroonTopFlap)"
-                        stroke="#DCC18A"
+                        stroke="#F5D98B"
                         strokeOpacity="0.65"
                         strokeWidth="1.3"
                       />
                       <path
                         d="M22,8 L438,8 L230,162 Z"
                         fill="none"
-                        stroke="#DCC18A"
+                        stroke="#F5D98B"
                         strokeOpacity="0.4"
                         strokeWidth="1"
                         strokeDasharray="4 4"
@@ -422,9 +422,9 @@ export const Section08Kankotri: React.FC<Section08KankotriProps> = ({ lang }) =>
                     ref={bellyBandLeftRef}
                     className="pointer-events-none absolute left-0 top-[53%] w-1/2 h-4 sm:h-[18px] z-[26] origin-left will-change-transform rounded-l-[3px]"
                     style={{
-                      background: 'linear-gradient(180deg, #E8C77B 0%, #B89452 50%, #94713C 100%)',
-                      borderTop: '1px solid #FFF1C6',
-                      borderBottom: '1px solid rgba(72,7,14,0.45)',
+                      background: 'linear-gradient(180deg, #F5D98B 0%, #D4AF37 50%, #B8860B 100%)',
+                      borderTop: '1px solid #FAF0C8',
+                      borderBottom: '1px solid rgba(2,44,34,0.45)',
                     }}
                     aria-hidden="true"
                   />
@@ -432,9 +432,9 @@ export const Section08Kankotri: React.FC<Section08KankotriProps> = ({ lang }) =>
                     ref={bellyBandRightRef}
                     className="pointer-events-none absolute right-0 top-[53%] w-1/2 h-4 sm:h-[18px] z-[26] origin-right will-change-transform rounded-r-[3px]"
                     style={{
-                      background: 'linear-gradient(180deg, #E8C77B 0%, #B89452 50%, #94713C 100%)',
-                      borderTop: '1px solid #FFF1C6',
-                      borderBottom: '1px solid rgba(72,7,14,0.45)',
+                      background: 'linear-gradient(180deg, #F5D98B 0%, #D4AF37 50%, #B8860B 100%)',
+                      borderTop: '1px solid #FAF0C8',
+                      borderBottom: '1px solid rgba(2,44,34,0.45)',
                     }}
                     aria-hidden="true"
                   />
@@ -451,20 +451,20 @@ export const Section08Kankotri: React.FC<Section08KankotriProps> = ({ lang }) =>
                   >
                     {/* Front Embossed Booklet Cover */}
                     <div
-                      className="absolute inset-0 rounded-2xl maroon-velvet border border-[#DCC18A]/75 flex flex-col items-center justify-center p-4 shadow-[0_12px_28px_rgba(32,5,8,0.45)]"
+                      className="absolute inset-0 rounded-2xl maroon-velvet border border-[#F5D98B]/75 flex flex-col items-center justify-center p-4 shadow-[0_12px_28px_rgba(2,44,34,0.45)]"
                       style={{
                         backfaceVisibility: 'hidden',
                         WebkitBackfaceVisibility: 'hidden',
                       }}
                     >
-                      <div className="w-full h-full rounded-xl border border-[#DCC18A]/55 flex flex-col items-center justify-between py-4 px-3">
-                        <span className="font-gu-sans text-[11px] sm:text-xs font-semibold text-[#F3DF9E] tracking-wide">
+                      <div className="w-full h-full rounded-xl border border-[#F5D98B]/55 flex flex-col items-center justify-between py-4 px-3">
+                        <span className="font-gu-sans text-[11px] sm:text-xs font-semibold text-[#F5D98B] tracking-wide">
                           {lang === 'gu' ? '॥ શુભ લગ્ન પત્રિકા ॥' : 'ROYAL INVITATION FOLIO'}
                         </span>
-                        <span className="font-gu-display text-lg sm:text-xl font-bold text-[#FAF5E8]">
+                        <span className="font-gu-display text-lg sm:text-xl font-bold text-[#F8F6EF]">
                           {kankotriLetter.heading[lang]}
                         </span>
-                        <span className="font-gu-sans text-[10px] sm:text-[11px] text-[#E5C578]/85">
+                        <span className="font-gu-sans text-[10px] sm:text-[11px] text-[#F5D98B]/85">
                           {weddingConfig.dateRangeDisplay[lang]}
                         </span>
                       </div>
@@ -472,7 +472,7 @@ export const Section08Kankotri: React.FC<Section08KankotriProps> = ({ lang }) =>
 
                     {/* Inner Reverse Ivory Lining (Visible past -90deg as leaf opens left) */}
                     <div
-                      className="absolute inset-0 rounded-2xl bg-gradient-to-br from-[#FAF2E1] via-[#F2E2C1] to-[#E5CE9E] border border-[#C5A05A]/80 shadow-inner"
+                      className="absolute inset-0 rounded-2xl bg-gradient-to-br from-[#FFFBF0] via-[#F7F1DF] to-[#EFE6CC] border border-[#D4AF37]/80 shadow-inner"
                       style={{
                         backfaceVisibility: 'hidden',
                         WebkitBackfaceVisibility: 'hidden',
@@ -486,9 +486,9 @@ export const Section08Kankotri: React.FC<Section08KankotriProps> = ({ lang }) =>
                     ref={sealRef}
                     className="absolute left-1/2 top-[53%] z-30 will-change-transform"
                   >
-                    <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-gradient-to-br from-[#EDD39B] via-[#C5A05A] to-[#8C6726] p-1.5 shadow-[0_8px_22px_rgba(24,4,8,0.45)] border border-[#FAF5E8]/60 flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
-                      <div className="w-full h-full rounded-full border border-[#490C14]/35 flex flex-col items-center justify-center text-[#35231C]">
-                        <MailOpen className="w-4 h-4 mb-0.5 text-[#650C15]" aria-hidden="true" />
+                    <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-gradient-to-br from-[#F5D98B] via-[#D4AF37] to-[#B8860B] p-1.5 shadow-[0_8px_22px_rgba(2,44,34,0.45)] border border-[#F8F6EF]/60 flex items-center justify-center transition-transform duration-300 group-hover:scale-105">
+                      <div className="w-full h-full rounded-full border border-[#022C22]/35 flex flex-col items-center justify-center text-[#163B30]">
+                        <MailOpen className="w-4 h-4 mb-0.5 text-[#064E3B]" aria-hidden="true" />
                         <span className="font-gu-display text-xs sm:text-sm font-bold leading-none">
                           {lang === 'gu' ? 'ખોલો' : 'OPEN'}
                         </span>
@@ -499,7 +499,7 @@ export const Section08Kankotri: React.FC<Section08KankotriProps> = ({ lang }) =>
               </button>
             </SpecularFoilCard>
 
-            <p className="mt-4 sm:mt-5 font-gu-sans text-xs sm:text-sm text-[#8B101A] font-medium text-center px-3">
+            <p className="mt-4 sm:mt-5 font-gu-sans text-xs sm:text-sm text-[#064E3B] font-medium text-center px-3">
               {lang === 'gu'
                 ? 'કંકોત્રી ખોલવા અહીં સ્પર્શ કરો ↓'
                 : 'Tap the seal above to unroll the Sandesh Kankotri ↓'}
@@ -511,76 +511,76 @@ export const Section08Kankotri: React.FC<Section08KankotriProps> = ({ lang }) =>
             <div ref={scrollStageRef} className="relative z-10 w-full will-change-transform">
             <RoyalSandeshScroll
               ref={sandeshRef}
-              sealLabel={lang === 'gu' ? 'આ·પ' : 'A·P'}
+              sealLabel={lang === 'gu' ? 'હા·વ' : 'H·V'}
               showBottomSeal={false}
             >
               {/* Sacred Header Crest */}
               <div className="flex items-center justify-center gap-3 mb-2 pt-1">
-                <SwastikSvg className="w-5 h-5" color="#8B101A" />
+                <SwastikSvg className="w-5 h-5" color="#064E3B" />
                 <KalashSvg className="w-10 h-12" />
-                <SwastikSvg className="w-5 h-5" color="#8B101A" />
+                <SwastikSvg className="w-5 h-5" color="#064E3B" />
               </div>
 
-              <p className="font-gu-sans text-xs sm:text-sm text-[#8B101A] font-semibold">
+              <p className="font-gu-sans text-xs sm:text-sm text-[#064E3B] font-semibold">
                 {weddingConfig.invocations.swaminarayan[lang]} &nbsp;·&nbsp;{' '}
                 {weddingConfig.invocations.ganesha[lang]}
               </p>
 
               {/* Heading Flanked by Golden Ornamental Swirls (`॥ મંગલ પરિણય ॥`) */}
               <div className="mt-2.5 flex items-center justify-center gap-2 sm:gap-3">
-                <svg viewBox="0 0 42 16" className="w-5 sm:w-10 h-3 sm:h-3.5 shrink-0 text-[#C5A05A]" fill="none" aria-hidden="true">
+                <svg viewBox="0 0 42 16" className="w-5 sm:w-10 h-3 sm:h-3.5 shrink-0 text-[#D4AF37]" fill="none" aria-hidden="true">
                   <path d="M40 8 C30 8, 26 2, 16 4 C9 5.5, 4 12, 11 13 C16 13.5, 19 9, 15 7" stroke="currentColor" strokeWidth="1.35" strokeLinecap="round" />
                 </svg>
                 <h3
-                  className="font-gu-display font-bold text-[#35231C] whitespace-nowrap"
+                  className="font-gu-display font-bold text-[#163B30] whitespace-nowrap"
                   style={{ fontSize: 'clamp(1.25rem, 4.4vw, 2.35rem)' }}
                 >
                   {lang === 'gu' ? '॥ મંગલ પરિણય ॥' : 'Sacred Wedding Invitation'}
                 </h3>
-                <svg viewBox="0 0 42 16" className="w-5 sm:w-10 h-3 sm:h-3.5 shrink-0 text-[#C5A05A] -scale-x-100" fill="none" aria-hidden="true">
+                <svg viewBox="0 0 42 16" className="w-5 sm:w-10 h-3 sm:h-3.5 shrink-0 text-[#D4AF37] -scale-x-100" fill="none" aria-hidden="true">
                   <path d="M40 8 C30 8, 26 2, 16 4 C9 5.5, 4 12, 11 13 C16 13.5, 19 9, 15 7" stroke="currentColor" strokeWidth="1.35" strokeLinecap="round" />
                 </svg>
               </div>
 
               {/* Framed Authentic Invitation Letter Panel + Couple Pill */}
-              <div className="mt-4 rounded-2xl border border-[#C5A05A]/75 bg-gradient-to-b from-[#FFFDF7]/92 to-[#F9EED7]/88 px-3.5 py-4 sm:px-7 sm:py-6 shadow-[inset_0_1px_12px_rgba(197,160,90,0.12)]">
-                <div className="space-y-2.5 sm:space-y-3 text-[13.5px] sm:text-[15.5px] font-gu-serif text-[#35231C] leading-relaxed text-justify sm:text-center">
+              <div className="mt-4 rounded-2xl border border-[#D4AF37]/75 bg-gradient-to-b from-[#FFFBF0]/92 to-[#F7F1DF]/88 px-3.5 py-4 sm:px-7 sm:py-6 shadow-[inset_0_1px_12px_rgba(212,175,55,0.12)]">
+                <div className="space-y-2.5 sm:space-y-3 text-[13.5px] sm:text-[15.5px] font-gu-serif text-[#163B30] leading-relaxed text-justify sm:text-center">
                   {kankotriLetter.bodyParagraphs[lang].map((para, idx) => (
                     <p key={idx}>{para}</p>
                   ))}
                 </div>
 
                 {/* Inline Couple Pill Inside Letter Frame */}
-                <div className="mt-4 sm:mt-5 inline-flex items-center justify-center rounded-full bg-[#F4E6CA] border border-[#C5A05A] px-5 sm:px-7 py-2 shadow-sm">
+                <div className="mt-4 sm:mt-5 inline-flex items-center justify-center rounded-full bg-[#F7F1DF] border border-[#D4AF37] px-5 sm:px-7 py-2 shadow-sm">
                   <CoupleNameLockup
                     groom={lang === 'gu' ? weddingConfig.couple.groomHonorific.gu : weddingConfig.couple.groomShort.en}
                     bride={lang === 'gu' ? weddingConfig.couple.brideHonorific.gu : weddingConfig.couple.brideShort.en}
                     tone="on-ivory"
-                    className="font-gu-display text-lg sm:text-xl font-bold text-[#8B101A]"
+                    className="font-gu-display text-lg sm:text-xl font-bold text-[#064E3B]"
                   />
                 </div>
               </div>
 
               {/* Centered Lotus Crest Separator */}
               <div className="mt-5 flex items-center justify-center gap-3" aria-hidden="true">
-                <span className="h-[1px] w-16 sm:w-24 bg-gradient-to-r from-transparent to-[#C5A05A]" />
-                <svg viewBox="0 0 32 20" className="w-6 h-4 text-[#C5A05A]" fill="currentColor">
+                <span className="h-[1px] w-16 sm:w-24 bg-gradient-to-r from-transparent to-[#D4AF37]" />
+                <svg viewBox="0 0 32 20" className="w-6 h-4 text-[#D4AF37]" fill="currentColor">
                   <path d="M16 2 C18 6, 18 10, 16 14 C14 10, 14 6, 16 2 Z" />
                   <path d="M14.5 14 C10 12, 8 8, 9 4.5 C12 6.5, 14 9.5, 14.5 14 Z" fillOpacity="0.68" />
                   <path d="M17.5 14 C22 12, 24 8, 23 4.5 C20 6.5, 18 9.5, 17.5 14 Z" fillOpacity="0.68" />
                 </svg>
-                <span className="h-[1px] w-16 sm:w-24 bg-gradient-to-l from-transparent to-[#C5A05A]" />
+                <span className="h-[1px] w-16 sm:w-24 bg-gradient-to-l from-transparent to-[#D4AF37]" />
               </div>
 
               {/* Six Confirmed Ceremony Framed Photograph Cards (2x3 Desktop, 1-col Mobile) */}
               <SandeshCeremonyCards lang={lang} />
 
               {/* Bottom Summary Plaque: Dates, Samvat & Confirmed Venue Address */}
-              <div className="mt-5 sm:mt-6 rounded-2xl border border-[#C5A05A]/75 bg-gradient-to-b from-[#FFFDF7]/92 to-[#F6E8CC]/90 px-3.5 py-3.5 sm:px-6 sm:py-4">
-                <p className="font-gu-display text-sm sm:text-base font-bold text-[#35231C]">
+              <div className="mt-5 sm:mt-6 rounded-2xl border border-[#D4AF37]/75 bg-gradient-to-b from-[#FFFBF0]/92 to-[#F7F1DF]/90 px-3.5 py-3.5 sm:px-6 sm:py-4">
+                <p className="font-gu-display text-sm sm:text-base font-bold text-[#163B30]">
                   {weddingConfig.dateRangeDisplay[lang]} &nbsp;·&nbsp; {weddingConfig.vikramSamvat[lang]}
                 </p>
-                <p className="mt-1 font-gu-sans text-xs sm:text-sm text-[#5C3F38]">
+                <p className="mt-1 font-gu-sans text-xs sm:text-sm text-[#345B4E]">
                   {weddingConfig.venue.name[lang]}, {weddingConfig.venue.address[lang]}
                 </p>
               </div>
@@ -592,17 +592,17 @@ export const Section08Kankotri: React.FC<Section08KankotriProps> = ({ lang }) =>
                   onClick={() =>
                     document.getElementById('memories')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
                   }
-                  className="cursor-pointer inline-flex items-center justify-center gap-2 min-h-[44px] w-full sm:w-auto px-6 py-2.5 rounded-full bg-gradient-to-r from-[#780D18] via-[#8B101A] to-[#650C15] text-[#FAF5E8] border border-[#DCC18A]/75 font-gu-sans text-xs sm:text-sm font-semibold shadow-[0_8px_20px_rgba(73,12,20,0.3)] transition-transform duration-200 hover:-translate-y-0.5"
+                  className="cursor-pointer inline-flex items-center justify-center gap-2 min-h-[44px] w-full sm:w-auto px-6 py-2.5 rounded-full bg-gradient-to-r from-[#064E3B] via-[#0B6B50] to-[#022C22] text-[#F8F6EF] border border-[#F5D98B]/75 font-gu-sans text-xs sm:text-sm font-semibold shadow-[0_8px_20px_rgba(2,44,34,0.3)] transition-transform duration-200 hover:-translate-y-0.5"
                 >
                   <span>{lang === 'gu' ? 'અમારી યાદો અને આગળ જુઓ' : 'Explore Memories & Venue'}</span>
-                  <ArrowRight className="w-4 h-4 text-[#E8C77B]" aria-hidden="true" />
+                  <ArrowRight className="w-4 h-4 text-[#F5D98B]" aria-hidden="true" />
                 </button>
 
                 {isFullyOpen && (
                   <button
                     type="button"
                     onClick={() => animateToTarget(0)}
-                    className="cursor-pointer inline-flex items-center justify-center gap-1.5 min-h-[44px] w-full sm:w-auto px-5 py-2.5 rounded-full bg-[#FAF5E8] text-[#8B101A] border border-[#C5A05A] font-gu-sans text-xs sm:text-sm font-medium transition-colors duration-200 hover:bg-[#8B101A] hover:text-[#FAF5E8]"
+                    className="cursor-pointer inline-flex items-center justify-center gap-1.5 min-h-[44px] w-full sm:w-auto px-5 py-2.5 rounded-full bg-[#FFFBF0] text-[#064E3B] border border-[#D4AF37] font-gu-sans text-xs sm:text-sm font-medium transition-colors duration-200 hover:bg-[#064E3B] hover:text-[#F8F6EF]"
                   >
                     <X className="w-4 h-4" aria-hidden="true" />
                     <span>{kankotriLetter.closeLabel[lang]}</span>

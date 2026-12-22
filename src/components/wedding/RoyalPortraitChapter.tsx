@@ -264,8 +264,8 @@ export const RoyalPortraitChapter: React.FC<RoyalPortraitChapterProps> = ({
       ref={sectionRef}
       className={`relative overflow-hidden py-12 sm:py-16 lg:py-20 px-4 sm:px-8 ${
         isIvory
-          ? 'bg-[#FBF6EB] text-[#38271F]'
-          : 'bg-[#48070E] text-[#FBF6EB]'
+          ? 'bg-[#FFFBF0] text-[#163B30]'
+          : 'bg-[#022C22] text-[#F8F6EF]'
       }`}
     >
       {/* Layer 0: Parallax Architectural Palace Backdrop */}
@@ -297,8 +297,8 @@ export const RoyalPortraitChapter: React.FC<RoyalPortraitChapterProps> = ({
         className="pointer-events-none absolute inset-0"
         style={{
           background: isIvory
-            ? 'radial-gradient(ellipse 78% 72% at 50% 50%, rgba(250, 245, 232, 0.74) 0%, rgba(244, 234, 212, 0.58) 62%, rgba(250, 245, 232, 0.92) 100%), linear-gradient(180deg, rgba(250,245,232,0.90) 0%, transparent 18%, transparent 82%, rgba(250,245,232,0.92) 100%)'
-            : 'radial-gradient(ellipse 78% 72% at 50% 50%, rgba(72, 7, 14, 0.85) 0%, rgba(72, 7, 14, 0.72) 58%, rgba(45, 6, 11, 0.94) 100%), linear-gradient(180deg, rgba(58,8,14,0.92) 0%, transparent 18%, transparent 82%, rgba(58,8,14,0.94) 100%)',
+            ? 'radial-gradient(ellipse 78% 72% at 50% 50%, rgba(255, 251, 240, 0.74) 0%, rgba(247, 241, 223, 0.58) 62%, rgba(255, 251, 240, 0.92) 100%), linear-gradient(180deg, rgba(255,251,240,0.90) 0%, transparent 18%, transparent 82%, rgba(255,251,240,0.92) 100%)'
+            : 'radial-gradient(ellipse 78% 72% at 50% 50%, rgba(2, 44, 34, 0.85) 0%, rgba(2, 44, 34, 0.72) 58%, rgba(2, 44, 34, 0.94) 100%), linear-gradient(180deg, rgba(2,44,34,0.92) 0%, transparent 18%, transparent 82%, rgba(2,44,34,0.94) 100%)',
         }}
         aria-hidden="true"
       />
@@ -315,8 +315,8 @@ export const RoyalPortraitChapter: React.FC<RoyalPortraitChapterProps> = ({
         className="pointer-events-none absolute inset-x-0 bottom-0 h-10 z-[3]"
         style={{
           background: isIvory
-            ? 'linear-gradient(180deg, transparent, rgba(168, 134, 72, 0.14))'
-            : 'linear-gradient(180deg, transparent, rgba(20, 3, 6, 0.45))',
+            ? 'linear-gradient(180deg, transparent, rgba(184, 134, 11, 0.14))'
+            : 'linear-gradient(180deg, transparent, rgba(2, 44, 34, 0.45))',
         }}
         aria-hidden="true"
       />
@@ -348,12 +348,12 @@ export const RoyalPortraitChapter: React.FC<RoyalPortraitChapterProps> = ({
         >
           <div
             data-chapter-el
-            className="inline-flex items-center gap-2 rounded-full px-4 py-1.5 border border-[#B89452]/55 bg-[#B89452]/10"
+            className="inline-flex items-center gap-2 rounded-full px-4 py-1.5 border border-[#B8860B]/55 bg-[#B8860B]/10"
           >
-            <SwastikSvg className="w-3.5 h-3.5" color={isIvory ? '#781E25' : '#E5C578'} />
+            <SwastikSvg className="w-3.5 h-3.5" color={isIvory ? '#064E3B' : '#F5D98B'} />
             <span
               className={`font-gu-sans text-xs sm:text-sm font-semibold ${
-                isIvory ? 'text-[#781E25]' : 'text-[#E5C578]'
+                isIvory ? 'text-[#064E3B]' : 'text-[#F5D98B]'
               }`}
             >
               {lang === 'gu' ? chapterBadgeGu : chapterBadgeEn} · {eyebrow}
@@ -364,8 +364,8 @@ export const RoyalPortraitChapter: React.FC<RoyalPortraitChapterProps> = ({
             data-chapter-el
             className={`mt-3.5 font-gu-display font-bold leading-[1.15] ${
               isIvory
-                ? 'text-[#38271F]'
-                : 'text-[#FBF6EB] drop-shadow-[0_4px_20px_rgba(0,0,0,0.45)]'
+                ? 'text-[#163B30]'
+                : 'text-[#F8F6EF] drop-shadow-[0_4px_20px_rgba(0,0,0,0.45)]'
             }`}
             style={{ fontSize: 'clamp(2.15rem, 4.3vw, 3.45rem)' }}
           >
@@ -375,7 +375,7 @@ export const RoyalPortraitChapter: React.FC<RoyalPortraitChapterProps> = ({
           <p
             data-chapter-el
             className={`mt-1 font-en-serif italic tracking-wide ${
-              isIvory ? 'text-[#781E25]/92' : 'text-[#E5C578]'
+              isIvory ? 'text-[#064E3B]/92' : 'text-[#F5D98B]'
             }`}
             style={{ fontSize: 'clamp(1.2rem, 2.1vw, 1.65rem)' }}
           >
@@ -393,16 +393,16 @@ export const RoyalPortraitChapter: React.FC<RoyalPortraitChapterProps> = ({
             data-chapter-el
             className={`w-full max-w-xl rounded-xl border px-4 py-3.5 sm:px-5 sm:py-4 text-center lg:text-left ${
               isIvory
-                ? 'bg-[#FFFDF8]/80 border-[#B89452]/45 shadow-[0_10px_28px_rgba(56,39,31,0.06)]'
-                : 'bg-[#35060B]/60 border-[#E5C578]/35 shadow-[0_12px_30px_rgba(12,2,4,0.28)]'
+                ? 'bg-[#FFFBF0]/80 border-[#B8860B]/45 shadow-[0_10px_28px_rgba(22,59,48,0.06)]'
+                : 'bg-[#022C22]/60 border-[#F5D98B]/35 shadow-[0_12px_30px_rgba(2,44,34,0.28)]'
             }`}
           >
             <div className="mb-1.5 inline-flex items-center gap-2">
               <span
                 className={`text-[11px] font-gu-sans font-bold px-2.5 py-0.5 rounded-full border ${
                   isIvory
-                    ? 'bg-[#F4EADB] text-[#781E25] border-[#B89452]/50'
-                    : 'bg-[#781E25]/65 text-[#FFF1C6] border-[#E5C578]/45'
+                    ? 'bg-[#F7F1DF] text-[#064E3B] border-[#B8860B]/50'
+                    : 'bg-[#064E3B]/65 text-[#F5D98B] border-[#F5D98B]/45'
                 }`}
               >
                 {sideBadge} · {familyIdentifier}
@@ -411,7 +411,7 @@ export const RoyalPortraitChapter: React.FC<RoyalPortraitChapterProps> = ({
 
             <p
               className={`font-gu-serif text-base sm:text-lg font-semibold leading-relaxed ${
-                isIvory ? 'text-[#38271F]' : 'text-[#FBF6EB]'
+                isIvory ? 'text-[#163B30]' : 'text-[#F8F6EF]'
               }`}
             >
               {parentsLine}
@@ -419,7 +419,7 @@ export const RoyalPortraitChapter: React.FC<RoyalPortraitChapterProps> = ({
 
             <p
               className={`mt-1 font-gu-sans text-xs sm:text-sm font-medium ${
-                isIvory ? 'text-[#781E25]/90' : 'text-[#E5C578]/95'
+                isIvory ? 'text-[#064E3B]/90' : 'text-[#F5D98B]/95'
               }`}
             >
               {origin}
@@ -429,7 +429,7 @@ export const RoyalPortraitChapter: React.FC<RoyalPortraitChapterProps> = ({
           <p
             data-chapter-el
             className={`mt-4 font-gu-serif text-[15px] sm:text-base leading-[1.75] max-w-lg ${
-              isIvory ? 'text-[#756456]' : 'text-[#FBF6EB]/90'
+              isIvory ? 'text-[#345B4E]' : 'text-[#F8F6EF]/90'
             }`}
           >
             {bio}

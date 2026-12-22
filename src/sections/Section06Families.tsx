@@ -36,7 +36,7 @@ export const Section06Families: React.FC<Section06FamiliesProps> = ({ lang }) =>
       id="families"
       ref={sectionRef}
       aria-label={families.heading[lang]}
-      className="relative overflow-x-clip bg-[#FBF6EB] text-[#38271F] pt-7 pb-10 sm:pt-9 sm:pb-12 lg:pt-10 lg:pb-14 px-4 sm:px-8 md:px-12 lg:px-16"
+      className="relative overflow-x-clip bg-[#FFFBF0] text-[#163B30] pt-7 pb-10 sm:pt-9 sm:pb-12 lg:pt-10 lg:pb-14 px-4 sm:px-8 md:px-12 lg:px-16"
     >
       {/* Seamless architectural paper texture, Mughal scalloped arch crest & natural floral clusters */}
       <HeritageArchBackdrop enableMotion={!perf.reducedMotion && perf.tier !== 'lightweight'} />

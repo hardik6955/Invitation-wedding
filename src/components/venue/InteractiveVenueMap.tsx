@@ -55,7 +55,7 @@ export const InteractiveVenueMap: React.FC<InteractiveVenueMapProps> = ({
         className="h-full min-h-[290px] sm:min-h-[330px] lg:min-h-[420px]"
         surfaceClassName="p-[10px] h-full"
       >
-        <div className="relative h-full min-h-[270px] sm:min-h-[310px] lg:min-h-[400px] w-full overflow-hidden bg-[#F4EADB]">
+        <div className="relative h-full min-h-[270px] sm:min-h-[310px] lg:min-h-[400px] w-full overflow-hidden bg-[#F7F1DF]">
           {/* Styled Heritage Venue Map Backdrop & Fallback Link (if offline or blocked) */}
           <VenueMapFallbackBackdrop lang={lang} />
 
@@ -80,9 +80,9 @@ export const InteractiveVenueMap: React.FC<InteractiveVenueMapProps> = ({
             type="button"
             onClick={onExpand}
             aria-label={lang === 'gu' ? 'નકશો પૂર્ણ સ્ક્રીનમાં જુઓ' : 'Expand interactive venue map'}
-            className="cursor-pointer absolute top-3 right-3 z-20 inline-flex items-center gap-1.5 min-h-[44px] min-w-[44px] px-3.5 py-2 rounded-full bg-[#FBF6EB]/95 text-[#38271F] border border-[#B89452] shadow-[0_6px_16px_rgba(56,39,31,0.18)] font-gu-sans text-xs font-semibold transition-colors hover:bg-[#FFF9EF] hover:text-[#781E25] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#781E25]"
+            className="cursor-pointer absolute top-3 right-3 z-20 inline-flex items-center gap-1.5 min-h-[44px] min-w-[44px] px-3.5 py-2 rounded-full bg-[#FFFBF0]/95 text-[#163B30] border border-[#B8860B] shadow-[0_6px_16px_rgba(22,59,48,0.18)] font-gu-sans text-xs font-semibold transition-colors hover:bg-[#F7F1DF] hover:text-[#064E3B] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#064E3B]"
           >
-            <Maximize2 className="w-3.5 h-3.5 text-[#781E25] shrink-0" aria-hidden="true" />
+            <Maximize2 className="w-3.5 h-3.5 text-[#064E3B] shrink-0" aria-hidden="true" />
             <span className="hidden sm:inline">{lang === 'gu' ? 'નકશો મોટો કરો' : 'Expand Map'}</span>
           </button>
         </div>

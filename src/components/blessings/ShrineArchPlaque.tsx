@@ -109,7 +109,7 @@ export const ShrineArchPlaque: React.FC<ShrineArchPlaqueProps> = ({
     <div ref={hostRef} className={`relative ${className}`.trim()}>
       <svg
         viewBox={`0 0 ${geometry.w} ${geometry.h}`}
-        className="pointer-events-none absolute inset-0 h-full w-full drop-shadow-[0_18px_40px_rgba(56,39,31,0.11)]"
+        className="pointer-events-none absolute inset-0 h-full w-full drop-shadow-[0_18px_40px_rgba(22,59,48,0.11)]"
         fill="none"
         aria-hidden="true"
       >
@@ -119,9 +119,9 @@ export const ShrineArchPlaque: React.FC<ShrineArchPlaqueProps> = ({
           </clipPath>
 
           <linearGradient id={fillId} x1="0" y1="0" x2={geometry.w} y2={geometry.h} gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#FFFDF8" />
-            <stop offset="55%" stopColor="#FBF6EB" />
-            <stop offset="100%" stopColor="#F4EADB" />
+            <stop offset="0%" stopColor="#FFFBF0" />
+            <stop offset="55%" stopColor="#FFFBF0" />
+            <stop offset="100%" stopColor="#F7F1DF" />
           </linearGradient>
         </defs>
 
@@ -153,9 +153,9 @@ export const ShrineArchPlaque: React.FC<ShrineArchPlaqueProps> = ({
 
         {/* Bottom Triple-Diamond Antique Gold Finial */}
         <div className="relative z-10 mt-2.5 flex items-center justify-center gap-1.5" aria-hidden="true">
-          <span className="h-1 w-1 rotate-45 bg-[#B89452]/70" />
-          <span className="h-1.5 w-1.5 rotate-45 bg-[#B89452]" />
-          <span className="h-1 w-1 rotate-45 bg-[#B89452]/70" />
+          <span className="h-1 w-1 rotate-45 bg-[#B8860B]/70" />
+          <span className="h-1.5 w-1.5 rotate-45 bg-[#B8860B]" />
+          <span className="h-1 w-1 rotate-45 bg-[#B8860B]/70" />
         </div>
       </div>
 
@@ -168,22 +168,22 @@ export const ShrineArchPlaque: React.FC<ShrineArchPlaqueProps> = ({
       >
         <defs>
           <linearGradient id={goldId} x1="0" y1="0" x2={geometry.w} y2={geometry.h} gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#B89452" />
-            <stop offset="38%" stopColor="#E5C578" />
-            <stop offset="70%" stopColor="#B89452" />
-            <stop offset="100%" stopColor="#94713C" />
+            <stop offset="0%" stopColor="#B8860B" />
+            <stop offset="38%" stopColor="#F5D98B" />
+            <stop offset="70%" stopColor="#D4AF37" />
+            <stop offset="100%" stopColor="#B8860B" />
           </linearGradient>
 
           <linearGradient id={orbitId} x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stopColor="#E5C578" stopOpacity="0" />
-            <stop offset="48%" stopColor="#FFF1C6" stopOpacity="0.96" />
-            <stop offset="100%" stopColor="#E5C578" stopOpacity="0" />
+            <stop offset="0%" stopColor="#F5D98B" stopOpacity="0" />
+            <stop offset="48%" stopColor="#FAF0C8" stopOpacity="0.96" />
+            <stop offset="100%" stopColor="#F5D98B" stopOpacity="0" />
           </linearGradient>
 
           <linearGradient id={glowId} x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0%" stopColor="#E5C578" stopOpacity="0" />
-            <stop offset="50%" stopColor="#E5C578" stopOpacity="0.8" />
-            <stop offset="100%" stopColor="#E5C578" stopOpacity="0" />
+            <stop offset="0%" stopColor="#F5D98B" stopOpacity="0" />
+            <stop offset="50%" stopColor="#F5D98B" stopOpacity="0.8" />
+            <stop offset="100%" stopColor="#F5D98B" stopOpacity="0" />
           </linearGradient>
         </defs>
         <path
@@ -195,7 +195,7 @@ export const ShrineArchPlaque: React.FC<ShrineArchPlaqueProps> = ({
 
         <path
           d={geometry.innerD}
-          stroke="#B89452"
+          stroke="#B8860B"
           strokeOpacity="0.65"
           strokeWidth="0.9"
         />

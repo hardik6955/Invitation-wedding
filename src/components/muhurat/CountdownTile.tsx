@@ -42,27 +42,27 @@ export const CountdownTile: React.FC<CountdownTileProps> = React.memo(({
           viewBox="0 0 136 156"
           preserveAspectRatio="none"
           className="pointer-events-none absolute inset-0 w-full h-full"
-          style={{ filter: 'drop-shadow(0 12px 22px rgba(18, 2, 4, 0.56))' }}
+          style={{ filter: 'drop-shadow(0 12px 22px rgba(2, 44, 34, 0.56))' }}
           fill="none"
           aria-hidden="true"
         >
           <defs>
             <linearGradient id={fillId} x1="0" y1="0" x2="0" y2="156" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stopColor="#650810" stopOpacity="0.96" />
-              <stop offset="52%" stopColor="#48070E" stopOpacity="0.97" />
-              <stop offset="100%" stopColor="#2E0308" stopOpacity="0.98" />
+              <stop offset="0%" stopColor="#064E3B" stopOpacity="0.96" />
+              <stop offset="52%" stopColor="#043A2C" stopOpacity="0.97" />
+              <stop offset="100%" stopColor="#022C22" stopOpacity="0.98" />
             </linearGradient>
             <linearGradient id={borderId} x1="0" y1="0" x2="136" y2="156" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stopColor="#FFF0BD" />
-              <stop offset="30%" stopColor="#E5BD65" />
-              <stop offset="68%" stopColor="#B88939" />
-              <stop offset="100%" stopColor="#E5BD65" />
+              <stop offset="0%" stopColor="#F5D98B" />
+              <stop offset="30%" stopColor="#D4AF37" />
+              <stop offset="68%" stopColor="#B8860B" />
+              <stop offset="100%" stopColor="#D4AF37" />
             </linearGradient>
             <linearGradient id={gleamId} x1="0" y1="0" x2="136" y2="156" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stopColor="#FFF0BD" stopOpacity="0" />
-              <stop offset="45%" stopColor="#FFF7DA" stopOpacity="0.9" />
+              <stop offset="0%" stopColor="#F5D98B" stopOpacity="0" />
+              <stop offset="45%" stopColor="#FAF0C8" stopOpacity="0.9" />
               <stop offset="55%" stopColor="#FFFFFF" stopOpacity="0.95" />
-              <stop offset="100%" stopColor="#E5BD65" stopOpacity="0" />
+              <stop offset="100%" stopColor="#D4AF37" stopOpacity="0" />
             </linearGradient>
           </defs>
 
@@ -77,7 +77,7 @@ export const CountdownTile: React.FC<CountdownTileProps> = React.memo(({
 
           <path
             d={INNER_TILE_PATH}
-            stroke="#E5BD65"
+            stroke="#D4AF37"
             strokeOpacity="0.52"
             strokeWidth="0.9"
             vectorEffect="non-scaling-stroke"
@@ -97,13 +97,13 @@ export const CountdownTile: React.FC<CountdownTileProps> = React.memo(({
 
         {/* Top Crown Icon + Rolling Gujarati Numeral + Label */}
         <div className="relative z-10 flex flex-col items-center justify-center gap-1 sm:gap-1.5">
-          <div className="text-[#E5BD65]" aria-hidden="true">
+          <div className="text-[#F5D98B]" aria-hidden="true">
             {icon}
           </div>
 
           <GujaratiNumberDisplay value={value} reducedMotion={reducedMotion} />
 
-          <span className="font-gu-sans text-[12.5px] sm:text-[13.5px] font-semibold text-[#E5BD65] tracking-normal">
+          <span className="font-gu-sans text-[12.5px] sm:text-[13.5px] font-semibold text-[#F5D98B] tracking-normal">
             {label}
           </span>
         </div>
@@ -112,7 +112,7 @@ export const CountdownTile: React.FC<CountdownTileProps> = React.memo(({
       {/* Golden Diamond Separator Between Tiles */}
       {showConnectorAfter && (
         <span
-          className="hidden min-[390px]:block pointer-events-none absolute top-1/2 -right-2 sm:-right-2.5 lg:-right-3 -translate-y-1/2 w-1.5 h-1.5 rotate-45 bg-[#E5BD65] shadow-[0_0_6px_rgba(229,189,101,0.55)] z-20"
+          className="hidden min-[390px]:block pointer-events-none absolute top-1/2 -right-2 sm:-right-2.5 lg:-right-3 -translate-y-1/2 w-1.5 h-1.5 rotate-45 bg-[#D4AF37] shadow-[0_0_6px_rgba(212,175,55,0.55)] z-20"
           aria-hidden="true"
         />
       )}

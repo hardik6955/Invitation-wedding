@@ -31,9 +31,9 @@ export const VenueActionButtons: React.FC<VenueActionButtonsProps> = ({
           href={venue.googleMapsDirectionsUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="venue-action-btn cursor-pointer inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-full bg-[#781E25] text-[#FBF6EB] font-gu-sans text-xs sm:text-sm font-semibold shadow-sm transition-colors hover:bg-[#48070E] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#781E25]"
+          className="venue-action-btn cursor-pointer inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-full bg-[#064E3B] text-[#F8F6EF] font-gu-sans text-xs sm:text-sm font-semibold shadow-sm transition-colors hover:bg-[#022C22] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#064E3B]"
         >
-          <Navigation className="w-4 h-4 text-[#E5C578]" aria-hidden="true" />
+          <Navigation className="w-4 h-4 text-[#F5D98B]" aria-hidden="true" />
           <span>{lang === 'gu' ? 'દિશા નિર્દેશ મેળવો' : 'Get Directions'}</span>
         </a>
 
@@ -55,7 +55,7 @@ export const VenueActionButtons: React.FC<VenueActionButtonsProps> = ({
         <span
           role="status"
           aria-live="polite"
-          className={`text-xs font-gu-sans font-medium text-[#687A4C] transition-opacity duration-200 ${
+          className={`text-xs font-gu-sans font-medium text-[#0B6B50] transition-opacity duration-200 ${
             feedback ? 'opacity-100' : 'opacity-0 pointer-events-none select-none'
           }`}
         >

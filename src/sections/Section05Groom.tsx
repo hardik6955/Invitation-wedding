@@ -23,7 +23,7 @@ export const Section05Groom: React.FC<Section05GroomProps> = ({ lang }) => {
       familyIdentifier={groomSide.heading[lang]}
       sideBadge={groomSide.badge[lang]}
       primaryName={groomFull[lang]}
-      secondaryName={lang === 'gu' ? 'Akash Ankolia' : 'ચિ. આકાશ આંકોલિયા'}
+      secondaryName={lang === 'gu' ? 'Hardik Ankolia' : 'ચિ. હાર્દિક આંકોલિયા'}
       parentsLine={groom.parentsLine[lang]}
       origin={groom.origin[lang]}
       bio={groom.bio[lang]}

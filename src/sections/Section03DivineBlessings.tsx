@@ -89,7 +89,7 @@ export const Section03DivineBlessings: React.FC<Section03DivineBlessingsProps> =
       id="blessings"
       ref={sectionRef}
       aria-label={lang === 'gu' ? 'દૈવી આશીર્વાદ' : 'Divine Blessings'}
-      className="relative bg-[#FBF6EB] paper-grain py-12 sm:py-16 lg:py-18 px-4 sm:px-8 border-b border-[#B89452]/25 overflow-x-clip"
+      className="relative bg-[#FFFBF0] paper-grain py-12 sm:py-16 lg:py-18 px-4 sm:px-8 border-b border-[#B8860B]/25 overflow-x-clip"
     >
       <CinematicLighting variant="temple-halo" />
 
@@ -103,7 +103,7 @@ export const Section03DivineBlessings: React.FC<Section03DivineBlessingsProps> =
       >
         <path
           d="M 0 142 C 130 142 190 108 245 72 C 295 42 355 46 410 24 C 460 6 520 12 585 4 L 855 4 C 920 12 980 6 1030 24 C 1085 46 1145 42 1195 72 C 1250 108 1310 142 1440 142"
-          stroke="#B89452"
+          stroke="#B8860B"
           strokeWidth="1.2"
           strokeOpacity="0.55"
         />
@@ -123,7 +123,7 @@ export const Section03DivineBlessings: React.FC<Section03DivineBlessingsProps> =
             alt=""
             loading="lazy"
             decoding="async"
-            className="w-full h-auto drop-shadow-[0_6px_14px_rgba(56,39,31,0.14)]"
+            className="w-full h-auto drop-shadow-[0_6px_14px_rgba(22,59,48,0.14)]"
           />
         </picture>
       </div>
@@ -139,7 +139,7 @@ export const Section03DivineBlessings: React.FC<Section03DivineBlessingsProps> =
               alt=""
               loading="lazy"
               decoding="async"
-              className="w-full h-auto drop-shadow-[0_6px_14px_rgba(56,39,31,0.14)]"
+              className="w-full h-auto drop-shadow-[0_6px_14px_rgba(22,59,48,0.14)]"
             />
           </picture>
         </div>
@@ -148,11 +148,11 @@ export const Section03DivineBlessings: React.FC<Section03DivineBlessingsProps> =
       <div className="relative z-10 max-w-5xl mx-auto">
         {/* Heading Area Matching Sacred Shrine Composition */}
         <header className="blessings-head flex flex-col items-center text-center">
-          <p className="font-gu-sans text-xs sm:text-sm font-semibold text-[#781E25]">
+          <p className="font-gu-sans text-xs sm:text-sm font-semibold text-[#064E3B]">
             {weddingConfig.invocations.kuldevi[lang]}
           </p>
           <h2
-            className="mt-1 font-gu-display font-bold text-[#38271F] leading-[1.16]"
+            className="mt-1 font-gu-display font-bold text-[#163B30] leading-[1.16]"
             style={{ fontSize: 'clamp(1.95rem, 3.8vw, 3.05rem)' }}
           >
             {lang === 'gu' ? 'દૈવી આશીર્વાદ' : 'Divine Blessings'}
@@ -169,13 +169,13 @@ export const Section03DivineBlessings: React.FC<Section03DivineBlessingsProps> =
                 orbitDelaySec={deity.delaySec}
                 className="h-full"
               >
-                <p className="font-gu-sans text-[11px] sm:text-xs font-semibold text-[#781E25] mb-2">
+                <p className="font-gu-sans text-[11px] sm:text-xs font-semibold text-[#064E3B] mb-2">
                   {deity.invocation}
                 </p>
 
                 {/* Recessed Inner Sacred Portrait Frame */}
                 <div
-                  className="w-40 h-40 sm:w-44 sm:h-44 overflow-hidden border border-[#B89452]/75 bg-gradient-to-b from-[#FFFDF7] to-[#F4EADB] p-2 shadow-[inset_0_4px_16px_rgba(56,39,31,0.08)]"
+                  className="w-40 h-40 sm:w-44 sm:h-44 overflow-hidden border border-[#B8860B]/75 bg-gradient-to-b from-[#FFFBF0] to-[#F7F1DF] p-2 shadow-[inset_0_4px_16px_rgba(22,59,48,0.08)]"
                   style={{
                     borderTopLeftRadius: '88px',
                     borderTopRightRadius: '88px',
@@ -201,7 +201,7 @@ export const Section03DivineBlessings: React.FC<Section03DivineBlessingsProps> =
                   </picture>
                 </div>
 
-                <h3 className="mt-3.5 font-gu-display text-lg sm:text-xl font-bold text-[#781E25]">
+                <h3 className="mt-3.5 font-gu-display text-lg sm:text-xl font-bold text-[#064E3B]">
                   {deity.title}
                 </h3>
               </ShrineArchPlaque>
@@ -217,14 +217,14 @@ export const Section03DivineBlessings: React.FC<Section03DivineBlessingsProps> =
             surfaceClassName="px-5 sm:px-8 py-4 sm:py-5 text-center"
             strokeClassName="blessings-draw-stroke"
           >
-            <p className="relative z-10 font-gu-serif text-sm sm:text-base text-[#38271F] whitespace-pre-line leading-relaxed">
+            <p className="relative z-10 font-gu-serif text-sm sm:text-base text-[#163B30] whitespace-pre-line leading-relaxed">
               {weddingConfig.invocations.mangalShloka[lang]}
             </p>
           </HeritageVenueFrame>
 
           {/* Centered Bottom Lotus Medallion Straddling Lower Border */}
           <div
-            className="pointer-events-none absolute bottom-0.5 left-1/2 -translate-x-1/2 z-20 px-2.5 bg-[#FBF6EB] rounded-full"
+            className="pointer-events-none absolute bottom-0.5 left-1/2 -translate-x-1/2 z-20 px-2.5 bg-[#FFFBF0] rounded-full"
             aria-hidden="true"
           >
             <LotusOrnamentSvg size="sm" showFlanks={false} />

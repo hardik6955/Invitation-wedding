@@ -25,10 +25,10 @@ export const MandalaSvg: React.FC<MandalaSvgProps> = React.memo(({
   const uid = useId().replace(/:/g, '');
   const isMaroon = variant === 'on-maroon';
 
-  const primary = color ?? (isMaroon ? '#F3DF9E' : '#A97822');
-  const highlight = accentColor ?? (isMaroon ? '#FFF5D6' : '#DFB963');
-  const deepGold = isMaroon ? '#C5A05A' : '#7D5414';
-  const crimson = crimsonColor ?? (isMaroon ? '#E8A87C' : '#8B101A');
+  const primary = color ?? (isMaroon ? '#F5D98B' : '#B8860B');
+  const highlight = accentColor ?? (isMaroon ? '#FAF0C8' : '#D4AF37');
+  const deepGold = isMaroon ? '#D4AF37' : '#8F6808';
+  const crimson = crimsonColor ?? (isMaroon ? '#D4AF37' : '#064E3B');
   const effectiveOpacity = opacity ?? (isMaroon ? 0.28 : 0.42);
 
   const petals16 = Array.from({ length: 16 }, (_, i) => i * 22.5);

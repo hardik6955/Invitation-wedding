@@ -69,54 +69,54 @@ export function buildGoogleCalendarUrl(event: CalendarEventInput): string {
   return `https://calendar.google.com/calendar/render?${params.toString()}`;
 }
 
-export function downloadIcsFile(event: CalendarEventInput, filename = 'akash-palak-wedding.ics'): void {
-  const escapeIcs = (val: string) =>
-    val.replace(/\\/g, '\\\\').replace(/\n/g, '\\n').replace(/,/g, '\\,').replace(/;/g, '\\;');
+  export function downloadIcsFile(event: CalendarEventInput, filename = 'hardik-vandana-wedding.ics'): void {
+    const escapeIcs = (val: string) =>
+      val.replace(/\\/g, '\\\\').replace(/\n/g, '\\n').replace(/,/g, '\\,').replace(/;/g, '\\;');
 
-  const lines = [
-    'BEGIN:VCALENDAR',
-    'VERSION:2.0',
-    'PRODID:-//Akash and Palak Wedding//Kankotri//EN',
-    'CALSCALE:GREGORIAN',
-    'METHOD:PUBLISH',
-    'BEGIN:VEVENT',
-    `UID:akash-palak-20270129@wedding-invitation.local`,
-    `DTSTAMP:${toUtcCalendarStamp(new Date().toISOString())}`,
-    `DTSTART:${toUtcCalendarStamp(event.startIso)}`,
-    `DTEND:${toUtcCalendarStamp(event.endIso)}`,
-    `SUMMARY:${escapeIcs(event.title)}`,
-    `DESCRIPTION:${escapeIcs(event.description)}`,
-    `LOCATION:${escapeIcs(event.location)}`,
-    'END:VEVENT',
-    'END:VCALENDAR',
-  ].join('\r\n');
+    const lines = [
+      'BEGIN:VCALENDAR',
+      'VERSION:2.0',
+      'PRODID:-//Hardik and Vandana Wedding//Kankotri//EN',
+      'CALSCALE:GREGORIAN',
+      'METHOD:PUBLISH',
+      'BEGIN:VEVENT',
+      `UID:hardik-vandana-20270128@wedding-invitation.local`,
+      `DTSTAMP:${toUtcCalendarStamp(new Date().toISOString())}`,
+      `DTSTART:${toUtcCalendarStamp(event.startIso)}`,
+      `DTEND:${toUtcCalendarStamp(event.endIso)}`,
+      `SUMMARY:${escapeIcs(event.title)}`,
+      `DESCRIPTION:${escapeIcs(event.description)}`,
+      `LOCATION:${escapeIcs(event.location)}`,
+      'END:VEVENT',
+      'END:VCALENDAR',
+    ].join('\r\n');
 
-  const blob = new Blob([lines], { type: 'text/calendar;charset=utf-8' });
-  const url = URL.createObjectURL(blob);
-  const link = document.createElement('a');
-  link.href = url;
-  link.download = filename;
-  document.body.appendChild(link);
-  link.click();
-  document.body.removeChild(link);
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
-}
+    const blob = new Blob([lines], { type: 'text/calendar;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = filename;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
 
-/**
- * Shared wedding calendar event payload for Google Calendar and .ICS export.
- */
-export function getWeddingCalendarEvent(lang: 'gu' | 'en'): CalendarEventInput {
-  return {
-    title:
-      lang === 'gu'
-        ? 'શુભ વિવાહ — ચિ. આકાશ & ચિ. પલક'
-        : 'Shubh Vivah — Akash & Palak Wedding',
-    description:
-      lang === 'gu'
-        ? 'રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ ખાતે ચિ. આકાશ અને ચિ. પલકનો શુભ વિવાહ (૨૮ જાન્યુઆરી: મંડપ/હલ્દી/રાસ-ગરબા; ૨૯ જાન્યુઆરી: જાન પ્રસ્થાન ૪:૦૦ કલાકે, હસ્ત મેળાપ ૬:૩૦ કલાકે).'
-        : 'Wedding celebrations of Akash & Palak at Rangoli Farm, Kathwada, Ahmedabad. Jan 28: Mandap, Haldi, Raas-Garba; Jan 29: Jaan Prasthan 4:00 PM, Hasta Melap 6:30 PM.',
-    location: 'Rangoli Farm, Next to R.K.C. Infra, Kathwada, Ahmedabad, Gujarat',
-    startIso: '2027-01-29T18:30:00+05:30',
-    endIso: '2027-01-29T22:00:00+05:30',
-  };
-}
+  /**
+   * Shared wedding calendar event payload for Google Calendar and .ICS export.
+   */
+  export function getWeddingCalendarEvent(lang: 'gu' | 'en'): CalendarEventInput {
+    return {
+      title:
+        lang === 'gu'
+        ?'શુભ વિવાહ — ચિ. હાર્દિક & ચિ. વંદના'
+        : 'Shubh Vivah — Hardik & Vandana Wedding',
+      description:
+        lang === 'gu'
+        ?'રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ ખાતે ચિ. હાર્દિક અને ચિ. વંદનાનો શુભ વિવાહ (૨૮ જાન્યુઆરી: મંડપ/હલ્દી/રાસ-ગરબા; ૨૯ જાન્યુઆરી: જાન પ્રસ્થાન ૪:૦૦ કલાકે, હસ્ત મેળાપ ૬:૩૦ કલાકે).'
+        : 'Wedding celebrations of Hardik & Vandana at Rangoli Farm, Kathwada, Ahmedabad. Jan 28: Mandap, Haldi, Raas-Garba; Jan 29: Jaan Prasthan 4:00 PM, Hasta Melap 6:30 PM.',
+      location: 'Rangoli Farm, Next to R.K.C. Infra, Kathwada, Ahmedabad, Gujarat',
+      startIso: '2027-01-29T18:30:00+05:30',
+      endIso: '2027-01-29T22:00:00+05:30',
+    };
+  }

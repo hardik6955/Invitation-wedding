@@ -18,9 +18,9 @@ export const StandingDiyaPillar: React.FC<StandingDiyaPillarProps> = ({
       <svg viewBox="0 0 110 155" className="w-16 sm:w-20 md:w-24 h-auto" fill="none">
         <defs>
           <linearGradient id="pillarBrass" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#9E7428" />
-            <stop offset="45%" stopColor="#ECCF84" />
-            <stop offset="100%" stopColor="#855E1C" />
+            <stop offset="0%" stopColor="#B8860B" />
+            <stop offset="45%" stopColor="#F5D98B" />
+            <stop offset="100%" stopColor="#B8860B" />
           </linearGradient>
         </defs>
 

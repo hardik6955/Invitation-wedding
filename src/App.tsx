@@ -89,11 +89,11 @@ export function App() {
   };
 
   return (
-    <div className="relative min-h-screen bg-[#FAF5E8] text-[#35231C]">
+    <div className="relative min-h-screen bg-[#FFFBF0] text-[#163B30]">
       {/* Accessible Skip Link */}
       <a
         href="#hero"
-        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[90] focus:rounded-full focus:bg-[#FAF5E8] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#650C15] focus:shadow-lg"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[90] focus:rounded-full focus:bg-[#FFFBF0] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[#064E3B] focus:shadow-lg"
       >
         {lang === 'gu' ? 'મુખ્ય સામગ્રી પર જાઓ' : 'Skip to main content'}
       </a>

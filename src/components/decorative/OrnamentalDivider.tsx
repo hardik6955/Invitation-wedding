@@ -9,7 +9,7 @@ export const OrnamentalDivider: React.FC<OrnamentalDividerProps> = ({
   tone = 'gold',
   className = '',
 }) => {
-  const stroke = tone === 'ivory' ? '#DCC18A' : tone === 'maroon' ? '#8B101A' : '#C5A05A';
+  const stroke = tone === 'ivory' ? '#F5D98B' : tone === 'maroon' ? '#064E3B' : '#D4AF37';
 
   return (
     <div className={`flex items-center justify-center my-4 ${className}`} aria-hidden="true">

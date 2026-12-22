@@ -25,10 +25,10 @@ export const HangingDiya: React.FC<HangingDiyaProps> = ({
             <stop offset="100%" stopColor="#F5A623" stopOpacity="0" />
           </radialGradient>
           <linearGradient id="brassMetal" x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#8F6929" />
-            <stop offset="35%" stopColor="#E6C97D" />
-            <stop offset="70%" stopColor="#B88E40" />
-            <stop offset="100%" stopColor="#7C591E" />
+            <stop offset="0%" stopColor="#B8860B" />
+            <stop offset="35%" stopColor="#F5D98B" />
+            <stop offset="70%" stopColor="#D4AF37" />
+            <stop offset="100%" stopColor="#B8860B" />
           </linearGradient>
         </defs>
 
@@ -61,8 +61,8 @@ export const HangingDiya: React.FC<HangingDiyaProps> = ({
         />
 
         {/* Side suspension chains */}
-        <line x1="39" y1={chainHeight + 26} x2="22" y2={chainHeight + 60} stroke="#D5B263" strokeWidth="1.4" />
-        <line x1="71" y1={chainHeight + 26} x2="88" y2={chainHeight + 60} stroke="#D5B263" strokeWidth="1.4" />
+        <line x1="39" y1={chainHeight + 26} x2="22" y2={chainHeight + 60} stroke="#D4AF37" strokeWidth="1.4" />
+        <line x1="71" y1={chainHeight + 26} x2="88" y2={chainHeight + 60} stroke="#D4AF37" strokeWidth="1.4" />
 
         {/* Ambient flame halo */}
         <circle cx="55" cy={chainHeight + 48} r="28" fill="url(#diyaGlow)" />
@@ -84,15 +84,15 @@ export const HangingDiya: React.FC<HangingDiyaProps> = ({
           d={`M18 ${chainHeight + 60} Q55 ${chainHeight + 54} 92 ${chainHeight + 60} L82 ${chainHeight + 73} Q55 ${chainHeight + 82} 28 ${chainHeight + 73} Z`}
           fill="url(#brassMetal)"
         />
-        <ellipse cx="55" cy={chainHeight + 60} rx="37" ry="4.5" fill="#F0D48C" opacity="0.7" />
+        <ellipse cx="55" cy={chainHeight + 60} rx="37" ry="4.5" fill="#F5D98B" opacity="0.7" />
         {/* Bottom finial & dangling bells */}
         <path
           d={`M48 ${chainHeight + 77} L62 ${chainHeight + 77} L55 ${chainHeight + 94} Z`}
           fill="url(#brassMetal)"
         />
-        <circle cx="55" cy={chainHeight + 98} r="4" fill="#E6C97D" />
-        <circle cx="28" cy={chainHeight + 79} r="2.6" fill="#E6C97D" />
-        <circle cx="82" cy={chainHeight + 79} r="2.6" fill="#E6C97D" />
+        <circle cx="55" cy={chainHeight + 98} r="4" fill="#F5D98B" />
+        <circle cx="28" cy={chainHeight + 79} r="2.6" fill="#F5D98B" />
+        <circle cx="82" cy={chainHeight + 79} r="2.6" fill="#F5D98B" />
       </svg>
     </div>
   );

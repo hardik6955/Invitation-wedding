@@ -105,13 +105,13 @@ export const WeddingVenueSection: React.FC<WeddingVenueSectionProps> = ({ lang }
       id="venue"
       ref={sectionRef}
       aria-label={venue.heading[lang]}
-      className="relative overflow-x-clip bg-[#FBF6EB] paper-grain text-[#38271F] py-14 sm:py-16 lg:py-20 px-4 sm:px-8 md:px-12 lg:px-16"
+      className="relative overflow-x-clip bg-[#FFFBF0] paper-grain text-[#163B30] py-14 sm:py-16 lg:py-20 px-4 sm:px-8 md:px-12 lg:px-16"
     >
       {/* Subtle top feather transitioning seamlessly from preceding cinema interlude */}
       <div
         className="pointer-events-none absolute inset-x-0 top-0 h-8"
         style={{
-          background: 'linear-gradient(180deg, rgba(184,148,82,0.08) 0%, rgba(251,246,235,0) 100%)',
+          background: 'linear-gradient(180deg, rgba(184,134,11,0.08) 0%, rgba(255,251,240,0) 100%)',
         }}
         aria-hidden="true"
       />

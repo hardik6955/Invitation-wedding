@@ -77,7 +77,7 @@ export const Section02Hero: React.FC<Section02HeroProps> = ({ lang, envelopeOpen
       id="hero"
       ref={sectionRef}
       data-hero-pending={heroPending && !perf.reducedMotion ? 'true' : 'false'}
-      className="relative min-h-[100svh] flex flex-col justify-between overflow-hidden bg-[#3D070E] text-[#FAF5E8]"
+      className="relative min-h-[100svh] flex flex-col justify-between overflow-hidden bg-[#022C22] text-[#F8F6EF]"
     >
       {/* Layer 0: Seamless Continuously Looping Living Wedding Film */}
       <SeamlessVideo
@@ -94,7 +94,7 @@ export const Section02Hero: React.FC<Section02HeroProps> = ({ lang, envelopeOpen
         className="pointer-events-none absolute inset-0 z-[1]"
         style={{
           background:
-            'radial-gradient(ellipse 68% 54% at 50% 52%, rgba(45, 6, 11, 0.72) 0%, rgba(45, 6, 11, 0.44) 56%, rgba(35, 5, 9, 0.68) 100%), linear-gradient(180deg, rgba(45, 6, 11, 0.56) 0%, transparent 22%, transparent 72%, rgba(45, 6, 11, 0.82) 100%)',
+            'radial-gradient(ellipse 68% 54% at 50% 52%, rgba(2, 44, 34, 0.72) 0%, rgba(2, 44, 34, 0.44) 56%, rgba(2, 44, 34, 0.68) 100%), linear-gradient(180deg, rgba(2, 44, 34, 0.56) 0%, transparent 22%, transparent 72%, rgba(2, 44, 34, 0.82) 100%)',
         }}
         aria-hidden="true"
       />
@@ -115,21 +115,21 @@ export const Section02Hero: React.FC<Section02HeroProps> = ({ lang, envelopeOpen
       <div className="relative z-20 w-full max-w-3xl mx-auto px-5 sm:px-8 py-8 text-center flex flex-col items-center">
         <p
           data-hero-item
-          className="font-gu-sans text-xs sm:text-sm md:text-base text-[#DCC18A] mb-3 drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)]"
+          className="font-gu-sans text-xs sm:text-sm md:text-base text-[#F5D98B] mb-3 drop-shadow-[0_2px_10px_rgba(0,0,0,0.45)]"
         >
           {weddingConfig.invocations.ganesha[lang]}
         </p>
 
         <p
           data-hero-item
-          className="font-gu-display text-xl sm:text-2xl text-[#FAF5E8]/95 mb-4 drop-shadow-[0_2px_12px_rgba(0,0,0,0.5)]"
+          className="font-gu-display text-xl sm:text-2xl text-[#F8F6EF]/95 mb-4 drop-shadow-[0_2px_12px_rgba(0,0,0,0.5)]"
         >
           {lang === 'gu' ? '॥ શુભ વિવાહ ॥' : 'SHUBH VIVAH'}
         </p>
 
         <h1
           data-hero-item
-          className="font-gu-display font-bold text-[#FAF5E8] leading-[1.18] drop-shadow-[0_6px_28px_rgba(0,0,0,0.65)]"
+          className="font-gu-display font-bold text-[#F8F6EF] leading-[1.18] drop-shadow-[0_6px_28px_rgba(0,0,0,0.65)]"
           style={{ fontSize: 'clamp(2.8rem, 7vw, 5.25rem)' }}
         >
           <CoupleNameLockup
@@ -141,14 +141,14 @@ export const Section02Hero: React.FC<Section02HeroProps> = ({ lang, envelopeOpen
 
         <p
           data-hero-item
-          className="mt-5 font-gu-serif text-lg sm:text-2xl text-[#DCC18A] font-medium drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)]"
+          className="mt-5 font-gu-serif text-lg sm:text-2xl text-[#F5D98B] font-medium drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)]"
         >
           {weddingConfig.dateRangeDisplay[lang]}
         </p>
 
         <p
           data-hero-item
-          className="mt-1.5 font-gu-sans text-[13px] sm:text-sm text-[#FAF5E8]/92 max-w-md drop-shadow-[0_2px_10px_rgba(0,0,0,0.55)]"
+          className="mt-1.5 font-gu-sans text-[13px] sm:text-sm text-[#F8F6EF]/92 max-w-md drop-shadow-[0_2px_10px_rgba(0,0,0,0.55)]"
         >
           {lang === 'gu'
             ? 'રંગોલી ફાર્મ, આર.કે.સી. ઈન્ફ્રાની બાજુમાં, કઠવાડા, અમદાવાદ'
@@ -162,7 +162,7 @@ export const Section02Hero: React.FC<Section02HeroProps> = ({ lang, envelopeOpen
           type="button"
           onClick={scrollNext}
           aria-label={lang === 'gu' ? 'નીચે સ્ક્રોલ કરો' : 'Scroll to wedding invitation'}
-          className="cursor-pointer inline-flex flex-col items-center gap-1 min-h-[44px] px-4 py-2 mb-1 text-xs sm:text-sm font-gu-sans text-[#DCC18A]/95 hover:text-[#FAF5E8] transition-colors animate-float-gentle"
+          className="cursor-pointer inline-flex flex-col items-center gap-1 min-h-[44px] px-4 py-2 mb-1 text-xs sm:text-sm font-gu-sans text-[#F5D98B]/95 hover:text-[#F8F6EF] transition-colors animate-float-gentle"
         >
           <span>{lang === 'gu' ? 'નીચે સ્ક્રોલ કરો' : 'Scroll Down'}</span>
           <ChevronDown className="w-5 h-5" aria-hidden="true" />
@@ -172,7 +172,7 @@ export const Section02Hero: React.FC<Section02HeroProps> = ({ lang, envelopeOpen
         <div
           className="pointer-events-none h-7 sm:h-10 w-full"
           style={{
-            background: 'linear-gradient(180deg, rgba(250, 245, 232, 0) 0%, rgba(250, 245, 232, 0.45) 58%, #FAF5E8 100%)',
+            background: 'linear-gradient(180deg, rgba(255, 251, 240, 0) 0%, rgba(255, 251, 240, 0.45) 58%, #FFFBF0 100%)',
           }}
           aria-hidden="true"
         />

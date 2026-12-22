@@ -30,19 +30,19 @@ export const PhysicalRibbon: React.FC<PhysicalRibbonProps> = ({ refs }) => {
       {/* Left Horizontal Satin Waistband (retracks smoothly toward left seam) */}
       <div
         ref={refs.leftBandRef}
-        className="absolute left-0 top-[56%] -translate-y-1/2 w-[50%] h-[18px] sm:h-[22px] origin-left rounded-l-[4px] overflow-hidden shadow-[0_6px_14px_rgba(32,4,8,0.45)] will-change-transform"
+        className="absolute left-0 top-[56%] -translate-y-1/2 w-[50%] h-[18px] sm:h-[22px] origin-left rounded-l-[4px] overflow-hidden shadow-[0_6px_14px_rgba(2,44,34,0.45)] will-change-transform"
         style={{
           background:
-            'linear-gradient(180deg, #54060E 0%, #8E111E 30%, #B32635 50%, #7C0C17 78%, #47040A 100%)',
-          borderTop: '1.5px solid rgba(229, 197, 120, 0.85)',
-          borderBottom: '1.5px solid rgba(229, 197, 120, 0.85)',
+            'linear-gradient(180deg, #022C22 0%, #064E3B 30%, #0B6B50 50%, #043D2E 78%, #022C22 100%)',
+          borderTop: '1.5px solid rgba(245, 217, 139, 0.85)',
+          borderBottom: '1.5px solid rgba(245, 217, 139, 0.85)',
         }}
       >
         <div
           className="absolute inset-0 opacity-30"
           style={{
             background:
-              'linear-gradient(90deg, rgba(255,241,198,0.22) 0%, transparent 42%, rgba(0,0,0,0.2) 100%)',
+              'linear-gradient(90deg, rgba(245,217,139,0.22) 0%, transparent 42%, rgba(0,0,0,0.2) 100%)',
           }}
         />
       </div>
@@ -50,42 +50,42 @@ export const PhysicalRibbon: React.FC<PhysicalRibbonProps> = ({ refs }) => {
       {/* Right Horizontal Satin Waistband (retracts smoothly toward right seam) */}
       <div
         ref={refs.rightBandRef}
-        className="absolute right-0 top-[56%] -translate-y-1/2 w-[50%] h-[18px] sm:h-[22px] origin-right rounded-r-[4px] overflow-hidden shadow-[0_6px_14px_rgba(32,4,8,0.45)] will-change-transform"
+        className="absolute right-0 top-[56%] -translate-y-1/2 w-[50%] h-[18px] sm:h-[22px] origin-right rounded-r-[4px] overflow-hidden shadow-[0_6px_14px_rgba(2,44,34,0.45)] will-change-transform"
         style={{
           background:
-            'linear-gradient(180deg, #54060E 0%, #8E111E 30%, #B32635 50%, #7C0C17 78%, #47040A 100%)',
-          borderTop: '1.5px solid rgba(229, 197, 120, 0.85)',
-          borderBottom: '1.5px solid rgba(229, 197, 120, 0.85)',
+            'linear-gradient(180deg, #022C22 0%, #064E3B 30%, #0B6B50 50%, #043D2E 78%, #022C22 100%)',
+          borderTop: '1.5px solid rgba(245, 217, 139, 0.85)',
+          borderBottom: '1.5px solid rgba(245, 217, 139, 0.85)',
         }}
       >
         <div
           className="absolute inset-0 opacity-30"
           style={{
             background:
-              'linear-gradient(270deg, rgba(255,241,198,0.22) 0%, transparent 42%, rgba(0,0,0,0.2) 100%)',
+              'linear-gradient(270deg, rgba(245,217,139,0.22) 0%, transparent 42%, rgba(0,0,0,0.2) 100%)',
           }}
         />
       </div>
 
       {/* Independent Untying Satin Bow Assembly Centered Over Waist Seal */}
-      <div className="absolute left-1/2 top-[56%] -translate-x-1/2 -translate-y-[46%] w-[142px] sm:w-[172px] h-[118px] sm:h-[144px] drop-shadow-[0_10px_18px_rgba(24,3,7,0.48)]">
+      <div className="absolute left-1/2 top-[56%] -translate-x-1/2 -translate-y-[46%] w-[142px] sm:w-[172px] h-[118px] sm:h-[144px] drop-shadow-[0_10px_18px_rgba(2,44,34,0.48)]">
         <svg viewBox="0 0 180 164" className="w-full h-full overflow-visible">
           <defs>
             <linearGradient id="bowMaroonLoop" x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#9E1625" />
-              <stop offset="45%" stopColor="#720B16" />
-              <stop offset="85%" stopColor="#4A050C" />
-              <stop offset="100%" stopColor="#350308" />
+              <stop offset="0%" stopColor="#0B6B50" />
+              <stop offset="45%" stopColor="#064E3B" />
+              <stop offset="85%" stopColor="#043A2C" />
+              <stop offset="100%" stopColor="#022C22" />
             </linearGradient>
             <linearGradient id="bowGoldTrim" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stopColor="#B89452" />
-              <stop offset="50%" stopColor="#FFF1C6" />
-              <stop offset="100%" stopColor="#C99B48" />
+              <stop offset="0%" stopColor="#B8860B" />
+              <stop offset="50%" stopColor="#F5D98B" />
+              <stop offset="100%" stopColor="#D4AF37" />
             </linearGradient>
             <linearGradient id="bowKnotShade" x1="0%" y1="0%" x2="0%" y2="100%">
-              <stop offset="0%" stopColor="#B32433" />
-              <stop offset="50%" stopColor="#780D18" />
-              <stop offset="100%" stopColor="#43040A" />
+              <stop offset="0%" stopColor="#0B6B50" />
+              <stop offset="50%" stopColor="#064E3B" />
+              <stop offset="100%" stopColor="#022C22" />
             </linearGradient>
           </defs>
 
@@ -123,7 +123,7 @@ export const PhysicalRibbon: React.FC<PhysicalRibbonProps> = ({ refs }) => {
             <path
               d="M74 54 C54 44, 34 44, 24 52"
               fill="none"
-              stroke="#48070E"
+              stroke="#022C22"
               strokeOpacity="0.65"
               strokeWidth="2.4"
               strokeLinecap="round"
@@ -142,7 +142,7 @@ export const PhysicalRibbon: React.FC<PhysicalRibbonProps> = ({ refs }) => {
             <path
               d="M106 54 C126 44, 146 44, 156 52"
               fill="none"
-              stroke="#48070E"
+              stroke="#022C22"
               strokeOpacity="0.65"
               strokeWidth="2.4"
               strokeLinecap="round"
@@ -166,7 +166,7 @@ export const PhysicalRibbon: React.FC<PhysicalRibbonProps> = ({ refs }) => {
               y1="44"
               x2="84"
               y2="68"
-              stroke="#FBF6EB"
+              stroke="#F8F6EF"
               strokeOpacity="0.22"
               strokeWidth="1.2"
               strokeLinecap="round"

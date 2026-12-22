@@ -42,7 +42,7 @@ export const AnimatedDiya: React.FC<AnimatedDiyaProps> = ({
       <div
         className="absolute bottom-[-2%] left-[10%] right-[10%] h-[5%] rounded-full blur-[3px]"
         style={{
-          background: 'radial-gradient(ellipse at center, rgba(16, 2, 4, 0.72) 0%, transparent 78%)',
+          background: 'radial-gradient(ellipse at center, rgba(2, 44, 34, 0.72) 0%, transparent 78%)',
         }}
       />
 
@@ -54,7 +54,7 @@ export const AnimatedDiya: React.FC<AnimatedDiyaProps> = ({
           width={290}
           height={657}
           decoding="async"
-          className="w-full h-full object-contain drop-shadow-[0_10px_18px_rgba(14,2,4,0.5)]"
+          className="w-full h-full object-contain drop-shadow-[0_10px_18px_rgba(2,44,34,0.5)]"
         />
       </picture>
 

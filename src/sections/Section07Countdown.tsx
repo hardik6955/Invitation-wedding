@@ -39,7 +39,7 @@ export const Section07Countdown: React.FC<Section07CountdownProps> = ({ lang }) 
       id="countdown"
       ref={sectionRef}
       aria-label={lang === 'gu' ? 'શુભ લગ્ન મુહૂર્ત' : 'Shubh Lagna Muhurat'}
-      className="relative overflow-x-clip bg-[#48070E] text-[#FFF4DE] pt-10 pb-14 sm:pt-12 sm:pb-16 lg:pt-14 lg:pb-16 px-4 sm:px-8 md:px-12 lg:px-16"
+      className="relative overflow-x-clip bg-[#022C22] text-[#F8F6EF] pt-10 pb-14 sm:pt-12 sm:pb-16 lg:pt-14 lg:pb-16 px-4 sm:px-8 md:px-12 lg:px-16"
     >
       {/* Royal Burgundy Vignette, Corner Palace Arches, Swinging Brass Bells, Edge Mandalas & Bottom Trim */}
       <MuhuratDecorations enableMotion={enableMotion} />

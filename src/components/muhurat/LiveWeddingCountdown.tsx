@@ -57,7 +57,7 @@ export const LiveWeddingCountdown: React.FC<LiveWeddingCountdownProps> = ({
   return (
     <div className="w-full flex flex-col items-center">
       {countdown.isPast && (
-        <p className="mb-3 font-gu-serif text-sm sm:text-base font-medium text-[#FFF0BD] text-center">
+        <p className="mb-3 font-gu-serif text-sm sm:text-base font-medium text-[#F5D98B] text-center">
           {lang === 'gu'
             ? 'શુભ વિવાહની પાવન ઘડી આવી પહોંચી છે!'
             : 'The auspicious wedding celebration has arrived!'}
