@@ -68,7 +68,7 @@ export const Section11GardenInterlude: React.FC<Section11GardenInterludeProps> =
     <section
       id="garden"
       ref={sectionRef}
-      aria-label={lang === 'gu' ? 'મંગલ સાનિધ્ય' : 'Sacred Union Interlude'}
+      aria-label={lang === 'gu' ? 'શુભ પ્રસંગ' : 'Auspicious Celebration'}
       className="relative overflow-hidden bg-[#022C22] maroon-velvet text-[#F8F6EF] py-12 sm:py-16 lg:py-18 px-5 sm:px-8 border-y border-[#D4AF37]/35"
     >
       {/* Subtle Top & Bottom Interior Antique Gold Hairlines */}
@@ -159,7 +159,7 @@ export const Section11GardenInterlude: React.FC<Section11GardenInterludeProps> =
           data-garden-reveal
           className="font-gu-sans text-xs sm:text-sm font-semibold text-[#F5D98B]"
         >
-          {lang === 'gu' ? '॥ મંગલ સાનિધ્ય ॥' : 'SACRED BLESSINGS'}
+          {lang === 'gu' ? '॥ શુભ પ્રસંગ ॥' : 'AUSPICIOUS CELEBRATION'}
         </p>
 
         <h2
@@ -168,8 +168,8 @@ export const Section11GardenInterlude: React.FC<Section11GardenInterludeProps> =
           style={{ fontSize: 'clamp(1.55rem, 3.2vw, 2.4rem)' }}
         >
           {lang === 'gu'
-            ? 'ફૂલો, દીવાઓ અને મંગળ મંત્રોની સાક્ષીએ...'
-            : 'Beneath Floral Garlands & Sacred Mantras'}
+            ? 'ઢોલના ધબકારે અને કંકુના થાપા સાથે...'
+            : 'To the Beats of Dhol & Sacred Kanku...'}
         </h2>
 
         <div data-garden-reveal>
@@ -182,18 +182,18 @@ export const Section11GardenInterlude: React.FC<Section11GardenInterludeProps> =
         >
           {lang === 'gu' ? (
             <>
-              ગલગોટાના તોરણ અને શરણાઈના મધુર સૂર વચ્ચે જ્યાં{' '}
+              સ્નેહની આ શુભ વેળાએ{' '}
               <CoupleNameLockup
                 groom={couple.groomShort.gu}
                 bride={couple.brideShort.gu}
                 tone="on-dark"
                 size="compact"
-                className="mx-0.5 font-semibold text-[#F8F6EF]"
-              />{' '}
-              સાત જન્મના પવિત્ર બંધનમાં જોડાશે.
+                className="ml-0.5 font-semibold text-[#F8F6EF]"
+              />
+              ની નવી સફરને આપના આશીર્વાદથી શોભાવો.
             </>
           ) : (
-            'Where floral garlands, sacred chants, and ancestral blessings unite Hardik & Vandana in lifelong harmony.'
+            'On this joyful occasion of love, bless the new journey of Hardik & Vandana with your presence.'
           )}
         </p>
       </div>

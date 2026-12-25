@@ -49,8 +49,8 @@ export const WeddingFooterAttribution: React.FC<WeddingFooterAttributionProps> =
           <Users className="w-3.5 h-3.5 mt-0.5 sm:mt-0 text-[#F5D98B]/90 shrink-0" aria-hidden="true" />
           <span>
             {lang === 'gu'
-              ? 'આંકોલિયા અને રામાણી પરિવાર તરફથી સ્નેહભર્યું આમંત્રણ'
-              : 'Cordial invitation from the Ankolia & Ramani Families'}
+              ? 'રાઠોડ અને પરમાર પરિવાર તરફથી સ્નેહભર્યું આમંત્રણ'
+              : 'Cordial invitation from the Rathod & Parmar Families'}
           </span>
         </div>
       </div>

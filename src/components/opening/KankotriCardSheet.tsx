@@ -67,8 +67,8 @@ export const KankotriCardSheet: React.FC<KankotriCardSheetProps> = ({
 
         <p className="mt-1.5 font-gu-serif text-[10px] sm:text-xs text-[#163B30]">
           {lang === 'gu'
-            ? 'રામાણી પરિવાર અને આંકોલિયા પરિવાર તરફથી'
-            : 'From the Ramani & Ankolia Families'}
+            ? 'પરમાર પરિવાર અને રાઠોડ પરિવાર તરફથી'
+            : 'From the Parmar & Rathod Families'}
         </p>
 
         {/* Couple Name Display Flanked by Antique Gold Flourishes */}
@@ -100,20 +100,20 @@ export const KankotriCardSheet: React.FC<KankotriCardSheetProps> = ({
           <div className="flex flex-col items-center px-1">
             <CalendarDays className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#064E3B] mb-1" aria-hidden="true" />
             <span className="font-gu-sans text-[9.5px] sm:text-[11px] font-bold text-[#163B30] leading-tight">
-              {lang === 'gu' ? '૨૮–૨૯ જાન્યુઆરી, ૨૦૨૭' : '28–29 Jan 2027'}
+              {lang === 'gu' ? '૨૭–૨૮ જાન્યુઆરી, ૨૦૨૭' : '27–28 Jan 2027'}
             </span>
             <span className="font-gu-sans text-[8.5px] sm:text-[10px] text-[#345B4E] mt-0.5">
-              {lang === 'gu' ? '(ગુરુવાર – શુક્રવાર)' : '(Thu – Fri)'}
+              {lang === 'gu' ? '(બુધવાર – ગુરુવાર)' : '(Wed – Thu)'}
             </span>
           </div>
 
           <div className="flex flex-col items-center border-x border-[#D4AF37]/40 px-1">
             <MapPin className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#064E3B] mb-1" aria-hidden="true" />
             <span className="font-gu-sans text-[9.5px] sm:text-[11px] font-bold text-[#163B30] leading-tight">
-              {lang === 'gu' ? 'રંગોલી ફાર્મ, કઠવાડા' : 'Rangoli Farm, Kathwada'}
+              {lang === 'gu' ? 'સહજાનંદ સોસાયટી' : 'Sahajanand Society'}
             </span>
             <span className="font-gu-sans text-[8.5px] sm:text-[10px] text-[#345B4E] mt-0.5">
-              {lang === 'gu' ? '(અમદાવાદ)' : '(Ahmedabad)'}
+              {lang === 'gu' ? 'ભાવનગર રોડ, બોટાદ' : 'Bhavnagar Rd, Botad'}
             </span>
           </div>
 
@@ -123,7 +123,7 @@ export const KankotriCardSheet: React.FC<KankotriCardSheetProps> = ({
               {lang === 'gu' ? 'શુભ લગ્નવિધિ' : 'Hasta Melap'}
             </span>
             <span className="font-gu-sans text-[8.5px] sm:text-[10px] text-[#345B4E] mt-0.5">
-              {lang === 'gu' ? '૨૯ જાન્યુઆરી · ૬:૩૦ PM' : '29 Jan · 6:30 PM'}
+              {lang === 'gu' ? '૨૮ જાન્યુઆરી · ૧૨:૧૦ PM' : '28 Jan · 12:10 PM'}
             </span>
           </div>
         </div>

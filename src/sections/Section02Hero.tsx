@@ -151,8 +151,8 @@ export const Section02Hero: React.FC<Section02HeroProps> = ({ lang, envelopeOpen
           className="mt-1.5 font-gu-sans text-[13px] sm:text-sm text-[#F8F6EF]/92 max-w-md drop-shadow-[0_2px_10px_rgba(0,0,0,0.55)]"
         >
           {lang === 'gu'
-            ? 'રંગોલી ફાર્મ, આર.કે.સી. ઈન્ફ્રાની બાજુમાં, કઠવાડા, અમદાવાદ'
-            : 'Rangoli Farm, Next to R.K.C. Infra, Kathwada, Ahmedabad'}
+            ? 'સહજાનંદ સોસાયટી, ભાવનગર રોડ, બોટાદ'
+            : 'Sahajanand Society, Bhavnagar Road, Botad'}
         </p>
       </div>
 

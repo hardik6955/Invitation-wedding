@@ -107,8 +107,8 @@ export const ExpandedMapDialog: React.FC<ExpandedMapDialogProps> = ({
           <iframe
             title={
               lang === 'gu'
-                ? 'રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ — પૂર્ણ નકશો'
-                : 'Expanded Map of Rangoli Farm, Kathwada, Ahmedabad'
+                ? 'સહજાનંદ સોસાયટી, ભાવનગર રોડ, બોટાદ — પૂર્ણ નકશો'
+                : 'Expanded Map of Sahajanand Society, Bhavnagar Road, Botad'
             }
             src={venue.googleMapsEmbedUrl}
             loading="lazy"

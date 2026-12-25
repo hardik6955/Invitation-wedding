@@ -50,18 +50,18 @@ export const weddingConfig = {
       en: 'Shubh Vivah — Hardik & Vandana | Wedding Invitation',
     },
     description: {
-      gu: 'ચિ. હાર્દિક અને ચિ. વંદનાના શુભ વિવાહ પ્રસંગે પધારવા સ્નેહભર્યું આમંત્રણ — ૨૮–૨૯ જાન્યુઆરી, ૨૦૨૭ | રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ',
-      en: 'Cordial invitation to the auspicious wedding of Hardik & Vandana — 28–29 January 2027 at Rangoli Farm, Kathwada, Ahmedabad.',
+      gu: 'ચિ. હાર્દિક અને ચિ. વંદનાના શુભ વિવાહ પ્રસંગે પધારવા સ્નેહભર્યું આમંત્રણ — ૨૭–૨૮ જાન્યુઆરી, ૨૦૨૭ | સહજાનંદ સોસાયટી, ભાવનગર રોડ, બોટાદ',
+      en: 'Cordial invitation to the auspicious wedding of Hardik & Vandana — 27–28 January 2027 Sahajanand Society, Bhavnagar Road, Botad',
     },
   },
   timeZone: 'Asia/Kolkata',
-  // Main Shubh Vivah / Hasta Melap target from the confirmed Kankotri PDF (29 Jan 2027, 6:30 PM IST)
-  // Note: Festivities begin 28 Jan 2027 (Mandap Muhurat 12:00 PM, Haldi-Pithi 3:00 PM, Raas-Garba 9:00 PM)
-  weddingStartDateIso: '2027-01-27T12:00:00+05:30',
-  mainCeremonyTargetIso: '2027-01-28T18:30:00+05:30',
+  // Main Shubh Vivah / Hasta Melap target (28 Jan 2027, 12:10 PM IST)
+  // Note: Festivities begin 27 Jan 2027 (Mandap Muhurat 08:00 PM, Haldi-Pithi 3:00 PM, Raas-Garba 9:00 PM)
+  weddingStartDateIso: '2027-01-27T07:30:00+05:30',
+  mainCeremonyTargetIso: '2027-01-28T12:10:00+05:30',
   vikramSamvat: {
-    gu: 'સવંત ૨૦૮૩ · પોષ વદ ૮',
-    en: 'Vikram Samvat 2083 · Posh Vad 8',
+    gu: 'સવંત ૨૦૮૩ · પોષ વદ ૭',
+    en: 'Vikram Samvat 2083 · Posh Vad 7',
   },
   dateRangeDisplay: {
     gu: '૨૭–૨૮ જાન્યુઆરી, ૨૦૨૭',
@@ -72,12 +72,12 @@ export const weddingConfig = {
     dayNumeralGu: '૨૮',
     dayNumeralEn: '28',
     festivitiesNote: {
-      gu: 'મંગલ પ્રારંભ: ૨૮ જાન્યુઆરી (ગુરુવાર)',
-      en: 'Celebrations begin: 28 January (Thursday)',
+      gu: 'મંગલ પ્રારંભ: ૨૭ જાન્યુઆરી (બુધવાર)',
+      en: 'Celebrations begin: 27 January (Wednesday)',
     },
     weekday: {
-      gu: 'શુક્રવાર · સાંજે ૬:૩૦ કલાકે',
-      en: 'Friday · 6:30 PM IST (Hasta Melap)',
+      gu: 'ગુરુવાર · બપોરે ૧૨:૧૦ કલાકે (હસ્ત મેળાપ)',
+      en: 'Thursday · 12:10 PM IST (Hasta Melap)',
     },
   },
   invocations: {
@@ -86,12 +86,12 @@ export const weddingConfig = {
       en: 'Shri Ganeshaya Namah',
     },
     swaminarayan: {
-      gu: '॥ શ્રી સ્વામિનારાયણ નમઃ ॥',
-      en: 'Shri Swaminarayan Namah',
+      gu: '॥ શ્રી મેલડીમાતાય નમઃ ॥',
+      en: 'Shri Meldimatay Namah',
     },
     kuldevi: {
-      gu: '॥ જય બુટભવાની માં ॥',
-      en: 'Jai Butbhavani Maa',
+      gu: '॥ જય ચામુંડા માં ॥',
+      en: 'Jai Chamuda Maa',
     },
     mangalShloka: {
       gu: 'રિધ્ધિ સિધ્ધિ સહિત પધારજો શ્રી ગૌરીનંદન ગણેશ ।\nસહકુટુંબ સહિત પધારજો શ્રી બ્રહ્મા વિષ્ણુ મહેશ ॥',
@@ -103,8 +103,8 @@ export const weddingConfig = {
     brideShort: { gu: 'વંદના', en: 'Vandana' },
     groomHonorific: { gu: 'ચિ. હાર્દિક', en: 'Chi. Hardik' },
     brideHonorific: { gu: 'ચિ. વંદના', en: 'Chi. Vandana' },
-    groomFull: { gu: 'ચિ. હાર્દિક આંકોલિયા', en: 'Hardik Rathod' },
-    brideFull: { gu: 'ચિ. વંદના રામાણી', en: 'Vandana Parmar' },
+    groomFull: { gu: 'ચિ. હાર્દિક રાઠોડ', en: 'Hardik Rathod' },
+    brideFull: { gu: 'ચિ. વંદના પરમાર', en: 'Vandana Parmar' },
     // Genuine couple portrait cropped from supplied photograph; solo sections use matching Kankotri miniature art
     usingPlaceholderPortraits: true,
     couplePhoto: {
@@ -118,42 +118,42 @@ export const weddingConfig = {
     },
     bride: {
       eyebrow: { gu: 'કન્યા પરિચય', en: 'The Bride' },
-      origin: { gu: 'ગામ વાઘણીયા-નવા (હાલ અમદાવાદ)', en: 'Vaghaniya-Nava (Presently Ahmedabad)' },
+      origin: { gu: 'ગામ ગુંદા (હાલ બોટાદ)', en: 'Gunda (Presently Botad)' },
       parentsLine: {
-        gu: 'ગં.સ્વ. રશ્મિકાબેન તથા ગૌ.વા. વિનુભાઈ જેરામભાઈ રામાણીની સુપુત્રી',
-        en: 'Beloved daughter of Smt. Rashmikaben & Late Shri Vinubhai Jerambhai Ramani',
+        gu: 'અ.સૌ. મધુબેન તથા શ્રી ધનસુખભાઈ ભીમજીભાઈ પરમારની સુપુત્રી',
+        en: 'Beloved daughter of Smt. Madhuben & Shri Dhansukhbhai Bhimjibhai Parmar',
       },
       bio: {
-        gu: 'શ્રી ગણેશજીની કૃપા, રામાણી પરિવારના ઉમદા સંસ્કાર તથા વડીલોના આશીર્વાદ સાથે નવજીવનના પાવન પંથે શુભ પ્રયાણ કરવા સજ્જ ચિ. વંદના.',
-        en: 'Poised to embark on the sacred path of a new life with the grace of Lord Ganesha, the noble values of the Ramani family, and the blessings of elders.',
+        gu: 'શ્રી ગણેશજીની કૃપા, પરમાર પરિવારના ઉમદા સંસ્કાર તથા વડીલોના આશીર્વાદ સાથે નવજીવનના પાવન પંથે શુભ પ્રયાણ કરવા સજ્જ ચિ. વંદના.',
+        en: 'Poised to embark on the sacred path of a new life with the grace of Lord Ganesha, the noble values of the Parmar family, and the blessings of elders.',
       },
       portrait: {
         webp: '/assets/portraits/bride-illustration-840.webp',
         webpSmall: '/assets/portraits/bride-illustration-480.webp',
         fallback: '/assets/portraits/bride-illustration.jpg',
         alt: {
-          gu: 'ચિ. વંદના રામાણી — પરંપરાગત ગુજરાતી કન્યા ચિત્ર',
+          gu: 'ચિ. વંદના પરમાર — પરંપરાગત ગુજરાતી કન્યા ચિત્ર',
           en: 'Vandana Parmar — Traditional Gujarati bridal illustration',
         },
       },
     },
     groom: {
       eyebrow: { gu: 'વર પરિચય', en: 'The Groom' },
-      origin: { gu: 'ગામ અમરાપુર-ધાનાણી (હાલ સાઉથ બોપલ, અમદાવાદ)', en: 'Amrapur-Dhanani (South Bopal, Ahmedabad)' },
+      origin: { gu: 'ગામ બોટાદ', en: 'Botad' },
       parentsLine: {
-        gu: 'અ.સૌ. કુંદનબેન તથા શ્રી નવનીતભાઈ ગોરધનભાઈ આંકોલિયાના સુપુત્ર',
-        en: 'Beloved son of Smt. Kundanben & Shri Navnitbhai Gordhanbhai Ankolia',
+        gu: 'અ.સૌ. રેખાબેન તથા શ્રી અશોકભાઈ સોંડાભાઈ રાઠોડના સુપુત્ર',
+        en: 'Beloved son of Smt. Rekhaben & Shri Ashokbhai Sondabhai Rathod',
       },
       bio: {
-        gu: 'શ્રી સ્વામિનારાયણ ભગવાન અને કુળદેવી શ્રી બુટભવાની માતાજીની કૃપા તથા વડીલોના આશીર્વાદ સાથે નવા જીવનની શુભ શરૂઆત કરવા સજ્જ ચિ. હાર્દિક.',
-        en: 'Beginning a lifelong journey of companionship, devotion, and shared joy with the grace of elders and family.',
+        gu: 'શ્રી મેલડી માતાજી અને કુળદેવી શ્રી ચામુંડા માતાજીની કૃપા તથા વડીલોના આશીર્વાદ સાથે નવા જીવનની શુભ શરૂઆત કરવા સજ્જ ચિ. હાર્દિક.',
+        en: 'Beginning a lifelong journey of companionship and joy with the grace of Shri Meldi Mataji, Kuldevi Shri Chamunda Mataji, and the blessings of elders.',
       },
       portrait: {
         webp: '/assets/portraits/groom-illustration-840.webp',
         webpSmall: '/assets/portraits/groom-illustration-480.webp',
         fallback: '/assets/portraits/groom-illustration.jpg',
         alt: {
-          gu: 'ચિ. હાર્દિક  — પરંપરાગત ગુજરાતી વર ચિત્ર',
+          gu: 'ચિ. હાર્દિક રાઠોડ — પરંપરાગત ગુજરાતી વર ચિત્ર',
           en: 'Hardik Rathod — Traditional Gujarati groom illustration',
         },
       },
@@ -163,82 +163,96 @@ export const weddingConfig = {
     eyebrow: { gu: 'બે પરિવારોનું સ્નેહ મિલન', en: 'Two Families United in Blessings' },
     heading: { gu: 'પરિવાર પરિચય', en: 'The Families' },
     eldersWelcome: {
-      gu: 'આપના આગમનને ઉમળકાથી આવકારવા આતુર ગોરધનદાદા તથા ભાનુબાના જય સ્વામિનારાયણ',
-      en: 'Eagerly awaiting your gracious presence — Jai Swaminarayan from Gordhandada & Bhanuba',
+      gu: 'આપના આગમનને ઉમળકાથી આવકારવા આતુર સોંડાદાદા તથા પ્રેમબેનના જય માતાજી',
+      en: 'Eagerly awaiting your gracious presence — Jai Mataji from Sondadada & Premben',
     },
     brideSide: {
-      heading: { gu: 'રામાણી પરિવાર', en: 'Parmar Family' },
+      heading: { gu: 'પરમાર પરિવાર', en: 'Parmar Family' },
       badge: { gu: 'કન્યા પક્ષ', en: "Bride's Family" },
-      village: { gu: 'ગામ વાઘણીયા-નવા (હાલ અમદાવાદ)', en: 'Vaghaniya-Nava (Ahmedabad)' },
+      village: { gu: 'ગામ ગુંદા (હાલ બોટાદ)', en: 'Gunda (Presently Botad)' },
       members: [
         {
           role: { gu: 'માતાશ્રી', en: 'Mother' },
-          name: { gu: 'ગં.સ્વ. રશ્મિકાબેન વિનુભાઈ રામાણી', en: 'Smt. Rashmikaben Vinubhai Ramani' },
+          name: { gu: 'અ.સૌ. મધુબેન ધનસુખભાઈ પરમાર', en: 'Smt. Madhuben Dhansukhbhai Parmar' },
         },
         {
-          role: { gu: 'પિતાશ્રી (સ્વર્ગસ્થ)', en: 'Father (Late)' },
-          name: { gu: 'ગૌ.વા. વિનુભાઈ જેરામભાઈ રામાણી', en: 'Late Shri Vinubhai Jerambhai Ramani' },
+          role: { gu: 'પિતાશ્રી', en: 'Father' },
+          name: { gu: 'શ્રી ધનસુખભાઈ ભીમજીભાઈ પરમાર', en: 'Shri Dhansukhbhai Bhimjibhai Parmar' },
         },
       ] as FamilyMemberLine[],
     },
     groomSide: {
-      heading: { gu: 'આંકોલિયા પરિવાર', en: 'Rathod Family' },
+      heading: { gu: 'રાઠોડ પરિવાર', en: 'Rathod Family' },
       badge: { gu: 'વર પક્ષ', en: "Groom's Family" },
-      village: { gu: 'ગામ અમરાપુર-ધાનાણી (હાલ અમદાવાદ)', en: 'Amrapur-Dhanani (Presently Ahmedabad)' },
+      village: { gu: 'ગામ બોટાદ', en: 'Botad' },
       members: [
         {
           role: { gu: 'માતાશ્રી', en: 'Mother' },
-          name: { gu: 'અ.સૌ. કુંદનબેન નવનીતભાઈ આંકોલિયા', en: 'Smt. Kundanben Navnitbhai Ankolia' },
+          name: { gu: 'અ.સૌ. રેખાબેન અશોકભાઈ રાઠોડ', en: 'Smt. Rekhaben Ashokbhai Rathod' },
         },
         {
           role: { gu: 'પિતાશ્રી', en: 'Father' },
-          name: { gu: 'શ્રી નવનીતભાઈ ગોરધનભાઈ આંકોલિયા', en: 'Shri Navnitbhai Gordhanbhai Ankolia' },
+          name: { gu: 'શ્રી અશોકભાઈ સોંડાભાઈ રાઠોડ', en: 'Shri Ashokbhai Sondabhai Rathod' },
         },
       ] as FamilyMemberLine[],
     },
     nimantrak: {
       heading: { gu: '॥ નિમંત્રક ॥', en: 'With Warm Invitations From' },
       address: {
-        gu: '૩૦૧, શિખર શાંતિમ, ગુડ અર્થની સામે, સાઉથ બોપલ, અમદાવાદ.',
-        en: '301, Shikhar Shantim, Opp. Good Earth, South Bopal, Ahmedabad',
+        gu: 'કે.કે. નગર, ઘનશ્યામ કેબલ પાસે, ભાવનગર રોડ, બોટાદ.',
+        en: 'K.K. Nagar, Near Ghanshyam Cable, Bhavnagar Road, Botad',
       },
-      contacts: [
-        { name: { gu: 'કિશોરભાઈ ગોરધનભાઈ આંકોલિયા', en: 'Kishorbhai G. Ankolia' }, phoneDisplay: '૯૯૦૯૯ ૮૩૭૯૮', phoneTel: '+919909983798' },
-        { name: { gu: 'નવનીતભાઈ ગોરધનભાઈ આંકોલિયા', en: 'Navnitbhai G. Ankolia' }, phoneDisplay: '૯૮૨૫૭ ૬૭૭૬૨', phoneTel: '+919825767762' },
-        { name: { gu: 'તૃપેશ નવનીતભાઈ આંકોલિયા', en: 'Trupesh N. Ankolia' }, phoneDisplay: '૬૩૫૨૩ ૨૭૫૯૨', phoneTel: '+916352327592' },
+      names: [
+        { gu: 'શ્રી સોંડાભાઈ સુખાભાઈ રાઠોડ', en: 'Shri Sondabhai Sukhabhai Rathod' },
+        { gu: 'શ્રી અશોકભાઈ સોંડાભાઈ રાઠોડ', en: 'Shri Ashokbhai Sondabhai Rathod' },
+      ],
+      phones: [
+        { display: { gu: '૯૬૨૪૨ ૮૭૮૫૫', en: '96242 87855' }, tel: '+919624287855' },
+        { display: { gu: '૭૯૯૦૬ ૪૧૭૬૦', en: '79906 41760' }, tel: '+917990641760' },
       ],
     },
     mosal: {
-      heading: { gu: '॥ મોસાળ પક્ષ (અમરેલી) ॥', en: 'Maternal Family (Amreli)' },
+      heading: { gu: '॥ મોસાળ પક્ષ ॥', en: 'Maternal Family' },
       names: [
-        { gu: 'શૈલેષભાઈ વશરામભાઈ બાંભરોલીયા', en: 'Shaileshbhai V. Bambhroliya' },
-        { gu: 'વિનોદભાઈ વશરામભાઈ બાંભરોલીયા', en: 'Vinodbhai V. Bambhroliya' },
-        { gu: 'પ્રશાંત શૈલેષભાઈ બાંભરોલીયા', en: 'Prashant S. Bambhroliya' },
-        { gu: 'પ્રદિપ શૈલેષભાઈ બાંભરોલીયા', en: 'Pradip S. Bambhroliya' },
-        { gu: 'તક્ષ વિનોદભાઈ બાંભરોલીયા', en: 'Taksh V. Bambhroliya' },
+        { gu: 'સ્વ. નટવરભાઈ ચતુરભાઈ વાઘેલા', en: 'Late Natvarbhai Chaturbhai Vaghela' },
+        { gu: 'શ્રી દિપકભાઈ નટવરભાઈ વાઘેલા', en: 'Shri Dipakbhai Natvarbhai Vaghela' },
+        { gu: 'શ્રી માનવ દિપકભાઈ વાઘેલા', en: 'Shri Manav Dipakbhai Vaghela' },
+        { gu: 'સ્વ. જયાબેન નટવરભાઈ વાઘેલા', en: 'Late Jayaben Natvarbhai Vaghela' },
+        { gu: 'અ.સૌ. જાગૃતિબેન દિપકભાઈ વાઘેલા', en: 'Smt. Jagrutiben Dipakbhai Vaghela' },
+        { gu: 'પિનલ દિપકભાઈ વાઘેલા', en: 'Pinal Dipakbhai Vaghela' },
       ],
     },
-    bhanej: {
-      heading: { gu: '॥ ભાણેજ પક્ષ (આંબરડી-જામ) ॥', en: 'Bhanej Family (Ambardi-Jam)' },
+    benBanevi: {
+      heading: { gu: '॥ બેન-બનેવી ॥', en: 'Sisters & Brothers-in-Law' },
       names: [
-        { gu: 'પાર્થ રમેશભાઈ રંઘોળીયા', en: 'Parth Rameshbhai Rangholiya' },
-        { gu: 'અનિકેત રમેશભાઈ રંઘોળીયા', en: 'Aniket Rameshbhai Rangholiya' },
+        { gu: 'અ.સૌ. મનાલીબેન દિપેશકુમાર પ્રજાપતિ', en: 'Smt. Manaliben Dipeshkumar Prajapati' },
+        { gu: 'અ.સૌ. નીતુબેન રિમ્પુલકુમાર તલસાણીયા', en: 'Smt. Nituben Rimpulkumar Talsaniya' },
+        { gu: 'અ.સૌ. પાયલબેન મિતેશકુમાર લખતરીયા', en: 'Smt. Payalben Miteshkumar Lakhtariya' },
+      ],
+    },
+    darshanabhilashi: {
+      heading: { gu: '॥ દર્શનાભિલાષી ॥', en: 'Eagerly Awaiting Your Presence' },
+      names: [
+        { gu: 'કુમારી તનીષા પ્રવિણભાઈ રાઠોડ', en: 'Kumari Tanisha Pravinbhai Rathod' },
+        { gu: 'શ્રી વિહાન ભાવેશભાઈ રાઠોડ', en: 'Shri Vihan Bhaveshbhai Rathod' },
+        { gu: 'શ્રી જયવર્ધન ભાવેશભાઈ રાઠોડ', en: 'Shri Jayvardhan Bhaveshbhai Rathod' },
+        { gu: 'કુમારી શ્રીનિકા વિપુલભાઈ રાઠોડ', en: 'Kumari Shri Vipulbhai Rathod' },
       ],
     },
     tahuko: {
       heading: { gu: '॥ ટહુકો ॥', en: 'Little Ones’ Invitation' },
       verse: {
-        gu: 'કાકા કહેતા લગ્નની ક્યા ઉતાવળ ભાઈ, હવે ઘોડે ચડવાનો આવ્યો સમય ભાઈ,\nકુંવારાપણને કહેવું પડશે અલવિદા, કાકીના હુકુમમાં કહેવું પડશે હા ભાઈ હા,\nમારા તાતાના લદનમાં જલુલ ને જલુલ આવજો...',
-        en: 'With playful joy and innocent smiles, the little ones invite you to join the wedding celebrations of Hardik Kaka!',
+        gu: 'ઉડ પંખી આકાશ માં પત્રિકા લઇ ચાંચ માં\nપહાડ આવે તો પાર કરજે,\nમંદિર આવે તો દર્શન કરજે,\nનદી આવે તો સ્નાન કરજે,\nઅમારા સગા-સબંધી મળે તો કેહજે કે,\nઅમારા કાકા તથા મામા ના લગન માં જલુલ જલુલ આવશો….હો….',
+        en: 'Fly little bird into the sky carrying our invitation in your beak —\ncross the mountains, bow at the temples, bathe in the sacred rivers,\nand tell every dear relative you meet:\n“Do surely, surely come to our Kaka & Mama’s wedding!”',
       },
       children: {
-        gu: 'ધનુષ · રીદીત · દ્વિજા · માલવ · ખુશી',
-        en: 'Dhanush · Ridit · Dvija · Malav · Khushi',
+        gu: 'વિહાન · વૈદિકા · ધવલ · હિવા · ક્રિષ્ના · જયવર્ધન · શ્રીનિકા',
+        en: 'Vihan · Vaidika · Dhaval · Hiva · Krishna · Jayvardhan · Shreenika',
       },
     },
     lineageRoot: {
-      gu: 'વંશાવળી (આંકોલિયા પરિવાર): અ.નિ. ખોડાબાપા → અ.નિ. અરજણબાપા → ગોરધનભાઈ → નવનીતભાઈ → હાર્દિક અને તૃપેશ',
-      en: 'Ankolia Lineage: Late Khodabapa → Late Arjanbapa → Gordhanbhai → Navnitbhai → Hardik & Trupesh',
+      gu: 'વંશાવળી (રાઠોડ પરિવાર): સ્વ. સુખાદાદા → સોંડાદાદા → અશોકભાઈ → હાર્દિક',
+      en: 'Rathod Lineage: Late Sukhadada → Sondadada → Ashokbhai → Hardik',
     },
   },
   kankotriLetter: {
@@ -249,14 +263,14 @@ export const weddingConfig = {
     reopenLabel: { gu: 'કંકોત્રી ફરી ખોલો', en: 'Open Kankotri Again' },
     bodyParagraphs: {
       gu: [
-        'આંકોલિયા પરિવારના ઉપવનમાં શ્રી સ્વામિનારાયણ ભગવાન તથા શ્રી બુટભવાની માતાજીની અસીમ કૃપાથી,',
-        'ગામ અમરાપુર-ધાનાણી નિવાસી અ.સૌ. કુંદનબેન તથા નવનીતભાઈ ગોરધનભાઈ આંકોલિયાના સુપુત્ર ચિ. હાર્દિક ના શુભ લગ્ન ગામ વાઘણીયા-નવા (હાલ અમદાવાદ) નિવાસી ગં.સ્વ. રશ્મિકાબેન તથા ગૌ.વા. વિનુભાઈ જેરામભાઈ રામાણીની સુપુત્રી ચિ. વંદના સાથે સવંત ૨૦૮૩ ના પોષ વદ ૮ ને શુક્રવાર તા. ૨૯-૦૧-૨૦૨૭ ના શુભ દિને નિરધારેલ છે.',
-        'તા. ૨૮-૦૧-૨૦૨૭ (ગુરુવાર) ના રોજ મંડપ મુહૂર્ત, હલ્દી-પીઠી અને રાસ-ગરબા તથા તા. ૨૯-૦૧-૨૦૨૭ (શુક્રવાર) ના રોજ જાન પ્રસ્થાન અને હસ્ત મેળાપના આ શુભ પ્રસંગે આપની સ્નેહભરી ઉપસ્થિતિથી શોભામાં અભિવૃદ્ધિ કરશોજી.',
+        'રાઠોડ પરિવારના ઉપવનમાં શ્રી મેલડી માતાજી તથા કુળદેવી શ્રી ચામુંડા માતાજીની અસીમ કૃપાથી,',
+        'ગામ બોટાદ નિવાસી અ.સૌ. રેખાબેન તથા શ્રી અશોકભાઈ સોંડાભાઈ રાઠોડના સુપુત્ર ચિ. હાર્દિક ના શુભ લગ્ન ગામ ગુંદા (હાલ બોટાદ) નિવાસી અ.સૌ. મધુબેન તથા શ્રી ધનસુખભાઈ ભીમજીભાઈ પરમારની સુપુત્રી ચિ. વંદના સાથે સવંત ૨૦૮૩ ના પોષ વદ ૭ ને ગુરુવાર તા. ૨૮-૦૧-૨૦૨૭ ના શુભ દિને નિરધારેલ છે.',
+        'તા. ૨૭-૦૧-૨૦૨૭ (બુધવાર) ના રોજ મંડપ મુહૂર્ત, હલ્દી-પીઠી અને રાસ-ગરબા તથા તા. ૨૮-૦૧-૨૦૨૭ (ગુરુવાર) ના રોજ જાન પ્રસ્થાન અને હસ્ત મેળાપના આ શુભ પ્રસંગે આપની સ્નેહભરી ઉપસ્થિતિથી શોભામાં અભિવૃદ્ધિ કરશોજી.',
       ],
       en: [
-        'With the boundless grace of Bhagwan Swaminarayan and Maa Shri Butbhavani in the garden of the Ankolia family,',
-        'The auspicious wedding of Chi. Hardik (son of Smt. Kundanben & Shri Navnitbhai Gordhanbhai Ankolia of Amrapur-Dhanani) with Chi. Vandana (daughter of Smt. Rashmikaben & Late Shri Vinubhai Jerambhai Ramani of Vaghaniya-Nava, presently Ahmedabad) is fixed on Friday, 29 January 2027 (Vikram Samvat 2083, Posh Vad 8).',
-        'Pre-wedding festivities begin Thursday, 28 January 2027 with Mandap Muhurat, Haldi-Pithi, Dinner, and Raas-Garba, followed by Jaan Prasthan and Hasta Melap on Friday, 29 January 2027. Your gracious presence and blessings will make this celebration complete.',
+        'With the boundless grace of Shri Meldi Mataji and Kuldevi Shri Chamunda Mataji in the garden of the Rathod family,',
+        'The auspicious wedding of Chi. Hardik (son of Smt. Rekhaben & Shri Ashokbhai Sondabhai Rathod of Botad) with Chi. Vandana (daughter of Smt. Madhuben & Shri Dhansukhbhai Bhimjibhai Parmar of Gunda, presently Botad) is fixed on Thursday, 28 January 2027 (Vikram Samvat 2083, Posh Vad 7).',
+        'Pre-wedding festivities begin Wednesday, 27 January 2027 with Mandap Muhurat, Haldi-Pithi, Dinner, and Raas-Garba, followed by Jaan Prasthan and Hasta Melap on Thursday, 28 January 2027. Your gracious presence and blessings will make this celebration complete.',
       ],
     },
   },
@@ -266,15 +280,15 @@ export const weddingConfig = {
       numberGu: '૦૧',
       numberEn: '01',
       title: { gu: 'મંડપ મુહૂર્ત', en: 'Mandap Muhurat' },
-      dateLabel: { gu: 'તા. ૨૮-૦૧-૨૦૨૭, ગુરુવાર', en: 'Thu, 28 Jan 2027' },
-      timeLabel: { gu: 'બપોરે ૧૨:૦૦ કલાકે', en: '12:00 PM' },
-      isoStart: '2027-01-28T12:00:00+05:30',
-      isoEnd: '2027-01-28T14:00:00+05:30',
-      venue: { gu: 'રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ', en: 'Rangoli Farm, Kathwada, Ahmedabad' },
-      hosts: {
-        gu: 'અ.સૌ. કુંદનબેન આંકોલિયા · અ.ની. દક્ષાબેન આંકોલિયા',
-        en: 'Smt. Kundanben Ankolia · Smt. Dakshaben Ankolia',
-      },
+      dateLabel: { gu: 'તા. ૨૭-૦૧-૨૦૨૭, બુધવાર', en: 'Wed, 27 Jan 2027' },
+      timeLabel: { gu: 'સવારે ૭:૩૦ કલાકે', en: '7:30 AM' },
+      isoStart: '2027-01-27T07:30:00+05:30',
+      isoEnd: '2027-01-27T09:30:00+05:30',
+      venue: { gu: 'સહજાનંદ સોસાયટી, ભાવનગર રોડ, બોટાદ', en: 'Sahajanand Society, Bhavnagar Road, Botad' },
+      // hosts: {
+      //   gu: 'અ.સૌ. કુંદનબેન રાઠોડ · અ.ની. દક્ષાબેન રાઠોડ',
+      //   en: 'Smt. Kundanben Rathod · Smt. Dakshaben Rathod',
+      // },
       description: {
         gu: 'શ્રી ગણેશ સ્થાપના અને વડીલોના આશીર્વાદ સાથે લગ્ન મંડપના શુભારંભની પવિત્ર વિધિ.',
         en: 'Sacred consecration of the wedding mandap accompanied by Lord Ganesha prayers and ancestral blessings.',
@@ -290,15 +304,15 @@ export const weddingConfig = {
       numberGu: '૦૨',
       numberEn: '02',
       title: { gu: 'હલ્દી-પીઠી', en: 'Haldi & Pithi' },
-      dateLabel: { gu: 'તા. ૨૮-૦૧-૨૦૨૭, ગુરુવાર', en: 'Thu, 28 Jan 2027' },
+      dateLabel: { gu: 'તા. ૨૭-૦૧-૨૦૨૭, બુધવાર', en: 'Wed, 27 Jan 2027' },
       timeLabel: { gu: 'બપોરે ૩:૦૦ કલાકે', en: '3:00 PM' },
-      isoStart: '2027-01-28T15:00:00+05:30',
-      isoEnd: '2027-01-28T17:30:00+05:30',
-      venue: { gu: 'રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ', en: 'Rangoli Farm, Kathwada, Ahmedabad' },
-      hosts: {
-        gu: 'અ.સૌ. હંસાબેન રમેશકુમાર રંઘોળીયા · અ.સૌ. હર્ષવી જીગ્નેશકુમાર ઘાટાળા',
-        en: 'Smt. Hansaben R. Rangholiya · Smt. Harshvi J. Ghatala',
-      },
+      isoStart: '2027-01-27T15:00:00+05:30',
+      isoEnd: '2027-01-27T17:30:00+05:30',
+      venue: { gu: 'કે.કે. નગર, ઘનશ્યામ કેબલ પાસે, ભાવનગર રોડ, બોટાદ', en: 'K.K. Nagar, Near Ghanshyam Cable, Bhavnagar Road, Botad' },
+      // hosts: {
+      //   gu: 'અ.સૌ. હંસાબેન રમેશકુમાર રંઘોળીયા · અ.સૌ. હર્ષવી જીગ્નેશકુમાર ઘાટાળા',
+      //   en: 'Smt. Hansaben R. Rangholiya · Smt. Harshvi J. Ghatala',
+      // },
       description: {
         gu: 'માંગલિક પીઠી, હળદર, ફૂલો અને લોકગીતોથી સજાયેલી સ્નેહસભર બપોર.',
         en: 'An afternoon steeped in turmeric glow, floral showers, folk melodies, and warm family laughter.',
@@ -314,11 +328,11 @@ export const weddingConfig = {
       numberGu: '૦૩',
       numberEn: '03',
       title: { gu: 'સ્વરૂચી ભોજન', en: 'Swaruchi Bhojan' },
-      dateLabel: { gu: 'તા. ૨૮-૦૧-૨૦૨૭, ગુરુવાર', en: 'Thu, 28 Jan 2027' },
-      timeLabel: { gu: 'રાત્રે ૭:૦૦ કલાકે', en: '7:00 PM' },
-      isoStart: '2027-01-28T19:00:00+05:30',
-      isoEnd: '2027-01-28T21:00:00+05:30',
-      venue: { gu: 'રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ', en: 'Rangoli Farm, Kathwada, Ahmedabad' },
+      dateLabel: { gu: 'તા. ૨૭-૦૧-૨૦૨૭, બુધવાર', en: 'Wed, 27 Jan 2027' },
+      timeLabel: { gu: 'બપોરે ૧૧:૩૦ કલાકે', en: '11:30 AM' },
+      isoStart: '2027-01-27T11:30:00+05:30',
+      isoEnd: '2027-01-27T13:30:00+05:30',
+      venue: { gu: 'કે.કે. નગર, ઘનશ્યામ કેબલ પાસે, ભાવનગર રોડ, બોટાદ', en: 'K.K. Nagar, Near Ghanshyam Cable, Bhavnagar Road, Botad' },
       description: {
         gu: 'સ્નેહીજનો અને પરિવાર સાથે પરંપરાગત ગુજરાતી પ્રીતિ ભોજનનો આનંદ.',
         en: 'A festive traditional Gujarati feast shared in warmth with loved ones and extended family.',
@@ -334,15 +348,15 @@ export const weddingConfig = {
       numberGu: '૦૪',
       numberEn: '04',
       title: { gu: 'રાસ-ગરબા', en: 'Raas-Garba Sandhya' },
-      dateLabel: { gu: 'તા. ૨૮-૦૧-૨૦૨૭, ગુરુવાર', en: 'Thu, 28 Jan 2027' },
+      dateLabel: { gu: 'તા. ૨૭-૦૧-૨૦૨૭, બુધવાર', en: 'Wed, 27 Jan 2027' },
       timeLabel: { gu: 'રાત્રે ૯:૦૦ કલાકે', en: '9:00 PM' },
-      isoStart: '2027-01-28T21:00:00+05:30',
-      isoEnd: '2027-01-28T23:30:00+05:30',
-      venue: { gu: 'રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ', en: 'Rangoli Farm, Kathwada, Ahmedabad' },
-      hosts: {
-        gu: 'કુ. અર્પિતા બાંભરોલીયા · કુ. દ્રષ્ટી બાંભરોલીયા',
-        en: 'Ku. Arpita Bambhroliya · Ku. Drashti Bambhroliya',
-      },
+      isoStart: '2027-01-27T21:00:00+05:30',
+      isoEnd: '2027-01-27T23:30:00+05:30',
+      venue: { gu: 'કે.કે. નગર, ઘનશ્યામ કેબલ પાસે, ભાવનગર રોડ, બોટાદ', en: 'K.K. Nagar, Near Ghanshyam Cable, Bhavnagar Road, Botad' },
+      // hosts: {
+      //   gu: 'કુ. અર્પિતા બાંભરોલીયા · કુ. દ્રષ્ટી બાંભરોલીયા',
+      //   en: 'Ku. Arpita Bambhroliya · Ku. Drashti Bambhroliya',
+      // },
       description: {
         gu: 'ઢોલ, શરણાઈ અને દાંડિયા-રાસના તાલે ઝૂમતી ઉલ્લાસભરી રાત્રિ.',
         en: 'A vibrant evening of traditional Garba, swirling dandiya beats, and joyful celebration under the lights.',
@@ -358,15 +372,15 @@ export const weddingConfig = {
       numberGu: '૦૫',
       numberEn: '05',
       title: { gu: 'જાન પ્રસ્થાન', en: 'Jaan Prasthan' },
-      dateLabel: { gu: 'તા. ૨૯-૦૧-૨૦૨૭, શુક્રવાર', en: 'Fri, 29 Jan 2027' },
-      timeLabel: { gu: 'બપોરે ૪:૦૦ કલાકે', en: '4:00 PM' },
-      isoStart: '2027-01-29T16:00:00+05:30',
-      isoEnd: '2027-01-29T18:00:00+05:30',
-      venue: { gu: 'રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ', en: 'Rangoli Farm, Kathwada, Ahmedabad' },
-      hosts: {
-        gu: 'અ.સૌ. હિરલ મૌલિક આંકોલિયા',
-        en: 'Smt. Hiral Maulik Ankolia',
-      },
+      dateLabel: { gu: 'તા. ૨૮-૦૧-૨૦૨૭, ગુરુવાર', en: 'Thu, 28 Jan 2027' },
+      timeLabel: { gu: 'સવારે ૮:૦૦ કલાકે', en: '8:00 AM' },
+      isoStart: '2027-01-28T08:00:00+05:30',
+      isoEnd: '2027-01-28T10:00:00+05:30',
+      venue: { gu: 'કે.કે. નગર, ઘનશ્યામ કેબલ પાસે, ભાવનગર રોડ, બોટાદ', en: 'K.K. Nagar, Near Ghanshyam Cable, Bhavnagar Road, Botad' },
+      // hosts: {
+      //   gu: 'અ.સૌ. હિરલ મૌલિક રાઠોડ',
+      //   en: 'Smt. Hiral Maulik Rathod',
+      // },
       description: {
         gu: 'શાહી વરઘોડો, ઢોલ-નગારા અને સૌના ઉત્સાહ સાથે શુભ જાનનું પ્રસ્થાન.',
         en: 'The royal wedding procession setting forth with traditional dhol, festive music, and family celebration.',
@@ -382,15 +396,15 @@ export const weddingConfig = {
       numberGu: '૦૬',
       numberEn: '06',
       title: { gu: 'હસ્ત મેળાપ (શુભ વિવાહ)', en: 'Hasta Melap · Shubh Vivah' },
-      dateLabel: { gu: 'તા. ૨૯-૦૧-૨૦૨૭, શુક્રવાર', en: 'Fri, 29 Jan 2027' },
-      timeLabel: { gu: 'સાંજે ૬:૩૦ કલાકે', en: '6:30 PM' },
-      isoStart: '2027-01-29T18:30:00+05:30',
-      isoEnd: '2027-01-29T21:30:00+05:30',
-      venue: { gu: 'રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ', en: 'Rangoli Farm, Kathwada, Ahmedabad' },
-      hosts: {
-        gu: 'અ.સૌ. હિરાંગી પાર્થ રંઘોળીયા – અ.સૌ. હિરલ અનિકેત રંઘોળીયા',
-        en: 'Smt. Hirangi Parth Rangholiya – Smt. Hiral Aniket Rangholiya',
-      },
+      dateLabel: { gu: 'તા. ૨૮-૦૧-૨૦૨૭, ગુરુવાર', en: 'Thu, 28 Jan 2027' },
+      timeLabel: { gu: 'બપોરે ૧૨:૧૦ કલાકે', en: '12:10 PM' },
+      isoStart: '2027-01-28T12:10:00+05:30',
+      isoEnd: '2027-01-28T14:30:00+05:30',
+      venue: { gu: 'સહજાનંદ સોસાયટી, ભાવનગર રોડ, બોટાદ', en: 'Sahajanand Society, Bhavnagar Road, Botad' },
+      // hosts: {
+      //   gu: 'અ.સૌ. હિરાંગી પાર્થ રંઘોળીયા – અ.સૌ. હિરલ અનિકેત રંઘોળીયા',
+      //   en: 'Smt. Hirangi Parth Rangholiya – Smt. Hiral Aniket Rangholiya',
+      // },
       description: {
         gu: 'મંગળફેરા, સપ્તપદી અને પવિત્ર ગઠબંધન દ્વારા બે આત્માઓના શાશ્વત મિલનની પાવન ઘડી.',
         en: 'The sacred union of Hardik and Vandana through Hasta Melap, Mangal Phera, and lifelong vows.',
@@ -477,18 +491,18 @@ export const weddingConfig = {
     eyebrow: { gu: 'આપની પ્રતીક્ષામાં', en: 'Awaiting Your Arrival' },
     heading: { gu: 'લગ્ન સ્થળ', en: 'Wedding Venue' },
     badge: { gu: 'THE WEDDING VENUE', en: 'THE WEDDING VENUE' },
-    name: { gu: 'રંગોલી ફાર્મ', en: 'Rangoli Farm' },
+    name: { gu: 'સહજાનંદ સોસાયટી', en: 'Sahajanand Society' },
     address: {
-      gu: 'આર.કે.સી. ઈન્ફ્રાની બાજુમાં, કઠવાડા, અમદાવાદ, ગુજરાત',
-      en: 'Next to R.K.C. Infra, Kathwada, Ahmedabad, Gujarat',
+      gu: 'ભાવનગર રોડ, બોટાદ, ગુજરાત',
+      en: 'Bhavnagar Road, Botad, Gujarat',
     },
     directionsNote: {
       gu: 'કૃપા કરીને સ્થળ પર પહોંચતા પહેલાં નકશા પર ચોક્કસ સ્થાન ચકાસવું.',
       en: 'Please verify exact navigation pin before departure.',
     },
-    googleMapsDirectionsUrl: 'https://www.google.com/maps/search/?api=1&query=Rangoli+Farm+Kathwada+Ahmedabad+Gujarat',
-    googleMapsEmbedUrl: 'https://maps.google.com/maps?q=Rangoli+Farm+Kathwada+Ahmedabad+Gujarat&t=&z=14&ie=UTF8&iwloc=&output=embed',
-    coordinatesConfirmed: false,
+    googleMapsDirectionsUrl: 'https://www.google.com/maps/search/?api=1&query=22.1589105,71.6784265',
+    googleMapsEmbedUrl: 'https://maps.google.com/maps?q=22.1589105,71.6784265&t=&z=17&ie=UTF8&iwloc=&output=embed',
+    coordinatesConfirmed: true,
   },
   closing: {
     eyebrow: { gu: 'સ્નેહભર્યું આમંત્રણ', en: 'With Warmest Regards' },
@@ -499,8 +513,8 @@ export const weddingConfig = {
     },
     coupleLine: { gu: 'હાર્દિક & વંદના', en: 'Hardik & Vandana' },
     shareText: {
-      gu: '॥ શુભ વિવાહ ॥ ચિ. હાર્દિક અને ચિ. વંદનાના શુભ લગ્ન પ્રસંગે પધારવા સ્નેહભર્યું આમંત્રણ — ૨૮–૨૯ જાન્યુઆરી, ૨૦૨૭ | રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ.',
-      en: 'You are cordially invited to the wedding of Hardik & Vandana on 28–29 January 2027 at Rangoli Farm, Kathwada, Ahmedabad.',
+      gu: '॥ શુભ વિવાહ ॥ ચિ. હાર્દિક અને ચિ. વંદનાના શુભ લગ્ન પ્રસંગે પધારવા સ્નેહભર્યું આમંત્રણ — ૨૭–૨૮ જાન્યુઆરી, ૨૦૨૭ | સહજાનંદ સોસાયટી, ભાવનગર રોડ, બોટાદ.',
+      en: 'You are cordially invited to the wedding of Hardik & Vandana on 27–28 January 2027 at Sahajanand Society, Bhavnagar Road, Botad.',
     },
   },
 };

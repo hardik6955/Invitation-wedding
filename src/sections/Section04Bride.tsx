@@ -23,7 +23,7 @@ export const Section04Bride: React.FC<Section04BrideProps> = ({ lang }) => {
       familyIdentifier={brideSide.heading[lang]}
       sideBadge={brideSide.badge[lang]}
       primaryName={brideFull[lang]}
-      secondaryName={lang === 'gu' ? 'Vandana Ramani' : 'ચિ. વંદના રામાણી'}
+      secondaryName={lang === 'gu' ? 'Vandana Parmar' : 'ચિ. વંદના પરમાર'}
       parentsLine={bride.parentsLine[lang]}
       origin={bride.origin[lang]}
       bio={bride.bio[lang]}

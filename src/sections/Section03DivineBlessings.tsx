@@ -59,14 +59,14 @@ export const Section03DivineBlessings: React.FC<Section03DivineBlessingsProps> =
     {
       id: 'swaminarayan',
       invocation: weddingConfig.invocations.swaminarayan[lang],
-      title: lang === 'gu' ? 'શ્રી સ્વામિનારાયણ ભગવાન' : 'Bhagwan Swaminarayan',
+      title: lang === 'gu' ? 'શ્રી મેલડી માતાજી' : 'Shri Meldi Mataji',
       webp: '/assets/illustrations/deity-swaminarayan-720.webp',
       webpSmall: '/assets/illustrations/deity-swaminarayan-420.webp',
       fallback: '/assets/illustrations/deity-swaminarayan.jpg',
       alt:
         lang === 'gu'
-          ? 'શ્રી સ્વામિનારાયણ ભગવાનનું પવિત્ર ચિત્ર'
-          : 'Traditional illustration of Bhagwan Swaminarayan',
+          ? 'શ્રી મેલડી માતાજીનું પવિત્ર ચિત્ર'
+          : 'Traditional illustration of Shri Meldi Mataji',
       delaySec: 0,
     },
     {

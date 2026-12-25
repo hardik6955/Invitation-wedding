@@ -64,8 +64,8 @@ export const InteractiveVenueMap: React.FC<InteractiveVenueMapProps> = ({
             <iframe
               title={
                 lang === 'gu'
-                  ? 'રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ નકશો'
-                  : 'Map of Rangoli Farm, Kathwada, Ahmedabad'
+                  ? 'સહજાનંદ સોસાયટી, ભાવનગર રોડ, બોટાદ નકશો'
+                  : 'Map of Sahajanand Society, Bhavnagar Road, Botad'
               }
               src={venue.googleMapsEmbedUrl}
               loading="eager"

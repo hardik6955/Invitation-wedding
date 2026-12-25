@@ -113,7 +113,7 @@ export const CoupleMonogramSvg: React.FC<{ className?: string }> = ({
         fontSize="11"
         letterSpacing="2"
       >
-        28 · 29 JAN 2027
+        27 · 28 JAN 2027
       </text>
     </svg>
   );

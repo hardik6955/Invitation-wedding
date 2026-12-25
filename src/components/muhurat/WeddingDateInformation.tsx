@@ -29,8 +29,8 @@ export const WeddingDateInformation: React.FC<WeddingDateInformationProps> = ({ 
           <CalendarDays className="w-3.5 h-3.5 text-[#F5D98B] shrink-0" aria-hidden="true" />
           <span>
             {lang === 'gu'
-              ? 'તા. ૨૯-૦૧-૨૦૨૭, પોષ વદ ૮ (શુક્રવાર)'
-              : 'Fri, 29 Jan 2027 (Posh Vad 8)'}
+              ? 'તા. ૨૮-૦૧-૨૦૨૭, પોષ વદ ૮ (ગુરુવાર)'
+              : 'Thu, 28 Jan 2027 (Posh Vad 8)'}
           </span>
         </span>
 
@@ -41,7 +41,7 @@ export const WeddingDateInformation: React.FC<WeddingDateInformationProps> = ({ 
 
         <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
           <Clock className="w-3.5 h-3.5 text-[#F5D98B] shrink-0" aria-hidden="true" />
-          <span>{lang === 'gu' ? 'સાંજે ૬:૩૦ (IST)' : '6:30 PM (IST)'}</span>
+          <span>{lang === 'gu' ? 'બપોરે ૧૨:૧૦ (IST)' : '12:10 PM (IST)'}</span>
         </span>
 
         <span
@@ -51,7 +51,7 @@ export const WeddingDateInformation: React.FC<WeddingDateInformationProps> = ({ 
 
         <span className="inline-flex items-center gap-1.5">
           <MapPin className="w-3.5 h-3.5 text-[#F5D98B] shrink-0" aria-hidden="true" />
-          <span>{lang === 'gu' ? 'રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ' : 'Rangoli Farm, Kathwada, Ahmedabad'}</span>
+          <span>{lang === 'gu' ? 'સહજાનંદ સોસાયટી, ભાવનગર રોડ, બોટાદ' : 'Sahajanand Society, Bhavnagar Road, Botad'}</span>
         </span>
       </div>
 

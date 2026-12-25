@@ -113,10 +113,10 @@ export function buildGoogleCalendarUrl(event: CalendarEventInput): string {
         : 'Shubh Vivah — Hardik & Vandana Wedding',
       description:
         lang === 'gu'
-        ?'રંગોલી ફાર્મ, કઠવાડા, અમદાવાદ ખાતે ચિ. હાર્દિક અને ચિ. વંદનાનો શુભ વિવાહ (૨૮ જાન્યુઆરી: મંડપ/હલ્દી/રાસ-ગરબા; ૨૯ જાન્યુઆરી: જાન પ્રસ્થાન ૪:૦૦ કલાકે, હસ્ત મેળાપ ૬:૩૦ કલાકે).'
-        : 'Wedding celebrations of Hardik & Vandana at Rangoli Farm, Kathwada, Ahmedabad. Jan 28: Mandap, Haldi, Raas-Garba; Jan 29: Jaan Prasthan 4:00 PM, Hasta Melap 6:30 PM.',
-      location: 'Rangoli Farm, Next to R.K.C. Infra, Kathwada, Ahmedabad, Gujarat',
-      startIso: '2027-01-29T18:30:00+05:30',
-      endIso: '2027-01-29T22:00:00+05:30',
+        ?'સહજાનંદ સોસાયટી, ભાવનગર રોડ, બોટાદ ખાતે ચિ. હાર્દિક અને ચિ. વંદનાનો શુભ વિવાહ (૨૭ જાન્યુઆરી: મંડપ/ભોજન/હલ્દી/રાસ-ગરબા; ૨૮ જાન્યુઆરી: જાન પ્રસ્થાન સવારે ૮:૦૦ કલાકે, હસ્ત મેળાપ બપોરે ૧૨:૧૦ કલાકે).'
+        : 'Wedding celebrations of Hardik & Vandana at Sahajanand Society, Bhavnagar Road, Botad. Jan 27: Mandap, Lunch, Haldi, Raas-Garba; Jan 28: Jaan Prasthan 8:00 AM, Hasta Melap 12:10 PM.',
+      location: 'Sahajanand Society, Bhavnagar Road, Botad, Gujarat',
+      startIso: '2027-01-28T12:10:00+05:30',
+      endIso: '2027-01-28T14:30:00+05:30',
     };
   }

@@ -30,7 +30,7 @@ function toGujDigitString(n: number): string {
 /**
  * Sculpted ivory handmade-paper architectural calendar plaque featuring double metallic
  * gold rims, travelling golden reflection, Gujarati numeral hierarchy, dynamic January
- * 2027 grid, and an animated heart marker gliding onto 29 January.
+ * 2027 grid, and an animated heart marker gliding onto 28 January.
  */
 export const RoyalCalendarPlaque: React.FC<RoyalCalendarPlaqueProps> = React.memo(({
   lang,
@@ -56,7 +56,7 @@ export const RoyalCalendarPlaque: React.FC<RoyalCalendarPlaqueProps> = React.mem
   const firstWeekday = new Date(year, monthIndex, 1).getDay(); // 5 (Friday)
   const totalDays = new Date(year, monthIndex + 1, 0).getDate(); // 31
 
-  // Measure actual cell positions & animate the roving heart onto cell 29 cleanly
+  // Measure actual cell positions & animate the roving heart onto cell 28 cleanly
   useEffect(() => {
     const gridEl = calendarGridRef.current;
     const heartEl = rovingHeartRef.current;
@@ -74,7 +74,7 @@ export const RoyalCalendarPlaque: React.FC<RoyalCalendarPlaqueProps> = React.mem
     };
 
     const placeAtWeddingDay = () => {
-      const target = getCellOffset(29);
+      const target = getCellOffset(28);
       if (target) {
         gsap.set(heartEl, { x: target.x, y: target.y, opacity: 1, scale: 1 });
       }
@@ -90,8 +90,8 @@ export const RoyalCalendarPlaque: React.FC<RoyalCalendarPlaqueProps> = React.mem
       const pStart = getCellOffset(1);
       const pMid1 = getCellOffset(11);
       const pMid2 = getCellOffset(22);
-      const pPre = getCellOffset(28);
-      const pEnd = getCellOffset(29);
+      const pPre = getCellOffset(27);
+      const pEnd = getCellOffset(28);
 
       if (!pEnd) return;
 
@@ -234,7 +234,7 @@ export const RoyalCalendarPlaque: React.FC<RoyalCalendarPlaqueProps> = React.mem
             <span className="h-[1px] flex-1 bg-gradient-to-l from-transparent to-[#B8860B]/60" aria-hidden="true" />
           </div>
 
-          {/* 4. Oversized Gujarati Wedding Numeral (૨૯) Flanked by Embossed Gold Botanical Leaves */}
+          {/* 4. Oversized Gujarati Wedding Numeral (૨૮) Flanked by Embossed Gold Botanical Leaves */}
           <div className="muhurat-plaque-item my-1.5 sm:my-2 flex items-center justify-center gap-3 w-full">
             <svg viewBox="0 0 38 36" className="w-7 h-7 sm:w-8 sm:h-8 text-[#D4AF37] opacity-85 shrink-0" fill="none" aria-hidden="true">
               <path d="M32 28 C20 26, 12 18, 6 6 C14 10, 22 16, 26 24 Z" fill="currentColor" fillOpacity="0.45" />
@@ -253,7 +253,7 @@ export const RoyalCalendarPlaque: React.FC<RoyalCalendarPlaqueProps> = React.mem
             </svg>
           </div>
 
-          {/* 5. Decorative Double-Outlined Weekday Pill (`✦ શુક્રવાર ✦`) */}
+          {/* 5. Decorative Double-Outlined Weekday Pill (`✦ ગુરુવાર ✦`) */}
           <div className="muhurat-plaque-item inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-b from-[#FFFBF0] to-[#F5D98B] border border-[#B8860B]/80 px-5 py-1 shadow-[0_3px_10px_rgba(6,78,59,0.08),inset_0_0_0_2px_rgba(255,255,255,0.65)]">
             <span className="text-[10px] text-[#B8860B]" aria-hidden="true">✦</span>
             <span className="font-gu-serif text-sm sm:text-[15px] font-bold text-[#163B30]">
@@ -309,8 +309,8 @@ export const RoyalCalendarPlaque: React.FC<RoyalCalendarPlaqueProps> = React.mem
 
               {Array.from({ length: totalDays }, (_, idx) => {
                 const day = idx + 1;
-                const isPreFestivity = day === 28;
-                const isMainWedding = day === 29;
+                const isPreFestivity = day === 27;
+                const isMainWedding = day === 28;
                 const label = lang === 'gu' ? toGujDigitString(day) : String(day);
 
                 return (
@@ -346,7 +346,7 @@ export const RoyalCalendarPlaque: React.FC<RoyalCalendarPlaqueProps> = React.mem
                 );
               })}
 
-              {/* Animated Roving Wedding Heart settling onto 29 January */}
+              {/* Animated Roving Wedding Heart settling onto 28 January */}
               <div
                 ref={rovingHeartRef}
                 className="pointer-events-none absolute top-0 left-0 z-20 -translate-x-1/2 -translate-y-1/2"
