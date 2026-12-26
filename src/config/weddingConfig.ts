@@ -108,9 +108,9 @@ export const weddingConfig = {
     // Genuine couple portrait cropped from supplied photograph; solo sections use matching Kankotri miniature art
     usingPlaceholderPortraits: true,
     couplePhoto: {
-      webp: '/assets/portraits/couple-akash-palak-840.webp',
-      webpSmall: '/assets/portraits/couple-akash-palak-480.webp',
-      fallback: '/assets/portraits/couple-akash-palak.jpg',
+      webp: '/assets/portraits/couple-Vandana-Hardik-840.webp',
+      webpSmall: '/assets/portraits/couple-Vandana-Hardik-480.webp',
+      fallback: '/assets/portraits/couple-Vandana-Hardik.jpg',
       alt: {
         gu: 'ચિ. હાર્દિક અને ચિ. વંદનાની અસલી તસવીર',
         en: 'Genuine photograph of Hardik and Vandana together',
@@ -425,9 +425,9 @@ export const weddingConfig = {
         gu: 'સ્મિત, વિશ્વાસ અને પરિવારના અનંત આશીર્વાદ સાથે જીવનના નવા પ્રવાસની સુંદર શરૂઆત.',
         en: 'Two hearts united in warmth, laughter, and the timeless blessings of both families.',
       },
-      imageSrc: '/assets/portraits/couple-akash-palak-840.webp',
-      imageSrcSet: '/assets/portraits/couple-akash-palak-480.webp 480w, /assets/portraits/couple-akash-palak-840.webp 840w',
-      fallbackSrc: '/assets/portraits/couple-akash-palak.jpg',
+      imageSrc: '/assets/portraits/couple-memory-840.webp',
+      imageSrcSet: '/assets/portraits/couple-memory-480.webp 480w, /assets/portraits/couple-memory-840.webp 840w',
+      fallbackSrc: '/assets/portraits/couple-memory.jpg',
       isPlaceholderIllustration: false,
       tiltDeg: -2.2,
       row: 1,
