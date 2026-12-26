@@ -242,8 +242,8 @@ export const weddingConfig = {
     tahuko: {
       heading: { gu: '॥ ટહુકો ॥', en: 'Little Ones’ Invitation' },
       verse: {
-        gu: 'ઉડ પંખી આકાશ માં પત્રિકા લઇ ચાંચ માં\nપહાડ આવે તો પાર કરજે,\nમંદિર આવે તો દર્શન કરજે,\nનદી આવે તો સ્નાન કરજે,\nઅમારા સગા-સબંધી મળે તો કેહજે કે,\nઅમારા કાકા તથા મામા ના લગન માં જલુલ જલુલ આવશો….હો….',
-        en: 'Fly little bird into the sky carrying our invitation in your beak —\ncross the mountains, bow at the temples, bathe in the sacred rivers,\nand tell every dear relative you meet:\n“Do surely, surely come to our Kaka & Mama’s wedding!”',
+        gu: 'કૃષ્ણ વિના વૃંદાવન સૂનું,\nખળખળતા નીર વગર નદી સૂની,\nકોયલના ટહુકાર વગર વનરાઈ સૂની,\nમોરના ટહુકાર વગર મેઘ ગર્જના સૂની,\nઆપના આગમન વગર અમારો અવસર સૂનો,\nઅમારા કાકા અને મામાના લગ્નમાં\nજરૂરને જરૂર આવજો હો...',
+        en: 'Without Krishna, Vrindavan feels empty,\nWithout murmuring waters, the river feels empty,\nWithout the cuckoo’s call, the grove feels empty,\nWithout the peacock’s call, the monsoon thunder feels empty,\nWithout your gracious presence, our celebration feels empty —\nTo our Kaka and Mama’s wedding,\nDo surely, surely come!',
       },
       children: {
         gu: 'વિહાન · વૈદિકા · ધવલ · હિવા · ક્રિષ્ના · જયવર્ધન · શ્રીનિકા',
